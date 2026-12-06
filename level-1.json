@@ -1,0 +1,221 @@
+[
+ {
+  "word": "hotel",
+  "translation": "отель",
+  "ipa": "/həʊˈtel/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "bank",
+  "translation": "банк",
+  "ipa": "/bæŋk/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "manager",
+  "translation": "менеджер",
+  "ipa": "/ˈmænɪdʒə/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "student",
+  "translation": "студент",
+  "ipa": "/ˈstjuːdnt/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "problem",
+  "translation": "проблема",
+  "ipa": "/ˈprɒbləm/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "computer",
+  "translation": "компьютер",
+  "ipa": "/kəmˈpjuːtə/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "taxi",
+  "translation": "такси",
+  "ipa": "/ˈtæksi/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "internet",
+  "translation": "интернет",
+  "ipa": "/ˈɪntənet/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "football",
+  "translation": "футбол",
+  "ipa": "/ˈfʊtbɔːl/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "doctor",
+  "translation": "доктор",
+  "ipa": "/ˈdɒktə/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "restaurant",
+  "translation": "ресторан",
+  "ipa": "/ˈrestrɒnt/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "bus",
+  "translation": "автобус",
+  "ipa": "/bʌs/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "coffee",
+  "translation": "кофе",
+  "ipa": "/ˈkɒfi/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "music",
+  "translation": "музыка",
+  "ipa": "/ˈmjuːzɪk/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "film",
+  "translation": "фильм",
+  "ipa": "/fɪlm/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "telephone",
+  "translation": "телефон",
+  "ipa": "/ˈtelɪfəʊn/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "hospital",
+  "translation": "госпиталь",
+  "ipa": "/ˈhɒspɪtl/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "metro",
+  "translation": "метро",
+  "ipa": "/ˈmetrəʊ/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "pizza",
+  "translation": "пицца",
+  "ipa": "/ˈpiːtsə/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "tennis",
+  "translation": "теннис",
+  "ipa": "/ˈtenɪs/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "park",
+  "translation": "парк",
+  "ipa": "/pɑːk/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "menu",
+  "translation": "меню",
+  "ipa": "/ˈmenjuː/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "ticket",
+  "translation": "билет",
+  "ipa": "/ˈtɪkɪt/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "sport",
+  "translation": "спорт",
+  "ipa": "/spɔːt/",
+  "example": "",
+  "topic": "Интернациональные слова",
+  "level": "1"
+ },
+ {
+  "word": "magazine",
+  "translation": "журнал (не магазин!)",
+  "ipa": "/ˌmæɡəˈziːn/",
+  "example": "This magazine is interesting.",
+  "hint": "⚠ ложный друг",
+  "topic": "Ложные друзья ⚠",
+  "level": "1"
+ },
+ {
+  "word": "actual",
+  "translation": "настоящий, фактический (не актуальный!)",
+  "ipa": "/ˈæktʃuəl/",
+  "example": "What is the actual price?",
+  "hint": "⚠ ложный друг",
+  "topic": "Ложные друзья ⚠",
+  "level": "1"
+ },
+ {
+  "word": "accurate",
+  "translation": "точный (не аккуратный!)",
+  "ipa": "/ˈækjərət/",
+  "example": "The data is accurate.",
+  "hint": "⚠ ложный друг",
+  "topic": "Ложные друзья ⚠",
+  "level": "1"
+ }
+]

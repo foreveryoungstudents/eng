@@ -1,0 +1,402 @@
+[
+ {
+  "w": "I",
+  "tr": "я",
+  "ipa": "/aɪ/",
+  "g": "pron",
+  "ex": [
+   [
+    "___ am a student.",
+    "I",
+    "Me,My",
+    "Я студент."
+   ],
+   [
+    "___ like coffee.",
+    "I",
+    "Me,My",
+    "Я люблю кофе."
+   ]
+  ]
+ },
+ {
+  "w": "my",
+  "tr": "мой",
+  "ipa": "/maɪ/",
+  "g": "pron",
+  "ex": [
+   [
+    "This is ___ book.",
+    "my",
+    "I,me",
+    "Это моя книга."
+   ],
+   [
+    "___ name is Anna.",
+    "My",
+    "I,Me",
+    "Меня зовут Анна."
+   ]
+  ]
+ },
+ {
+  "w": "this",
+  "tr": "этот",
+  "ipa": "/ðɪs/",
+  "g": "pron",
+  "ex": [
+   [
+    "___ is my phone.",
+    "This",
+    "These,Those",
+    "Это мой телефон."
+   ],
+   [
+    "I like ___ film.",
+    "this",
+    "these,they",
+    "Мне нравится этот фильм."
+   ]
+  ]
+ },
+ {
+  "w": "a",
+  "tr": "какой-то, один",
+  "ipa": "/ə/",
+  "g": "det",
+  "ex": [
+   [
+    "I have ___ dog.",
+    "a",
+    "the,an",
+    "У меня есть собака."
+   ],
+   [
+    "She is ___ doctor.",
+    "a",
+    "the,an",
+    "Она врач."
+   ]
+  ]
+ },
+ {
+  "w": "the",
+  "tr": "этот (определённый)",
+  "ipa": "/ðə/",
+  "g": "det",
+  "ex": [
+   [
+    "Open ___ door, please.",
+    "the",
+    "a,an",
+    "Откройте дверь, пожалуйста."
+   ],
+   [
+    "___ sun is hot.",
+    "The",
+    "A,An",
+    "Солнце жаркое."
+   ]
+  ]
+ },
+ {
+  "w": "some",
+  "tr": "несколько, немного",
+  "ipa": "/sʌm/",
+  "g": "det",
+  "ex": [
+   [
+    "I need ___ water.",
+    "some",
+    "a,many",
+    "Мне нужна вода."
+   ],
+   [
+    "There are ___ apples.",
+    "some",
+    "a,much",
+    "Там есть яблоки."
+   ]
+  ]
+ },
+ {
+  "w": "in",
+  "tr": "в",
+  "ipa": "/ɪn/",
+  "g": "prep",
+  "ex": [
+   [
+    "I live ___ Berlin.",
+    "in",
+    "on,at",
+    "Я живу в Берлине."
+   ],
+   [
+    "The book is ___ the bag.",
+    "in",
+    "on,at",
+    "Книга в сумке."
+   ]
+  ]
+ },
+ {
+  "w": "on",
+  "tr": "на",
+  "ipa": "/ɒn/",
+  "g": "prep",
+  "ex": [
+   [
+    "The cup is ___ the table.",
+    "on",
+    "in,at",
+    "Чашка на столе."
+   ],
+   [
+    "I work ___ Monday.",
+    "on",
+    "in,at",
+    "Я работаю в понедельник."
+   ]
+  ]
+ },
+ {
+  "w": "at",
+  "tr": "в, у (точка)",
+  "ipa": "/æt/",
+  "g": "prep",
+  "ex": [
+   [
+    "I am ___ home.",
+    "at",
+    "in,on",
+    "Я дома."
+   ],
+   [
+    "The lesson starts ___ 5 o'clock.",
+    "at",
+    "in,on",
+    "Урок начинается в 5."
+   ]
+  ]
+ },
+ {
+  "w": "to",
+  "tr": "к, в (направление)",
+  "ipa": "/tuː/",
+  "g": "prep",
+  "ex": [
+   [
+    "I go ___ school.",
+    "to",
+    "in,at",
+    "Я иду в школу."
+   ],
+   [
+    "Give it ___ me.",
+    "to",
+    "at,on",
+    "Дай это мне."
+   ]
+  ]
+ },
+ {
+  "w": "and",
+  "tr": "и",
+  "ipa": "/ænd/",
+  "g": "conj",
+  "ex": [
+   [
+    "Tea ___ coffee.",
+    "and",
+    "but,or",
+    "Чай и кофе."
+   ],
+   [
+    "I am tired ___ hungry.",
+    "and",
+    "but,because",
+    "Я устал и голоден."
+   ]
+  ]
+ },
+ {
+  "w": "but",
+  "tr": "но",
+  "ipa": "/bʌt/",
+  "g": "conj",
+  "ex": [
+   [
+    "I like tea, ___ I don't like coffee.",
+    "but",
+    "and,because",
+    "Я люблю чай, но не люблю кофе."
+   ],
+   [
+    "He is rich, ___ not happy.",
+    "but",
+    "and,or",
+    "Он богат, но не счастлив."
+   ]
+  ]
+ },
+ {
+  "w": "because",
+  "tr": "потому что",
+  "ipa": "/bɪˈkɒz/",
+  "g": "conj",
+  "ex": [
+   [
+    "I am late ___ the bus is slow.",
+    "because",
+    "but,and",
+    "Я опаздываю, потому что автобус медленный."
+   ],
+   [
+    "He stays home ___ he is ill.",
+    "because",
+    "but,or",
+    "Он дома, потому что болен."
+   ]
+  ]
+ },
+ {
+  "w": "what",
+  "tr": "что, какой",
+  "ipa": "/wɒt/",
+  "g": "q",
+  "ex": [
+   [
+    "___ is your name?",
+    "What",
+    "Where,Why",
+    "Как тебя зовут?"
+   ],
+   [
+    "___ do you want?",
+    "What",
+    "Who,Where",
+    "Что ты хочешь?"
+   ]
+  ]
+ },
+ {
+  "w": "where",
+  "tr": "где, куда",
+  "ipa": "/weə/",
+  "g": "q",
+  "ex": [
+   [
+    "___ do you live?",
+    "Where",
+    "What,Why",
+    "Где ты живёшь?"
+   ],
+   [
+    "___ is the bank?",
+    "Where",
+    "Who,How",
+    "Где банк?"
+   ]
+  ]
+ },
+ {
+  "w": "is",
+  "tr": "есть, является",
+  "ipa": "/ɪz/",
+  "g": "aux",
+  "ex": [
+   [
+    "She ___ a teacher.",
+    "is",
+    "am,are",
+    "Она учитель."
+   ],
+   [
+    "It ___ cold today.",
+    "is",
+    "am,are",
+    "Сегодня холодно."
+   ]
+  ]
+ },
+ {
+  "w": "do",
+  "tr": "(вспом. глагол)",
+  "ipa": "/duː/",
+  "g": "aux",
+  "ex": [
+   [
+    "___ you speak English?",
+    "Do",
+    "Does,Are",
+    "Ты говоришь по-английски?"
+   ],
+   [
+    "I ___ not know.",
+    "do",
+    "does,am",
+    "Я не знаю."
+   ]
+  ]
+ },
+ {
+  "w": "have",
+  "tr": "иметь",
+  "ipa": "/hæv/",
+  "g": "aux",
+  "ex": [
+   [
+    "I ___ a car.",
+    "have",
+    "has,am",
+    "У меня есть машина."
+   ],
+   [
+    "They ___ two children.",
+    "have",
+    "has,are",
+    "У них двое детей."
+   ]
+  ]
+ },
+ {
+  "w": "can",
+  "tr": "мочь, уметь",
+  "ipa": "/kæn/",
+  "g": "modal",
+  "ex": [
+   [
+    "I ___ swim.",
+    "can",
+    "must,am",
+    "Я умею плавать."
+   ],
+   [
+    "___ you help me?",
+    "Can",
+    "Must,Do",
+    "Ты можешь мне помочь?"
+   ]
+  ]
+ },
+ {
+  "w": "must",
+  "tr": "должен",
+  "ipa": "/mʌst/",
+  "g": "modal",
+  "ex": [
+   [
+    "You ___ stop here.",
+    "must",
+    "can,do",
+    "Ты должен остановиться здесь."
+   ],
+   [
+    "I ___ go now.",
+    "must",
+    "can,am",
+    "Мне нужно идти."
+   ]
+  ]
+ }
+]
