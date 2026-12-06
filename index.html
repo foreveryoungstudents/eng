@@ -1099,7 +1099,7 @@
   .manage-item.danger, .manage-item.danger svg { color: var(--red); }
   .manage-item.danger:hover { background: var(--danger-soft); }
 /* ===== Уровень 2: только цвета основной палитры (:root выше). Категория = акцентная полоса ===== */
-:root{--g-pron:var(--info);--g-det:var(--subtitle);--g-prep:var(--success);--g-conj:var(--warning);--g-q:var(--accent);--g-aux:var(--text-soft);--g-modal:var(--title);--g-part:var(--border-strong);}
+:root{--g-pron:var(--info);--g-det:var(--subtitle);--g-prep:var(--success);--g-conj:var(--warning);--g-q:var(--accent);--g-aux:var(--text-soft);--g-modal:var(--title);--g-part:var(--border-strong);--g-adv:var(--banner-text);}
 .l2-grid{display:flex!important;flex-wrap:wrap;gap:6px;align-content:flex-start}
 .l2-tile{position:relative;padding:7px 14px 7px 12px;background:var(--surface);color:var(--text);border:0.5px solid var(--border);border-left:3px solid var(--c);border-radius:var(--radius-sm);font-size:14px;letter-spacing:.2px;cursor:pointer;white-space:nowrap;transition:all .15s}
 .l2-tile:hover{border-color:var(--border-strong);border-left-color:var(--c);transform:translateY(-1px)}
@@ -1112,6 +1112,7 @@
 .l2-tile[data-g=aux],.l2-head[data-g=aux]{--c:var(--g-aux)}
 .l2-tile[data-g=modal],.l2-head[data-g=modal]{--c:var(--g-modal)}
 .l2-tile[data-g=part],.l2-head[data-g=part]{--c:var(--g-part)}
+.l2-tile[data-g=adv],.l2-head[data-g=adv]{--c:var(--g-adv)}
 
 .l2-tile.first:hover::after{content:attr(data-cat);position:absolute;left:-3px;bottom:calc(100% + 4px);padding:2px 8px;border-radius:var(--radius-sm);background:var(--btn-bg);color:var(--btn-text);font-size:11px;letter-spacing:.4px;z-index:5}
 .l2-head{padding:2px 0 10px 12px;border-left:3px solid var(--c);margin-bottom:6px}
@@ -4687,7 +4688,7 @@ document.querySelectorAll('.modal-overlay').forEach(m => {
 <script>
 // ===== Уровень 2: клетка = набор форм; карточка = таблица случаев (данные: data/level-2.json) =====
 let L2 = [], L2S = null;
-const L2_CAT = {pron:'Местоимения',det:'Артикли и определители',prep:'Предлоги',conj:'Союзы',q:'Вопросительные слова',aux:'Вспомогательные глаголы',modal:'Модальные глаголы',part:'Частицы и конструкции'};
+const L2_CAT = {pron:'Местоимения',det:'Артикли и определители',prep:'Предлоги',conj:'Союзы',q:'Вопросительные слова',aux:'Вспомогательные глаголы',modal:'Модальные глаголы',part:'Частицы и конструкции',adv:'Наречия и связки'};
 const l2Done = () => { try { return new Set(JSON.parse(localStorage.getItem('l2_done') || '[]')); } catch (e) { return new Set(); } };
 async function loadL2() {
   try { const r = await fetch('./data/level-2.json?v=' + Date.now()); if (r.ok) L2 = await r.json(); } catch (e) { console.warn('level-2.json:', e); }
@@ -4745,7 +4746,7 @@ function renderL2Grid(grid) {
   if (!L2.length) { grid.innerHTML = '<div class="empty-state">Не найден data/level-2.json</div>'; return; }
   const done = l2Done(), seen = {};
   grid.innerHTML = L2.map((c, i) => { const first = !seen[c.g]; seen[c.g] = 1;
-    return `<div class="l2-tile${first ? ' first' : ''}" data-g="${c.g}" data-cat="${L2_CAT[c.g]}" onclick="openL2(${i})">${c.f.join(', ')}${done.has(c.f[0]) ? '<i>✓</i>' : ''}</div>`; }).join('');
+    return `<div class="l2-tile${first ? ' first' : ''}" data-g="${c.g}" data-cat="${L2_CAT[c.g]}" onclick="openL2(${i})">${c.f.join(', ')}${done.has(c.f.join()) ? '<i>✓</i>' : ''}</div>`; }).join('');
 }
 function openL2(i) {
   let m = document.getElementById('l2Modal');
@@ -4762,7 +4763,7 @@ function l2Check() {
   const ins = [...document.querySelectorAll('#l2Modal .l2-t input')]; let ok = 0;
   ins.forEach(x => { const g = x.dataset.a.toLowerCase().split('|').includes(x.value.trim().toLowerCase().replace(/’/g, "'")); x.className = g ? 'ok' : 'bad'; if (g) ok++; x.title = g ? '' : 'Правильно: ' + x.dataset.a.split('|').join(' / '); });
   document.getElementById('l2Fb').textContent = `Верно: ${ok} из ${ins.length}` + (ok < ins.length ? ' (подсказка — при наведении на красное поле)' : ' ✓');
-  if (ok === ins.length) { const d = l2Done(); d.add(L2S.c.f[0]); localStorage.setItem('l2_done', JSON.stringify([...d])); renderTopics(); }
+  if (ok === ins.length) { const d = l2Done(); d.add(L2S.c.f.join()); localStorage.setItem('l2_done', JSON.stringify([...d])); renderTopics(); }
 }
 loadL2();
 </script>
