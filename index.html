@@ -1098,13 +1098,32 @@
   .manage-item:hover { background: var(--accent-soft); }
   .manage-item.danger, .manage-item.danger svg { color: var(--red); }
   .manage-item.danger:hover { background: var(--danger-soft); }
-  .l2-h{grid-column:1/-1;font-weight:700;margin:.6rem 0 0;color:var(--text-muted)}
-  .l2-tile{padding:.8rem .5rem;border-radius:10px;text-align:center;cursor:pointer;position:relative;border:2px solid transparent;transition:transform .1s}
-  .l2-tile:hover{transform:translateY(-2px)}.l2-tile b{font-size:1.15rem;display:block}.l2-tile small{opacity:.85}
-  .l2-tile i{position:absolute;top:4px;right:8px;font-style:normal}
-  .l2-head{padding:.8rem 1rem;border-radius:8px;font-size:1.1rem;display:flex;gap:.6rem;align-items:center}
-  .l2-q{font-size:1.15rem;margin:1rem 0 .6rem}.l2-opts{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:.6rem}
-  .l2-ok{color:#2e7d32}.l2-bad{color:#a14534}
+/* ===== Уровень 2: только цвета основной палитры (:root выше). Категория = акцентная полоса ===== */
+:root{--g-pron:var(--info);--g-det:var(--subtitle);--g-prep:var(--success);--g-conj:var(--warning);--g-q:var(--accent);--g-aux:var(--text-soft);--g-modal:var(--title);}
+.l2-grid{display:flex!important;flex-wrap:wrap;gap:6px;align-content:flex-start}
+.l2-tile{position:relative;padding:7px 14px 7px 12px;background:var(--surface);color:var(--text);border:0.5px solid var(--border);border-left:3px solid var(--c);border-radius:var(--radius-sm);font-size:14px;letter-spacing:.2px;cursor:pointer;white-space:nowrap;transition:all .15s}
+.l2-tile:hover{border-color:var(--border-strong);border-left-color:var(--c);transform:translateY(-1px)}
+.l2-tile i{font-style:normal;color:var(--success);margin-left:8px}
+.l2-tile[data-g=pron],.l2-head[data-g=pron]{--c:var(--g-pron)}
+.l2-tile[data-g=det],.l2-head[data-g=det]{--c:var(--g-det)}
+.l2-tile[data-g=prep],.l2-head[data-g=prep]{--c:var(--g-prep)}
+.l2-tile[data-g=conj],.l2-head[data-g=conj]{--c:var(--g-conj)}
+.l2-tile[data-g=q],.l2-head[data-g=q]{--c:var(--g-q)}
+.l2-tile[data-g=aux],.l2-head[data-g=aux]{--c:var(--g-aux)}
+.l2-tile[data-g=modal],.l2-head[data-g=modal]{--c:var(--g-modal)}
+
+.l2-tile.first:hover::after{content:attr(data-cat);position:absolute;left:-3px;bottom:calc(100% + 4px);padding:2px 8px;border-radius:var(--radius-sm);background:var(--btn-bg);color:var(--btn-text);font-size:11px;letter-spacing:.4px;z-index:5}
+.l2-head{padding:2px 0 10px 12px;border-left:3px solid var(--c);margin-bottom:6px}
+.l2-head b{font-size:20px;font-weight:500;color:var(--title);cursor:pointer;letter-spacing:.3px}
+.l2-head small{display:block;margin-top:2px;font-size:12px;color:var(--text-muted);font-style:italic}
+.l2-t{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:14px}
+.l2-t td{padding:9px 6px;border-bottom:0.5px solid var(--border);vertical-align:middle}
+.l2-t .d{width:34%;font-size:12px;color:var(--text-muted)}
+.l2-t input{width:7em;padding:3px 8px;background:var(--surface);color:var(--text);border:0.5px solid var(--border-strong);border-radius:var(--radius-sm);font:inherit;text-align:center}
+.l2-t input:focus{outline:none;border-color:var(--title)}
+.l2-t input.ok{border-color:var(--success);background:var(--success-soft)}
+.l2-t input.bad{border-color:var(--danger);background:var(--danger-soft)}
+#l2Fb{min-height:1.2em;margin-bottom:10px;font-size:13px;color:var(--text-muted)}
 </style>
 <script>
     /* ТЕМА: Авто / Светлая / Тёмная.
@@ -2383,6 +2402,7 @@ function getTopicsForLevel(level) {
 
 function renderTopics() {
   const grid = document.getElementById('topicsGrid');
+  grid.classList.toggle('l2-grid', state.currentLevel === '2');
   if (state.currentLevel === '2') { renderL2Grid(grid); return; }
   const topics = getTopicsForLevel(state.currentLevel);
   grid.innerHTML = '';
@@ -4663,61 +4683,33 @@ document.querySelectorAll('.modal-overlay').forEach(m => {
 })();
 </script>
 <script>
-// ===== Уровень 2: сетка служебных слов + карточки с упражнениями (данные: data/level-2.json) =====
-let L2_WORDS = [];
-const L2_G = {pron:['Местоимения','#7030A0','#fff'],det:['Артикли и определители','#9DD9F3','#000'],prep:['Предлоги','#00A650','#fff'],conj:['Союзы','#FFE600','#000'],q:['Вопросительные слова','#40E0D0','#000'],aux:['Вспомогательные глаголы','#FF9C9C','#000'],modal:['Модальные глаголы','#800020','#fff']};
-let L2S = null;
+// ===== Уровень 2: клетка = набор форм; карточка = таблица случаев (данные: data/level-2.json) =====
+let L2 = [], L2S = null;
+const L2_CAT = {pron:'Местоимения',det:'Артикли и определители',prep:'Предлоги',conj:'Союзы',q:'Вопросительные слова',aux:'Вспомогательные глаголы',modal:'Модальные глаголы'};
 const l2Done = () => { try { return new Set(JSON.parse(localStorage.getItem('l2_done') || '[]')); } catch (e) { return new Set(); } };
-const l2Shuffle = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
 async function loadL2() {
-  try { const r = await fetch('./data/level-2.json'); if (r.ok) L2_WORDS = await r.json(); } catch (e) { console.warn('level-2.json:', e); }
+  try { const r = await fetch('./data/level-2.json'); if (r.ok) L2 = await r.json(); } catch (e) { console.warn('level-2.json:', e); }
   if (state.currentLevel === '2') renderTopics();
 }
 function renderL2Grid(grid) {
-  if (!L2_WORDS.length) { grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1">Не найден data/level-2.json</div>'; return; }
-  const done = l2Done(); let h = '';
-  Object.keys(L2_G).forEach(g => {
-    const ws = L2_WORDS.map((w, i) => [w, i]).filter(x => x[0].g === g);
-    if (!ws.length) return;
-    h += `<div class="l2-h">${L2_G[g][0]}</div>`;
-    ws.forEach(([w, i]) => h += `<div class="l2-tile" style="background:${L2_G[g][1]};color:${L2_G[g][2]}" onclick="openL2(${i})"><b>${w.w}</b><small>${w.tr}</small>${done.has(w.w) ? '<i>✓</i>' : ''}</div>`);
-  });
-  grid.innerHTML = h;
+  if (!L2.length) { grid.innerHTML = '<div class="empty-state">Не найден data/level-2.json</div>'; return; }
+  const done = l2Done(), seen = {};
+  grid.innerHTML = L2.map((c, i) => { const first = !seen[c.g]; seen[c.g] = 1;
+    return `<div class="l2-tile${first ? ' first' : ''}" data-g="${c.g}" data-cat="${L2_CAT[c.g]}" onclick="openL2(${i})">${c.f.join(', ')}${done.has(c.f[0]) ? '<i>✓</i>' : ''}</div>`; }).join('');
 }
 function openL2(i) {
-  const w = L2_WORDS[i];
   let m = document.getElementById('l2Modal');
   if (!m) { m = document.createElement('div'); m.className = 'modal-overlay'; m.id = 'l2Modal'; document.body.appendChild(m); m.onclick = e => { if (e.target === m) closeModal('l2Modal'); }; }
-  const wrong = l2Shuffle(L2_WORDS.filter(x => x !== w).map(x => x.tr)).slice(0, 2);
-  const ex = [{q: 'Что значит «' + w.w + '»?', a: w.tr, o: wrong}];
-  w.ex.forEach(e => ex.push({q: e[0].replace('___', '_____'), a: e[1], o: e[2].split(','), t: e[3]}));
-  const f = w.ex[0];
-  ex.push({q: f[3] + ' — впишите слово: ' + f[0].replace('___', '_____'), a: f[1], type: 1, t: f[3]});
-  L2S = {w, ex, k: 0, ok: 0, i, locked: false};
-  m.classList.add('show'); l2Render();
+  const c = L2[i]; L2S = {i, c};
+  const rows = c.c.map(([d, v]) => { const x = v[Math.floor(Math.random() * v.length)]; return `<tr><td class="d">${d}</td><td>${x[0].replace('___', `<input data-a="${x[1]}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}</td></tr>`; }).join('');
+  m.innerHTML = `<div class="modal" style="max-width:620px"><div class="l2-head" data-g="${c.g}">${c.f.map(w => `<b onclick="speak('${w}')">${w}</b>`).join(', ')}<small>${c.n}</small></div><table class="l2-t">${rows}</table><div id="l2Fb"></div><button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2(${i})">Новые предложения</button> <button class="btn" onclick="closeModal('l2Modal')">Закрыть</button></div>`;
+  m.classList.add('show');
 }
-function l2Render() {
-  const {w, ex, k, ok} = L2S, g = L2_G[w.g];
-  let h = `<div class="modal"><div class="l2-head" style="background:${g[1]};color:${g[2]}"><b>${w.w}</b><span>${w.ipa || ''}</span><span>— ${w.tr}</span><button class="btn" onclick="speak('${w.w}')">🔊</button></div><p style="color:var(--text-muted);margin:.3rem 0 0">${g[0]}</p>`;
-  if (k >= ex.length) {
-    h += `<p class="l2-q">Результат: ${ok} из ${ex.length}</p>`;
-    if (ok === ex.length) { const d = l2Done(); d.add(w.w); localStorage.setItem('l2_done', JSON.stringify([...d])); renderTopics(); }
-    h += `<button class="btn primary" onclick="openL2(${L2S.i})">Ещё раз</button> `;
-  } else {
-    const e = ex[k];
-    h += `<p class="l2-q">${k + 1}/${ex.length}. ${e.q}</p>`;
-    if (e.type) h += `<div class="l2-opts"><input id="l2In" class="edit-input" autocomplete="off" onkeydown="if(event.key==='Enter')l2Ans(this.value)"><button class="btn primary" onclick="l2Ans(document.getElementById('l2In').value)">Проверить</button></div>`;
-    else h += `<div class="l2-opts">${l2Shuffle([e.a, ...e.o]).map(o => `<button class="btn" onclick="l2Ans(this.textContent)">${o}</button>`).join('')}</div>`;
-  }
-  h += `<div id="l2Fb"></div><div style="margin-top:.8rem"><button class="btn" onclick="closeModal('l2Modal')">Закрыть</button></div></div>`;
-  document.getElementById('l2Modal').innerHTML = h;
-  L2S.locked = false;
-}
-function l2Ans(v) {
-  if (L2S.locked) return; L2S.locked = true;
-  const e = L2S.ex[L2S.k], good = v.trim().toLowerCase() === e.a.toLowerCase();
-  if (good) L2S.ok++;
-  document.getElementById('l2Fb').innerHTML = `<p class="${good ? 'l2-ok' : 'l2-bad'}">${good ? '✓ Верно' : '✗ Правильно: ' + e.a}${e.t ? ' — ' + e.t : ''}</p><button class="btn primary" onclick="L2S.k++;l2Render()">Дальше</button>`;
+function l2Check() {
+  const ins = [...document.querySelectorAll('#l2Modal .l2-t input')]; let ok = 0;
+  ins.forEach(x => { const g = x.value.trim().toLowerCase() === x.dataset.a.toLowerCase(); x.className = g ? 'ok' : 'bad'; if (g) ok++; x.title = g ? '' : 'Правильно: ' + x.dataset.a; });
+  document.getElementById('l2Fb').textContent = `Верно: ${ok} из ${ins.length}` + (ok < ins.length ? ' (подсказка — при наведении на красное поле)' : ' ✓');
+  if (ok === ins.length) { const d = l2Done(); d.add(L2S.c.f[0]); localStorage.setItem('l2_done', JSON.stringify([...d])); renderTopics(); }
 }
 loadL2();
 </script>
