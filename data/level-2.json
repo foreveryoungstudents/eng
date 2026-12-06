@@ -73,6 +73,7 @@
   "g": "pron",
   "c": [
    [
+    1,
     "Один предмет, близко",
     [
      [
@@ -82,6 +83,7 @@
     ]
    ],
    [
+    1,
     "Один предмет, далеко",
     [
      [
@@ -91,6 +93,7 @@
     ]
    ],
    [
+    1,
     "Несколько, близко",
     [
      [
@@ -100,11 +103,112 @@
     ]
    ],
    [
+    1,
     "Несколько, далеко",
     [
      [
       "___ are my friends over there.",
       "those"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Близкий предмет в руках",
+    [
+     [
+      "I like ___ bag. It is new.",
+      "this"
+     ]
+    ]
+   ],
+   [
+    3,
+    "По телефону: «это Анна»",
+    [
+     [
+      "Hello, ___ is Anna speaking.",
+      "this"
+     ]
+    ]
+   ],
+   [
+    3,
+    "По телефону: «это Том?»",
+    [
+     [
+      "Is ___ Tom?",
+      "that"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Далёкое во времени (то время)",
+    [
+     [
+      "I was young in ___ year.",
+      "that"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Отсылка к сказанному: «Это ужасно!»",
+    [
+     [
+      "I lost my job. — ___ is terrible!",
+      "that"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Анонс того, что дальше",
+    [
+     [
+      "Listen to ___: be careful.",
+      "this"
+     ]
+    ]
+   ],
+   [
+    5,
+    "«Те, кто…»",
+    [
+     [
+      "___ who study hard will pass.",
+      "those"
+     ]
+    ]
+   ],
+   [
+    5,
+    "that of: замена существительного (ед.)",
+    [
+     [
+      "The climate of Spain is warmer than ___ of Norway.",
+      "that"
+     ]
+    ]
+   ],
+   [
+    6,
+    "those in: замена существительного (мн.)",
+    [
+     [
+      "Prices here are higher than ___ in Poland.",
+      "those"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Устойчивое: «при этом, учитывая это»",
+    [
+     [
+      "___ being said, we continue.",
+      "that"
      ]
     ]
    ]
@@ -120,6 +224,7 @@
   "g": "det",
   "c": [
    [
+    1,
     "Первое упоминание, согласный звук",
     [
      [
@@ -129,6 +234,7 @@
     ]
    ],
    [
+    1,
     "Первое упоминание, гласный звук",
     [
      [
@@ -138,11 +244,162 @@
     ]
    ],
    [
+    1,
     "Известный предмет",
     [
      [
       "Open ___ window, please.",
       "the"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Профессия, гласный звук",
+    [
+     [
+      "He is ___ engineer.",
+      "an"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Единственный в мире",
+    [
+     [
+      "___ sun is hot.",
+      "The"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Частота: «раз в неделю»",
+    [
+     [
+      "I swim twice ___ week.",
+      "a"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Музыкальный инструмент",
+    [
+     [
+      "I play ___ guitar.",
+      "the"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Вид спорта: артикля нет (поставьте «-»)",
+    [
+     [
+      "She plays ___ tennis.",
+      "-"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Восклицание: What … !",
+    [
+     [
+      "What ___ nice day!",
+      "a"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Превосходная степень",
+    [
+     [
+      "He is ___ best player.",
+      "the"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Читается как гласный (honest)",
+    [
+     [
+      "She is ___ honest woman.",
+      "an"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Страны во мн. числе",
+    [
+     [
+      "___ United States is big.",
+      "The"
+     ]
+    ]
+   ],
+   [
+    5,
+    "the + прил. = группа людей",
+    [
+     [
+      "___ unemployed need support.",
+      "The"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Неисчисляемое в общем смысле: артикля нет",
+    [
+     [
+      "I love ___ music.",
+      "-"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Quite a few / such a",
+    [
+     [
+      "Such ___ pity!",
+      "a"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Реки, моря",
+    [
+     [
+      "___ Thames flows through London.",
+      "The"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Many a + ед. число",
+    [
+     [
+      "Many ___ student has failed this exam.",
+      "a"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Каждый (одинаковый) в единицу: «за час»",
+    [
+     [
+      "He earns ten euros ___ hour.",
+      "an"
      ]
     ]
    ]
@@ -157,6 +414,7 @@
   "g": "det",
   "c": [
    [
+    1,
     "Утверждение",
     [
      [
@@ -166,11 +424,122 @@
     ]
    ],
    [
-    "Отрицание и вопрос",
+    1,
+    "Отрицание",
     [
      [
-      "I don't have ___ money.",
+      "I don’t have ___ money.",
       "any"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Вопрос",
+    [
+     [
+      "Do you have ___ questions?",
+      "any"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Утверждение: несколько",
+    [
+     [
+      "There are ___ apples.",
+      "some"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Предложение: Would you like …?",
+    [
+     [
+      "Would you like ___ tea?",
+      "some"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Просьба: Can I have …?",
+    [
+     [
+      "Can I have ___ water?",
+      "some"
+     ]
+    ]
+   ],
+   [
+    4,
+    "После if",
+    [
+     [
+      "If you have ___ problems, call me.",
+      "any"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Any = любой",
+    [
+     [
+      "___ child can do it.",
+      "Any"
+     ]
+    ]
+   ],
+   [
+    5,
+    "После hardly / without",
+    [
+     [
+      "He left without ___ money.",
+      "any"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Hardly …: почти отрицание",
+    [
+     [
+      "Hardly ___ people came.",
+      "any"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Any = какой угодно (в утверждении)",
+    [
+     [
+      "Take ___ book you like.",
+      "any"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Some = некоторые (противопоставление)",
+    [
+     [
+      "___ people like jazz, others don’t.",
+      "Some"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Some + ед. число: «какой-то»",
+    [
+     [
+      "There must be ___ mistake.",
+      "some"
      ]
     ]
    ]
@@ -186,7 +555,8 @@
   "g": "prep",
   "c": [
    [
-    "Внутри: город, страна",
+    1,
+    "Город, страна",
     [
      [
       "I live ___ Berlin.",
@@ -195,7 +565,8 @@
     ]
    ],
    [
-    "Поверхность, день недели",
+    1,
+    "Поверхность",
     [
      [
       "The cup is ___ the table.",
@@ -204,10 +575,181 @@
     ]
    ],
    [
-    "Точка, точное время",
+    1,
+    "Точное время",
     [
      [
-      "The lesson is ___ 5 o'clock.",
+      "The lesson is ___ 5 o’clock.",
+      "at"
+     ]
+    ]
+   ],
+   [
+    2,
+    "День недели",
+    [
+     [
+      "I work ___ Monday.",
+      "on"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Месяц",
+    [
+     [
+      "My birthday is ___ May.",
+      "in"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Дом, работа",
+    [
+     [
+      "She is ___ home.",
+      "at"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Часть дня",
+    [
+     [
+      "I read ___ the morning.",
+      "in"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Ночь",
+    [
+     [
+      "I can’t sleep ___ night.",
+      "at"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Транспорт: автобус, поезд",
+    [
+     [
+      "I am ___ the bus.",
+      "on"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Транспорт: машина, такси",
+    [
+     [
+      "I am ___ the car.",
+      "in"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Прибыть в город",
+    [
+     [
+      "We arrive ___ Berlin at six.",
+      "in"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Прибыть в точку (станция)",
+    [
+     [
+      "We arrive ___ the station at six.",
+      "at"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Вовремя, по расписанию",
+    [
+     [
+      "The train is ___ time.",
+      "on"
+     ]
+    ]
+   ],
+   [
+    5,
+    "В целом",
+    [
+     [
+      "___ the whole, I agree.",
+      "On"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Нарочно",
+    [
+     [
+      "He did it ___ purpose.",
+      "on"
+     ]
+    ]
+   ],
+   [
+    5,
+    "По моему мнению",
+    [
+     [
+      "___ my opinion, it is wrong.",
+      "In"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Как минимум",
+    [
+     [
+      "I need ___ least an hour.",
+      "at"
+     ]
+    ]
+   ],
+   [
+    6,
+    "На грани",
+    [
+     [
+      "She is ___ the verge of tears.",
+      "on"
+     ]
+    ]
+   ],
+   [
+    6,
+    "В целом, на свободе",
+    [
+     [
+      "The thief is still ___ large.",
+      "at"
+     ]
+    ]
+   ],
+   [
+    6,
+    "В противоречии с кем-то",
+    [
+     [
+      "He is ___ odds with his boss.",
       "at"
      ]
     ]
@@ -225,6 +767,7 @@
   "g": "conj",
   "c": [
    [
+    1,
     "Добавление",
     [
      [
@@ -234,6 +777,7 @@
     ]
    ],
    [
+    1,
     "Противопоставление",
     [
      [
@@ -243,6 +787,7 @@
     ]
    ],
    [
+    1,
     "Выбор",
     [
      [
@@ -252,11 +797,112 @@
     ]
    ],
    [
+    1,
     "Причина",
     [
      [
       "I stay home ___ I am ill.",
       "because"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Выбор в вопросе",
+    [
+     [
+      "Do you want tea ___ coffee?",
+      "or"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Контраст: «устал, но счастлив»",
+    [
+     [
+      "He is tired ___ happy.",
+      "but"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Приказ + угроза: «иначе»",
+    [
+     [
+      "Hurry up, ___ you will be late.",
+      "or"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Приказ + результат: «и тогда»",
+    [
+     [
+      "Study hard, ___ you will pass.",
+      "and"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Both … and …",
+    [
+     [
+      "Both Anna ___ Tom came.",
+      "and"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Either … or …",
+    [
+     [
+      "Either you leave ___ I call the police.",
+      "or"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Не … а …",
+    [
+     [
+      "She is not lazy ___ tired.",
+      "but"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Причина после отрицания",
+    [
+     [
+      "I didn’t go ___ I was ill.",
+      "because"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Not only … but also …",
+    [
+     [
+      "Not only tea ___ also coffee.",
+      "but"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Not that … but …: «не то чтобы…, просто…»",
+    [
+     [
+      "It’s not that I dislike it, ___ I have no time.",
+      "but"
      ]
     ]
    ]
@@ -273,38 +919,172 @@
   "g": "q",
   "c": [
    [
+    1,
     "Предмет",
     [
      [
       "___ is this?",
-      "what"
+      "What"
      ]
     ]
    ],
    [
+    1,
     "Место",
     [
      [
       "___ do you live?",
+      "Where"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Человек",
+    [
+     [
+      "___ is he?",
+      "Who"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Причина",
+    [
+     [
+      "___ are you late?",
+      "Why"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Какой (what + сущ.)",
+    [
+     [
+      "___ time is it?",
+      "What"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Откуда",
+    [
+     [
+      "___ are you from?",
+      "Where"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Вопрос к подлежащему: без do",
+    [
+     [
+      "___ called you yesterday?",
+      "Who"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Вопрос к подлежащему (предмет)",
+    [
+     [
+      "___ happened?",
+      "What"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Вопрос к дополнению",
+    [
+     [
+      "___ did you call?",
+      "Who|Whom"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Предлог в конце: look for",
+    [
+     [
+      "___ are you looking for?",
+      "What"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Предлог в конце: talk to",
+    [
+     [
+      "___ is she talking to?",
+      "Who|Whom"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Косвенный вопрос: место",
+    [
+     [
+      "I don’t know ___ he lives.",
       "where"
      ]
     ]
    ],
    [
-    "Человек",
+    5,
+    "Косвенный вопрос: причина",
     [
      [
-      "___ is he?",
-      "who"
+      "Tell me ___ you are late.",
+      "why"
      ]
     ]
    ],
    [
-    "Причина",
+    5,
+    "Косвенный вопрос: предмет",
     [
      [
-      "___ are you late?",
-      "why"
+      "Do you know ___ time it is?",
+      "what"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Усиление: «что на земле»",
+    [
+     [
+      "___ on earth are you doing?",
+      "What"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Why not: «почему бы не»",
+    [
+     [
+      "___ not call her?",
+      "Why"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Безразличие: «какое тебе дело»",
+    [
+     [
+      "___ is that to you?",
+      "What"
      ]
     ]
    ]
@@ -320,6 +1100,7 @@
   "g": "aux",
   "c": [
    [
+    1,
     "С I",
     [
      [
@@ -329,6 +1110,7 @@
     ]
    ],
    [
+    1,
     "С he / she / it",
     [
      [
@@ -338,11 +1120,172 @@
     ]
    ],
    [
+    1,
     "С we / you / they",
     [
      [
       "They ___ students.",
       "are"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Вопрос",
+    [
+     [
+      "___ you a student?",
+      "Are"
+     ]
+    ]
+   ],
+   [
+    2,
+    "There is + ед. число",
+    [
+     [
+      "There ___ a book on the table.",
+      "is"
+     ]
+    ]
+   ],
+   [
+    2,
+    "There are + мн. число",
+    [
+     [
+      "There ___ two books on the table.",
+      "are"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Два подлежащих через and",
+    [
+     [
+      "Tom and Anna ___ here.",
+      "are"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Everybody / everyone: ед. число",
+    [
+     [
+      "Everybody ___ here.",
+      "is"
+     ]
+    ]
+   ],
+   [
+    3,
+    "The news — ед. число",
+    [
+     [
+      "The news ___ good.",
+      "is"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Neither of: ед. число",
+    [
+     [
+      "Neither of them ___ ready.",
+      "is"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Either … or: по ближайшему",
+    [
+     [
+      "Either you or he ___ wrong.",
+      "is"
+     ]
+    ]
+   ],
+   [
+    4,
+    "The police: мн. число",
+    [
+     [
+      "The police ___ here.",
+      "are"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Сумма денег как единое целое",
+    [
+     [
+      "Ten dollars ___ a lot.",
+      "is"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Not only … but also: по ближайшему",
+    [
+     [
+      "Not only Tom but also his friends ___ coming.",
+      "are"
+     ]
+    ]
+   ],
+   [
+    5,
+    "The number of: ед. число",
+    [
+     [
+      "The number of students ___ growing.",
+      "is"
+     ]
+    ]
+   ],
+   [
+    5,
+    "A number of: мн. число",
+    [
+     [
+      "A number of students ___ absent.",
+      "are"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Inversion: Here + be",
+    [
+     [
+      "Here ___ the keys.",
+      "are"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Названия наук: ед. число",
+    [
+     [
+      "Mathematics ___ difficult.",
+      "is"
+     ]
+    ]
+   ],
+   [
+    6,
+    "What I need is …",
+    [
+     [
+      "What I need ___ some rest.",
+      "is"
      ]
     ]
    ]
@@ -357,6 +1300,7 @@
   "g": "aux",
   "c": [
    [
+    1,
     "С I / you / we / they",
     [
      [
@@ -366,11 +1310,162 @@
     ]
    ],
    [
+    1,
     "С he / she / it",
     [
      [
       "She ___ not know.",
       "does"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Вопрос",
+    [
+     [
+      "___ you like tea?",
+      "Do"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Вопрос с he / she",
+    [
+     [
+      "___ he work here?",
+      "Does"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Вопросительное слово + does",
+    [
+     [
+      "What ___ she want?",
+      "does"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Кто-то / никто: ед. число",
+    [
+     [
+      "Nobody ___ it better.",
+      "does"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Усиление: «действительно»",
+    [
+     [
+      "I ___ like it!",
+      "do"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Короткий ответ",
+    [
+     [
+      "He doesn’t smoke, but I ___.",
+      "do"
+     ]
+    ]
+   ],
+   [
+    4,
+    "So do I: «и я тоже»",
+    [
+     [
+      "I like jazz. — So ___ I.",
+      "do"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Neither do I: «и я тоже нет»",
+    [
+     [
+      "She doesn’t like it. — Neither ___ I.",
+      "do"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Вежливый приказ с усилением",
+    [
+     [
+      "Please, ___ sit down!",
+      "do"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Never + инверсия",
+    [
+     [
+      "Never ___ he come late.",
+      "does"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Little + инверсия",
+    [
+     [
+      "Little ___ they know.",
+      "do"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Rarely + инверсия",
+    [
+     [
+      "Rarely ___ she go out.",
+      "does"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Not only + инверсия",
+    [
+     [
+      "Not only ___ she sing, but she also dances.",
+      "does"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Hardly any + инверсия",
+    [
+     [
+      "Hardly ___ anyone know this.",
+      "does"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Запрет: Don’t …",
+    [
+     [
+      "___ not be late!",
+      "Do"
      ]
     ]
    ]
@@ -385,19 +1480,151 @@
   "g": "aux",
   "c": [
    [
+    1,
     "С I / you / we / they",
     [
      [
-      "We ___ a car.",
+      "I ___ a car.",
       "have"
      ]
     ]
    ],
    [
+    1,
     "С he / she / it",
     [
      [
-      "He ___ a dog.",
+      "She ___ a dog.",
+      "has"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Семья",
+    [
+     [
+      "He ___ two sisters.",
+      "has"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Два подлежащих",
+    [
+     [
+      "Tom and Anna ___ a baby.",
+      "have"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Present Perfect с I / you / we / they",
+    [
+     [
+      "I ___ seen it.",
+      "have"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Present Perfect с he / she / it",
+    [
+     [
+      "She ___ already left.",
+      "has"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Everyone: ед. число",
+    [
+     [
+      "Everyone ___ a right to speak.",
+      "has"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Neither of: ед. число",
+    [
+     [
+      "Neither of them ___ a car.",
+      "has"
+     ]
+    ]
+   ],
+   [
+    4,
+    "have to: «должен» с he / she",
+    [
+     [
+      "She ___ to work today.",
+      "has"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Вопрос в Present Perfect",
+    [
+     [
+      "___ you ever been to Rome?",
+      "Have"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Коллектив как единое целое",
+    [
+     [
+      "The team ___ won.",
+      "has"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Neither … nor: по ближайшему",
+    [
+     [
+      "Neither he nor I ___ been there.",
+      "have"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Rarely + инверсия",
+    [
+     [
+      "Rarely ___ I seen such a view.",
+      "have"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Never + инверсия",
+    [
+     [
+      "Never ___ they been so happy.",
+      "have"
+     ]
+    ]
+   ],
+   [
+    6,
+    "along with: подлежащее — первое слово",
+    [
+     [
+      "Anna, along with her parents, ___ arrived.",
       "has"
      ]
     ]
@@ -414,7 +1641,8 @@
   "g": "modal",
   "c": [
    [
-    "Умение, возможность",
+    1,
+    "Умение",
     [
      [
       "I ___ swim.",
@@ -423,6 +1651,7 @@
     ]
    ],
    [
+    1,
     "Обязанность",
     [
      [
@@ -432,11 +1661,162 @@
     ]
    ],
    [
+    1,
     "Совет",
     [
      [
       "You ___ sleep more.",
       "should"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Просьба",
+    [
+     [
+      "___ you help me?",
+      "Can"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Запрет",
+    [
+     [
+      "You ___ not smoke here.",
+      "must"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Совет: «стоит»",
+    [
+     [
+      "You ___ see a doctor.",
+      "should"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Возможность",
+    [
+     [
+      "She ___ speak three languages.",
+      "can"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Требование",
+    [
+     [
+      "You ___ be 18 to vote.",
+      "must"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Не стоит",
+    [
+     [
+      "You ___ not worry.",
+      "should"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Уверенность: «наверняка»",
+    [
+     [
+      "He ___ be tired after the flight.",
+      "must"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Невозможность: «не может быть»",
+    [
+     [
+      "It ___ be true. He is lying.",
+      "can't|cannot"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Ожидание: «должен быть»",
+    [
+     [
+      "He ___ be home by now.",
+      "should"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Упрёк в прошлом: «надо было»",
+    [
+     [
+      "I ___ have called her.",
+      "should"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Уверенность в прошлом: «наверняка»",
+    [
+     [
+      "You ___ have seen his face!",
+      "must"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Невозможность в прошлом",
+    [
+     [
+      "She ___ have left. Her coat is here.",
+      "can't|cannot"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Формально: Should you wish …",
+    [
+     [
+      "___ you wish, you may go.",
+      "Should"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Вводное: «должен сказать»",
+    [
+     [
+      "I ___ say, it’s brilliant.",
+      "must"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Теоретическая возможность",
+    [
+     [
+      "It ___ be said that he is right.",
+      "can"
      ]
     ]
    ]
