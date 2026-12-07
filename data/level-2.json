@@ -4,7 +4,8 @@
    "I",
    "me",
    "my",
-   "mine"
+   "mine",
+   "myself"
   ],
   "n": "личные местоимения",
   "g": "pron",
@@ -13,14 +14,18 @@
    "I": "/aɪ/",
    "me": "/miː/",
    "my": "/maɪ/",
-   "mine": "/maɪn/"
-  }
+   "mine": "/maɪn/",
+   "myself": "/maɪˈself/"
+  },
+  "id": "I,me,my,mine"
  },
  {
   "f": [
    "you",
    "your",
-   "yours"
+   "yours",
+   "yourself",
+   "yourselves"
   ],
   "n": "личные местоимения",
   "g": "pron",
@@ -28,14 +33,18 @@
   "ipa": {
    "you": "/juː/",
    "your": "/jɔː/",
-   "yours": "/jɔːz/"
-  }
+   "yours": "/jɔːz/",
+   "yourself": "/jɔːˈself/",
+   "yourselves": "/jɔːˈselvz/"
+  },
+  "id": "you,your,yours"
  },
  {
   "f": [
    "he",
    "him",
-   "his"
+   "his",
+   "himself"
   ],
   "n": "личные местоимения",
   "g": "pron",
@@ -43,14 +52,17 @@
   "ipa": {
    "he": "/hiː/",
    "him": "/hɪm/",
-   "his": "/hɪz/"
-  }
+   "his": "/hɪz/",
+   "himself": "/hɪmˈself/"
+  },
+  "id": "he,him,his"
  },
  {
   "f": [
    "she",
    "her",
-   "hers"
+   "hers",
+   "herself"
   ],
   "n": "личные местоимения",
   "g": "pron",
@@ -58,15 +70,18 @@
   "ipa": {
    "she": "/ʃiː/",
    "her": "/hɜː/",
-   "hers": "/hɜːz/"
-  }
+   "hers": "/hɜːz/",
+   "herself": "/hɜːˈself/"
+  },
+  "id": "she,her,hers"
  },
  {
   "f": [
    "we",
    "us",
    "our",
-   "ours"
+   "ours",
+   "ourselves"
   ],
   "n": "личные местоимения",
   "g": "pron",
@@ -75,15 +90,18 @@
    "we": "/wiː/",
    "us": "/ʌs/",
    "our": "/ˈaʊə/",
-   "ours": "/ˈaʊəz/"
-  }
+   "ours": "/ˈaʊəz/",
+   "ourselves": "/aʊəˈselvz/"
+  },
+  "id": "we,us,our,ours"
  },
  {
   "f": [
    "they",
    "them",
    "their",
-   "theirs"
+   "theirs",
+   "themselves"
   ],
   "n": "личные местоимения",
   "g": "pron",
@@ -92,8 +110,10 @@
    "they": "/ðeɪ/",
    "them": "/ðem/",
    "their": "/ðeə/",
-   "theirs": "/ðeəz/"
-  }
+   "theirs": "/ðeəz/",
+   "themselves": "/ðəmˈselvz/"
+  },
+  "id": "they,them,their,theirs"
  },
  {
   "f": [
@@ -251,7 +271,8 @@
    "that": "/ðæt/",
    "these": "/ðiːz/",
    "those": "/ðəʊz/"
-  }
+  },
+  "id": "this,that,these,those"
  },
  {
   "f": [
@@ -389,7 +410,8 @@
    "anything": "/ˈeniθɪŋ/",
    "nothing": "/ˈnʌθɪŋ/",
    "everything": "/ˈevriθɪŋ/"
-  }
+  },
+  "id": "something,anything,nothing,everything"
  },
  {
   "f": [
@@ -535,7 +557,8 @@
   "ipa": {
    "it": "/ɪt/",
    "this": "/ðɪs/"
-  }
+  },
+  "id": "it,this"
  },
  {
   "f": [
@@ -731,7 +754,8 @@
    "a": "/ə/",
    "an": "/ən/",
    "the": "/ðə/"
-  }
+  },
+  "id": "a,an,the"
  },
  {
   "f": [
@@ -875,7 +899,8 @@
   "ipa": {
    "some": "/sʌm/",
    "any": "/ˈeni/"
-  }
+  },
+  "id": "some,any"
  },
  {
   "f": [
@@ -1003,7 +1028,8 @@
    "many": "/ˈmeni/",
    "few": "/fjuː/",
    "little": "/ˈlɪtl/"
-  }
+  },
+  "id": "much,many,few,little"
  },
  {
   "f": [
@@ -1141,7 +1167,8 @@
    "each": "/iːtʃ/",
    "all": "/ɔːl/",
    "both": "/bəʊθ/"
-  }
+  },
+  "id": "every,each,all,both"
  },
  {
   "f": [
@@ -1277,7 +1304,8 @@
    "every": "/ˈevri/",
    "everyone": "/ˈevriwʌn/",
    "everyday": "/ˈevrideɪ/"
-  }
+  },
+  "id": "every,everyone,everyday"
  },
  {
   "f": [
@@ -1493,7 +1521,8 @@
    "in": "/ɪn/",
    "on": "/ɒn/",
    "at": "/æt/"
-  }
+  },
+  "id": "in,on,at"
  },
  {
   "f": [
@@ -1631,7 +1660,8 @@
    "since": "/sɪns/",
    "during": "/ˈdjʊərɪŋ/",
    "until": "/ənˈtɪl/"
-  }
+  },
+  "id": "for,since,during,until"
  },
  {
   "f": [
@@ -1819,7 +1849,8 @@
    "from": "/frɒm/",
    "with": "/wɪð/",
    "of": "/ɒv/"
-  }
+  },
+  "id": "to,from,with,of"
  },
  {
   "f": [
@@ -1977,7 +2008,8 @@
    "but": "/bʌt/",
    "or": "/ɔː/",
    "because": "/bɪˈkɒz/"
-  }
+  },
+  "id": "and,but,or,because"
  },
  {
   "f": [
@@ -2115,7 +2147,8 @@
    "when": "/wen/",
    "although": "/ɔːlˈðəʊ/",
    "unless": "/ənˈles/"
-  }
+  },
+  "id": "if,when,although,unless"
  },
  {
   "f": [
@@ -2261,7 +2294,8 @@
    "than": "/ðæn/",
    "as": "/æz/",
    "like": "/laɪk/"
-  }
+  },
+  "id": "than,as,like"
  },
  {
   "f": [
@@ -2473,7 +2507,8 @@
    "where": "/weə/",
    "who": "/huː/",
    "why": "/waɪ/"
-  }
+  },
+  "id": "what,where,who,why"
  },
  {
   "f": [
@@ -2611,7 +2646,8 @@
    "which": "/wɪtʃ/",
    "whose": "/huːz/",
    "when": "/wen/"
-  }
+  },
+  "id": "how,which,whose,when"
  },
  {
   "f": [
@@ -2693,7 +2729,7 @@
    ],
    [
     4,
-    "Обращение: «Эй, вы там!»",
+    "Приветствие с обращением: «эй, вы там»",
     [
      [
       "Hello ___!",
@@ -2745,7 +2781,8 @@
   "ipa": {
    "where": "/weə/",
    "there": "/ðeə/"
-  }
+  },
+  "id": "where,there"
  },
  {
   "f": [
@@ -2879,7 +2916,8 @@
   "ipa": {
    "when": "/wen/",
    "then": "/ðen/"
-  }
+  },
+  "id": "when,then"
  },
  {
   "f": [
@@ -3013,7 +3051,8 @@
   "ipa": {
    "so": "/səʊ/",
    "such": "/sʌtʃ/"
-  }
+  },
+  "id": "so,such"
  },
  {
   "f": [
@@ -3149,7 +3188,8 @@
    "yet": "/jet/",
    "still": "/stɪl/",
    "already": "/ɔːlˈredi/"
-  }
+  },
+  "id": "yet,still,already"
  },
  {
   "f": [
@@ -3283,7 +3323,8 @@
   "ipa": {
    "just": "/dʒʌst/",
    "only": "/ˈəʊnli/"
-  }
+  },
+  "id": "just,only"
  },
  {
   "f": [
@@ -3508,7 +3549,8 @@
    "am": "/æm/",
    "is": "/ɪz/",
    "are": "/ɑː/"
-  }
+  },
+  "id": "am,is,are"
  },
  {
   "f": [
@@ -3709,7 +3751,8 @@
   "ipa": {
    "do": "/duː/",
    "does": "/dʌz/"
-  }
+  },
+  "id": "do,does"
  },
  {
   "f": [
@@ -3888,7 +3931,8 @@
   "ipa": {
    "have": "/hæv/",
    "has": "/hæz/"
-  }
+  },
+  "id": "have,has"
  },
  {
   "f": [
@@ -4047,7 +4091,8 @@
    "was": "/wɒz/",
    "were": "/wɜː/",
    "did": "/dɪd/"
-  }
+  },
+  "id": "was,were,did"
  },
  {
   "f": [
@@ -4250,7 +4295,8 @@
    "be": "/biː/",
    "being": "/ˈbiːɪŋ/",
    "been": "/biːn/"
-  }
+  },
+  "id": "be,being,been"
  },
  {
   "f": [
@@ -4398,7 +4444,8 @@
    "have": "/hæv/",
    "has": "/hæz/",
    "had": "/hæd/"
-  }
+  },
+  "id": "have,has,had"
  },
  {
   "f": [
@@ -4546,7 +4593,8 @@
    "have had": "/hæv hæd/",
    "has had": "/hæz hæd/",
    "had had": "/hæd hæd/"
-  }
+  },
+  "id": "have had,has had,had had"
  },
  {
   "f": [
@@ -4760,7 +4808,8 @@
    "can": "/kæn/",
    "must": "/mʌst/",
    "should": "/ʃʊd/"
-  }
+  },
+  "id": "can,must,should"
  },
  {
   "f": [
@@ -4919,7 +4968,8 @@
    "will": "/wɪl/",
    "would": "/wʊd/",
    "shall": "/ʃæl/"
-  }
+  },
+  "id": "will,would,shall"
  },
  {
   "f": [
@@ -5089,7 +5139,7 @@
     "Устойчивое: «как бы то ни было»",
     [
      [
-      "Be that as it ___ , we go.",
+      "Be that as it ___, we go.",
       "may",
       "Как бы то ни было, мы идём. (устойчивое выражение: may)"
      ]
@@ -5100,7 +5150,8 @@
    "may": "/meɪ/",
    "might": "/maɪt/",
    "could": "/kʊd/"
-  }
+  },
+  "id": "may,might,could"
  },
  {
   "f": [
@@ -5303,7 +5354,8 @@
    "could": "/kʊd/",
    "should": "/ʃʊd/",
    "would": "/wʊd/"
-  }
+  },
+  "id": "could,should,would"
  },
  {
   "f": [
@@ -5439,7 +5491,8 @@
    "no": "/nəʊ/",
    "not": "/nɒt/",
    "none": "/nʌn/"
-  }
+  },
+  "id": "no,not,none"
  },
  {
   "f": [
@@ -5573,7 +5626,8 @@
   "ipa": {
    "it": "/ɪt/",
    "there": "/ðeə/"
-  }
+  },
+  "id": "it,there"
  },
  {
   "f": [
@@ -5729,7 +5783,8 @@
    "there": "/ðeə/",
    "their": "/ðeə/",
    "they’re": "/ðeə/"
-  }
+  },
+  "id": "there,their,they’re"
  },
  {
   "f": [
@@ -5895,7 +5950,8 @@
    "to": "/tuː/",
    "too": "/tuː/",
    "two": "/tuː/"
-  }
+  },
+  "id": "to,too,two"
  },
  {
   "f": [
@@ -6029,7 +6085,8 @@
   "ipa": {
    "its": "/ɪts/",
    "it’s": "/ɪts/"
-  }
+  },
+  "id": "its,it’s"
  },
  {
   "f": [
@@ -6163,7 +6220,8 @@
   "ipa": {
    "then": "/ðen/",
    "than": "/ðæn/"
-  }
+  },
+  "id": "then,than"
  },
  {
   "f": [
@@ -6297,7 +6355,8 @@
   "ipa": {
    "your": "/jɔː/",
    "you’re": "/jɔː/"
-  }
+  },
+  "id": "your,you’re"
  },
  {
   "f": [
@@ -6412,7 +6471,7 @@
     "Относительное: неодушевлённое",
     [
      [
-      "A house ___ roof is red lies there.",
+      "I like the house ___ roof is red.",
       "whose"
      ]
     ]
@@ -6431,6 +6490,7 @@
   "ipa": {
    "whose": "/huːz/",
    "who’s": "/huːz/"
-  }
+  },
+  "id": "whose,who’s"
  }
 ]
