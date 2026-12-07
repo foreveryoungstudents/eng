@@ -1122,6 +1122,7 @@
 .l2-t{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:14px}
 .l2-t td{padding:9px 6px;border-bottom:0.5px solid var(--border);vertical-align:middle}
 .l2-t .lv{padding-top:16px;border:0;font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:var(--text-soft)}
+.l2-t .tr{margin-top:3px;font-size:12px;font-style:italic;color:var(--text-muted)}
 .l2-t .d{width:34%;font-size:12px;color:var(--text-muted)}
 .l2-t input{width:7em;padding:3px 8px;background:var(--surface);color:var(--text);border:0.5px solid var(--border-strong);border-radius:var(--radius-sm);font:inherit;text-align:center}
 .l2-t input:focus{outline:none;border-color:var(--title)}
@@ -4719,15 +4720,15 @@ const L2R = [
  [3,'s','sg','Neither … nor: «ни я, ни жена»','Neither ___ nor {N} is ready.','s'],
  [3,'x','','Возвратное: действие на себя','{S} cut ___ yesterday.','x'],
  [3,'r','','Двойной притяжательный: «мой друг»','He is a friend of ___.','r'],
- [3,'s','','Краткий ответ: «Кто хочет чаю? — Я!»','Who wants tea? — ___!','o|s'],
- [3,'s','','«Это я»: It’s …','Who is there? — It’s ___.','o|s'],
- [4,'s','','Сравнение: than …','Tom is taller than ___.','s|o'],
- [4,'s','','Сравнение: as … as','Anna is as tired as ___.','s|o'],
- [4,'s','','Усиление: «это я разбил»','It was ___ who broke the vase.','s|o'],
+ [3,'s','','Краткий ответ: «Кто хочет чаю? — Я!»','Who wants tea? — ___!','o|s','Разговорно — форма дополнения, строго — подлежащего: принимаются обе'],
+ [3,'s','','«Это я»: It’s …','Who is there? — It’s ___.','o|s','Разговорно — форма дополнения, строго — подлежащего: принимаются обе'],
+ [4,'s','','Сравнение: than …','Tom is taller than ___.','s|o','Разговорно — форма дополнения, строго — подлежащего: принимаются обе'],
+ [4,'s','','Сравнение: as … as','Anna is as tired as ___.','s|o','Разговорно — форма дополнения, строго — подлежащего: принимаются обе'],
+ [4,'s','','Усиление: «это я разбил»','It was ___ who broke the vase.','s|o','Разговорно — форма дополнения, строго — подлежащего: принимаются обе'],
  [4,'x','','by + возвратное: «сам, без помощи»','{S} fixed it by ___.','x'],
  [5,'o','','После except / but','Everyone except ___ came.','o'],
  [5,'o','','let + дополнение','Let ___ go first.','o'],
- [5,'d','','Притяжательное перед герундием','Do you mind ___ opening the window?','d|o'],
+ [5,'d','','Притяжательное перед герундием','Do you mind ___ opening the window?','d|o','Строго — притяжательное (my), разговорно — дополнение (me): принимаются обе'],
  [5,'s','','Согласие: and so do / does …','Tom likes tea, and so {do} ___.','s'],
  [6,'s','','Формально: who + согласование глагола','It is ___ who {b} to blame.','s'],
  [6,'s','ny','Сослагательное: If … were','If ___ were you, I would wait.','s'],
@@ -4740,7 +4741,7 @@ function l2Gen(k) {
     const n = N[Math.floor(Math.random() * N.length)];
     let t = r[4].replace(/\{N\}/g, n).replace('{v}', p.v).replace('{b}', p.b).replace('{do}', p.do).replace('{S}', p.s[0].toUpperCase() + p.s.slice(1));
     if (t[0] !== '_') t = t[0].toUpperCase() + t.slice(1);
-    return [r[0], r[3], t + ' (' + cue[r[1]] + ')', [...new Set(r[5].split('|').map(a => p[a]))].join('|')];
+    return [r[0], r[3], t + ' (' + cue[r[1]] + ')', [...new Set(r[5].split('|').map(a => p[a]))].join('|'), r[6]];
   });
 }
 function renderL2Grid(grid) {
@@ -4753,10 +4754,10 @@ function openL2(i) {
   let m = document.getElementById('l2Modal');
   if (!m) { m = document.createElement('div'); m.className = 'modal-overlay'; m.id = 'l2Modal'; document.body.appendChild(m); m.onclick = e => { if (e.target === m) closeModal('l2Modal'); }; }
   const c = L2[i]; L2S = {i, c};
-  const data = c.gen ? l2Gen(c.f[0]) : c.c.map(([lv, d, v]) => { const x = v[Math.floor(Math.random() * v.length)]; return [lv, d, x[0], x[1]]; });
+  const data = c.gen ? l2Gen(c.f[0]) : c.c.map(([lv, d, v]) => { const x = v[Math.floor(Math.random() * v.length)]; return [lv, d, x[0], x[1], x[2]]; });
   let last = -1;
-  const rows = data.map(([lv, d, t, a]) => { let h = ''; if (lv && lv !== last) { last = lv; h = `<tr><td class="lv" colspan="2">Уровень ${lv}</td></tr>`; }
-    return h + `<tr><td class="d">${d}</td><td>${t.replace('___', `<input data-a="${a}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}</td></tr>`; }).join('');
+  const rows = data.map(([lv, d, t, a, tr]) => { let h = ''; if (lv && lv !== last) { last = lv; h = `<tr><td class="lv" colspan="2">Уровень ${lv}</td></tr>`; }
+    return h + `<tr><td class="d">${d}</td><td>${t.replace('___', `<input data-a="${a}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}${tr ? `<div class="tr">${tr}</div>` : ''}</td></tr>`; }).join('');
   m.innerHTML = `<div class="modal" style="max-width:620px"><div class="l2-head" data-g="${c.g}">${c.f.map(w => `<b onclick="speak('${w}')">${w}</b>`).join(', ')}<small>${c.n}</small></div><table class="l2-t">${rows}</table><div id="l2Fb"></div><button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2(${i})">Новые предложения</button> <button class="btn" onclick="closeModal('l2Modal')">Закрыть</button></div>`;
   m.classList.add('show');
 }
