@@ -1131,6 +1131,7 @@
 .l2-star{background:none;border:0;cursor:pointer;color:var(--text-muted);font-size:26px;line-height:1;padding:0 4px;transition:transform .12s,color .12s}
 .l2-star:hover{transform:scale(1.2);color:var(--warning)}
 .l2-star.on{color:var(--warning)}
+.l2-t .cu{margin-top:3px;font-size:12px;color:var(--text-soft)}
 .l2-t .tr{margin-top:3px;font-size:12px;font-style:italic;color:var(--text-muted)}
 .l2-t .d{width:34%;font-size:12px;color:var(--text-muted)}
 .l2-t input{width:7em;padding:3px 8px;background:var(--surface);color:var(--text);border:0.5px solid var(--border-strong);border-radius:var(--radius-sm);font:inherit;text-align:center}
@@ -4699,60 +4700,76 @@ async function loadL2() {
 
 // ----- Генератор предложений: одно местоимение — все его случаи от уровня 1 до 6 -----
 const L2P = {
-  I:{cx:'себя — я',s:'I',o:'me',d:'my',r:'mine',x:'myself',b:'am',v:'like',do:'do',cs:'я',co:'меня, мне, мной',cd:'мой, моя, моё, мои'},
-  you:{cx:'себя — ты, вы',s:'you',o:'you',d:'your',r:'yours',x:'yourself',b:'are',v:'like',do:'do',cs:'ты, вы',co:'тебя, тебе, тобой; вас, вам, вами',cd:'твой, твоя, твоё, твои; ваш, ваша, ваше, ваши'},
-  he:{cx:'себя — он',s:'he',o:'him',d:'his',r:'his',x:'himself',b:'is',v:'likes',do:'does',cs:'он',co:'его, ему, им',cd:'его'},
-  she:{cx:'себя — она',s:'she',o:'her',d:'her',r:'hers',x:'herself',b:'is',v:'likes',do:'does',cs:'она',co:'её, ей',cd:'её'},
-  we:{cx:'себя — мы',s:'we',o:'us',d:'our',r:'ours',x:'ourselves',b:'are',v:'like',do:'do',cs:'мы',co:'нас, нам, нами',cd:'наш, наша, наше, наши'},
-  they:{cx:'себя — они',s:'they',o:'them',d:'their',r:'theirs',x:'themselves',b:'are',v:'like',do:'do',cs:'они',co:'их, им, ими',cd:'их'}
+  I:{cx:'я сам(а)',s:'I',o:'me',d:'my',r:'mine',x:'myself',b:'am',v:'like',do:'do',cs:'я',co:'меня, мне, мной',cd:'мой, моя, моё, мои'},
+  you:{cx:'ты сам(а), вы сами',s:'you',o:'you',d:'your',r:'yours',x:'yourself',b:'are',v:'like',do:'do',cs:'ты, вы',co:'тебя, тебе, тобой; вас, вам, вами',cd:'твой, твоя, твоё, твои; ваш, ваша, ваше, ваши'},
+  he:{cx:'он сам',s:'he',o:'him',d:'his',r:'his',x:'himself',b:'is',v:'likes',do:'does',cs:'он',co:'его, ему, им',cd:'его'},
+  she:{cx:'она сама',s:'she',o:'her',d:'her',r:'hers',x:'herself',b:'is',v:'likes',do:'does',cs:'она',co:'её, ей',cd:'её'},
+  we:{cx:'мы сами',s:'we',o:'us',d:'our',r:'ours',x:'ourselves',b:'are',v:'like',do:'do',cs:'мы',co:'нас, нам, нами',cd:'наш, наша, наше, наши'},
+  they:{cx:'они сами',s:'they',o:'them',d:'their',r:'theirs',x:'themselves',b:'are',v:'like',do:'do',cs:'они',co:'их, им, ими',cd:'их'}
 };
-// [уровень, ключ подсказки, флаги (sg — только ед. число, ny — не для you), случай, шаблон, ответ (s/o/d/r/x; «|» — допустимые варианты)]
+// [уровень, ключ подсказки слева, флаги (sg — только ед. число, ny — не для you), случай, шаблон, ответ (s/o/d/r/x; «|» — допустимые варианты), перевод]
 const L2R = [
- [1,'s','','Подлежащее','___ {v} tea.','s'],
- [1,'s','','Подлежащее при be','___ {b} at home.','s'],
- [1,'o','','Дополнение после глагола','Anna knows ___.','o'],
- [1,'d','','Принадлежность: перед существительным','This is ___ phone.','d'],
- [2,'r','','Принадлежность: вместо существительного','The phone is ___.','r'],
- [2,'o','','После предлога','Come with ___, please.','o'],
- [2,'s','sg','Подлежащее с именем: «я и муж»','{N} and ___ live in Berlin.','s'],
- [2,'o','sg','Дополнение с именем: «пригласила Тома и меня»','Anna invited Tom and ___.','o'],
- [3,'o','','Предлог + «и»: between … and …','This is between {N} and ___.','o'],
- [3,'s','sg','Neither … nor: «ни я, ни жена»','Neither ___ nor {N} is ready.','s'],
- [3,'x','','Возвратное: действие на себя','{S} cut ___ yesterday.','x'],
- [3,'r','','Двойной притяжательный: «мой друг»','He is a friend of ___.','r'],
- [3,'s','','Краткий ответ: разговорно','Who wants tea? — ___!','o'],
- [3,'s','','Краткий ответ: строго, с глаголом','Who wants tea? — ___ {do}.','s'],
- [3,'s','','«Это я»: разговорно','Who is there? — It’s ___.','o'],
- [4,'s','','Сравнение: разговорно','Tom is taller than ___.','o'],
- [4,'s','','Сравнение: строго, с глаголом','Tom is taller than ___ {b}.','s'],
- [4,'s','','Равенство: разговорно','Anna is as tired as ___.','o'],
- [4,'s','','Равенство: строго, с глаголом','Anna is as tired as ___ {b}.','s'],
- [4,'s','','Усиление: разговорно, «это я разбил»','It was ___ who broke the vase.','o'],
- [4,'x','','by + возвратное: «сам, без помощи»','{S} fixed it by ___.','x'],
- [5,'o','','После except / but','Everyone except ___ came.','o'],
- [5,'o','','let + дополнение','Let ___ go first.','o'],
- [5,'d','','Перед герундием: строго, притяжательное','Do you mind ___ opening the window?','d'],
- [5,'o','','Перед герундием: разговорно, дополнение','Do you mind ___ opening the window?','o'],
- [5,'s','','Согласие: and so do / does …','Tom likes tea, and so {do} ___.','s'],
- [6,'s','','Формально: who + согласование глагола','It is ___ who {b} to blame.','s'],
- [6,'s','ny','Сослагательное: If … were','If ___ were you, I would wait.','s'],
- [6,'x','','Усиление: «сам лично»','{S} said so ___.','x']
+ [1,'s','','Подлежащее: кто делает','___ {v} tea.','s','{S} {love} чай.'],
+ [1,'s','','Подлежащее при be','___ {b} at home.','s','{S} дома.'],
+ [1,'o','','Дополнение: на кого направлено действие','Anna knows ___ well.','o','Анна хорошо знает {acc}.'],
+ [1,'d','','Принадлежность: перед существительным','This is ___ phone.','d','Это {pm} телефон.'],
+ [2,'r','','Принадлежность: вместо существительного','The phone is ___.','r','Этот телефон — {pm}.'],
+ [2,'o','','После предлога','Anna wants to come with ___.','o','Анна хочет пойти с {ins}.'],
+ [2,'s','sg','Подлежащее с именем','{N} and ___ live in Berlin.','s','{Nn} и {S} {live} в Берлине.'],
+ [2,'o','sg','Дополнение с именем','Anna invited Tom and ___.','o','Анна пригласила Тома и {acc}.'],
+ [3,'o','','Предлог + «и»: между двумя','This is between {N} and ___.','o','Это останется между {Ni} и {ins}.'],
+ [3,'s','sg','Парное отрицание','Neither ___ nor {N} is ready.','s','Ни {S}, ни {Nn} не готовы.'],
+ [3,'x','','Возвратное: действие на себя','{S} cut ___ yesterday.','x','Вчера {S} {cut}.'],
+ [3,'r','','Двойной притяжательный: «один из …»','Tom is a friend of ___.','r','Том — один из {pgp} друзей.'],
+ [3,'s','','Краткий ответ: разговорно','Who wants tea? — ___!','o','Кто хочет чаю? — {S}!'],
+ [3,'s','','Краткий ответ: строго, с глаголом','Who wants tea? — ___ {do}.','s','Кто хочет чаю? — {S}.'],
+ [3,'s','','«Это я»: разговорно','Who is there? — It’s ___.','o','Кто там? — Это {S}.'],
+ [4,'s','','Сравнение: разговорно','Tom is taller than ___.','o','Том выше, чем {S}.'],
+ [4,'s','','Сравнение: строго, с глаголом','Tom is taller than ___ {b}.','s','Том выше, чем {S}.'],
+ [4,'s','','Равенство: разговорно','Anna is as tired as ___.','o','Анна устала так же, как и {S}.'],
+ [4,'s','','Равенство: строго, с глаголом','Anna is as tired as ___ {b}.','s','Анна устала так же, как и {S}.'],
+ [4,'s','','Усиление: разговорно','It was ___ who broke the vase.','o','Это {S} {broke} вазу.'],
+ [4,'x','','by + возвратное: «сам, без помощи»','{S} fixed it by ___.','x','{S} {fixed} это {self}.'],
+ [5,'o','','После except','Everyone except ___ came.','o','Пришли все, кроме {gen}.'],
+ [5,'o','','let + дополнение','Let ___ go first.','o','Позвольте {dat} пойти вперёд.'],
+ [5,'d','ny','Перед герундием: строго, притяжательное','Do you mind ___ opening the window?','d','Вы не возражаете, если {S} {opn} окно?'],
+ [5,'o','ny','Перед герундием: разговорно, дополнение','Do you mind ___ opening the window?','o','Вы не возражаете, если {S} {opn} окно?'],
+ [5,'s','','Согласие: «и … тоже»','Tom likes tea, and so {do} ___.','s','Том любит чай, и {S} тоже.'],
+ [6,'s','','Формально: who + согласование глагола','It is ___ who {b} to blame.','s','Именно {S} {blame}.'],
+ [6,'s','ny','Сослагательное: «на месте другого»','If ___ were you, I would wait.','s','Если бы {S} {was} на твоём месте, я бы подождал(а).'],
+ [6,'x','','Усиление: «сам лично»','{S} said so ___.','x','{S} {self} так {said}.']
 ];
+const L2RU = {
+  S:['я','ты','он','она','мы','они'], acc:['меня','тебя','его','её','нас','их'], dat:['мне','тебе','ему','ей','нам','им'],
+  ins:['мной','тобой','ним','ней','нами','ними'], gen:['меня','тебя','него','неё','нас','них'],
+  pm:['мой','твой','его','её','наш','их'], pgp:['моих','твоих','его','её','наших','их'],
+  love:['люблю','любишь','любит','любит','любим','любят'], live:['живём','живёте','живут','живут','живут','живут'],
+  cut:['порезался(-ась)','порезался(-ась)','порезался','порезалась','порезались','порезались'],
+  broke:['разбил(а)','разбил(а)','разбил','разбила','разбили','разбили'], fixed:['починил(а)','починил(а)','починил','починила','починили','починили'],
+  self:['сам(а)','сам(а)','сам','сама','сами','сами'], said:['сказал(а)','сказал(а)','сказал','сказала','сказали','сказали'],
+  blame:['виноват(а)','виноват(а)','виноват','виновата','виноваты','виноваты'], opn:['открою','откроешь','откроет','откроет','откроем','откроют'],
+  was:['был(а)','был(а)','был','была','были','были']
+};
+const L2NAMES = [['Anna','Анна','Анной'],['Tom','Том','Томом'],['my brother','мой брат','моим братом'],['my sister','моя сестра','моей сестрой']];
 function l2Gen(k) {
-  const p = L2P[k], pl = k === 'we' || k === 'they', N = ['Anna','Tom','my husband','my wife','my friend'];
-  const cue = {s:p.cs, o:p.co, d:p.cd, r:p.cd, x:p.cx};
-  return L2R.map((r, ix) => { const q = r.slice(); q.ix = ix; return q; }).filter(r => !(r[2] === 'sg' && pl) && !(r[2] === 'ny' && k === 'you')).map(r => {
-    const n = N[Math.floor(Math.random() * N.length)];
-    let t = r[4].replace(/\{N\}/g, n).replace('{v}', p.v).replace('{b}', p.b).replace('{do}', p.do).replace('{S}', p.s[0].toUpperCase() + p.s.slice(1));
-    if (t[0] !== '_') t = t[0].toUpperCase() + t.slice(1);
-    return [r[0], r[3], t + ' (' + cue[r[1]] + ')', [...new Set(r[5].split('|').map(a => p[a]))].join('|'), '', r.ix];
-  });
+  const p = L2P[k], ki = ['I','you','he','she','we','they'].indexOf(k), pl = ki > 3;
+  const cue = {s: p.cs, o: p.co, d: p.cd, r: p.cd, x: p.cx};
+  return L2R.map((r, ix) => { const q = r.slice(); q.ix = ix; return q; })
+    .filter(r => !(r[2] === 'sg' && pl) && !(r[2] === 'ny' && k === 'you'))
+    .map(r => {
+      const nm = L2NAMES[Math.floor(Math.random() * L2NAMES.length)];
+      let t = r[4].replace(/\{N\}/g, nm[0]).replace('{v}', p.v).replace('{b}', p.b).replace('{do}', p.do).replace('{S}', p.s[0].toUpperCase() + p.s.slice(1));
+      if (t[0] !== '_') t = t[0].toUpperCase() + t.slice(1);
+      let ru = r[6].replace(/\{(\w+)\}/g, (m, w) => w === 'Nn' ? nm[1] : w === 'Ni' ? nm[2] : L2RU[w] ? L2RU[w][ki] : m);
+      ru = ru[0].toUpperCase() + ru.slice(1);
+      return [r[0], r[3], t, [...new Set(r[5].split('|').map(a => p[a]))].join('|'), ru + ' (' + r[3] + ')', r.ix, p.s + ' (' + cue[r[1]] + ')'];
+    });
 }
 function renderL2Grid(grid) {
   if (!L2.length) { grid.innerHTML = '<div class="empty-state">Не найден data/level-2.json</div>'; return; }
   const done = l2Done(), seen = {};
   grid.innerHTML = L2.map((c, i) => { const first = !seen[c.g]; seen[c.g] = 1;
-    return `<div class="l2-tile${first ? ' first' : ''}" data-g="${c.g}" data-cat="${L2_CAT[c.g]}" onclick="openL2(${i})">${c.f.join(', ')}${done.has(c.f.join()) ? '<i>✓</i>' : ''}</div>`; }).join('');
+    return `<div class="l2-tile${first ? ' first' : ''}" data-g="${c.g}" data-cat="${L2_CAT[c.g]}" onclick="openL2(${i})">${c.f.join(', ')}${done.has(c.id || c.f.join()) ? '<i>✓</i>' : ''}</div>`; }).join('');
 }
 const l2Tests = () => { try { return new Set(JSON.parse(localStorage.getItem('l2_test') || '[]')); } catch (e) { return new Set(); } };
 const l2Clean = t => t ? t.replace(/\(([^():]*):[^()]*\)\s*$/, '($1)') : '';
@@ -4768,14 +4785,14 @@ function l2Modal() {
 }
 function l2Rows(data, test) {
   const st = l2Tests(); let last = -1;
-  return data.map(([lv, d, t, a, tr, key]) => { let h = '';
+  return data.map(([lv, d, t, a, tr, key, cue]) => { let h = '';
     if (!test && lv && lv !== last) { last = lv; h = `<tr><td class="lv" colspan="3">Уровень ${lv}</td></tr>`; }
     const tx = test ? l2Clean(tr) : tr, on = st.has(key);
-    return h + `<tr><td class="d">${d}</td><td>${t.replace('___', `<input data-a="${a}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}${tx ? `<div class="tr">${tx}</div>` : ''}</td><td class="s"><button class="l2-star${on ? ' on' : ''}" title="В тест для самопроверки" onclick="l2Star('${key}',this)">${on ? '★' : '☆'}</button></td></tr>`; }).join('');
+    return h + `<tr><td class="d">${d}${cue ? `<div class="cu">${cue}</div>` : ''}</td><td>${t.replace('___', `<input data-a="${a}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}${tx ? `<div class="tr">${tx}</div>` : ''}</td><td class="s"><button class="l2-star${on ? ' on' : ''}" title="В тест для самопроверки" onclick="l2Star('${key}',this)">${on ? '★' : '☆'}</button></td></tr>`; }).join('');
 }
 function l2Row(c, ix) {
-  const ck = c.f.join(), key = ck + '#' + ix;
-  if (c.gen) { const x = l2Gen(c.f[0]).find(r => r[5] === ix); return x && [x[0], x[1], x[2], x[3], x[4], key]; }
+  const ck = c.id || c.f.join(), key = ck + '#' + ix;
+  if (c.gen) { const x = l2Gen(c.f[0]).find(r => r[5] === ix); return x && [x[0], x[1], x[2], x[3], x[4], key, x[6]]; }
   const r = c.c[ix]; if (!r) return null;
   const x = r[2][Math.floor(Math.random() * r[2].length)];
   return [r[0], r[1], x[0].replace(/\{N\}/g, ['Anna', 'Tom', 'my wife'][Math.floor(Math.random() * 3)]), x[1], x[2], key];
@@ -4790,7 +4807,7 @@ function openL2(i) {
 }
 function openL2Test() {
   L2S = {test: true, c: {f: []}};
-  const data = [...l2Tests()].map(k => { const j = k.lastIndexOf('#'), c = L2.find(e => e.f.join() === k.slice(0, j)); return c && l2Row(c, +k.slice(j + 1)); }).filter(Boolean);
+  const data = [...l2Tests()].map(k => { const j = k.lastIndexOf('#'), c = L2.find(e => (e.id || e.f.join()) === k.slice(0, j)); return c && l2Row(c, +k.slice(j + 1)); }).filter(Boolean);
   data.sort(() => Math.random() - .5);
   const m = l2Modal();
   m.innerHTML = `<div class="modal" style="max-width:640px"><div class="l2-head" data-g="trap"><b>Тест для самопроверки</b><small>${data.length ? 'Подсказки с ответами скрыты · ★ справа — убрать из теста' : 'Пока пусто: в карточках нажмите ☆ у нужной конструкции'}</small></div><table class="l2-t">${l2Rows(data, true)}</table><div id="l2Fb"></div>${data.length ? '<button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2Test()">Перемешать</button> ' : ''}<button class="btn" onclick="closeModal('l2Modal');renderTopics()">Закрыть</button></div>`;
@@ -4818,7 +4835,7 @@ function l2Check() {
   const ins = [...document.querySelectorAll('#l2Modal .l2-t input')]; let ok = 0;
   ins.forEach(x => { const g = x.dataset.a.toLowerCase().split('|').includes(x.value.trim().toLowerCase().replace(/’/g, "'")); x.className = g ? 'ok' : 'bad'; if (g) ok++; x.title = g ? '' : 'Правильно: ' + x.dataset.a.split('|').join(' / '); });
   document.getElementById('l2Fb').textContent = `Верно: ${ok} из ${ins.length}` + (ok < ins.length ? ' (подсказка — при наведении на красное поле)' : ' ✓');
-  if (ok === ins.length && !L2S.test) { const d = l2Done(); d.add(L2S.c.f.join()); localStorage.setItem('l2_done', JSON.stringify([...d])); renderTopics(); }
+  if (ok === ins.length && !L2S.test) { const d = l2Done(); d.add(L2S.c.id || L2S.c.f.join()); localStorage.setItem('l2_done', JSON.stringify([...d])); renderTopics(); }
 }
 loadL2();
 </script>
