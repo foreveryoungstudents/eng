@@ -1123,7 +1123,10 @@
 .l2-t td{padding:9px 6px;border-bottom:0.5px solid var(--border);vertical-align:middle}
 .l2-t .lv{padding-top:16px;border:0;font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:var(--text-soft)}
 .l2-testbtn{border-style:dashed;border-left-width:.5px;font-weight:500;color:var(--title)}
-.l2-star{background:none;border:0;cursor:pointer;color:var(--title);font-size:14px;padding:0 4px 0 0}
+.l2-t .s{width:46px;text-align:center}
+.l2-star{background:none;border:0;cursor:pointer;color:var(--text-muted);font-size:26px;line-height:1;padding:0 4px;transition:transform .12s,color .12s}
+.l2-star:hover{transform:scale(1.2);color:var(--warning)}
+.l2-star.on{color:var(--warning)}
 .l2-t .tr{margin-top:3px;font-size:12px;font-style:italic;color:var(--text-muted)}
 .l2-t .d{width:34%;font-size:12px;color:var(--text-muted)}
 .l2-t input{width:7em;padding:3px 8px;background:var(--surface);color:var(--text);border:0.5px solid var(--border-strong);border-radius:var(--radius-sm);font:inherit;text-align:center}
@@ -1318,12 +1321,12 @@
     <div class="form-row">
       <label for="levelSelect">Уровень</label>
       <select id="levelSelect">
-        <option value="1">1 — Начинающий</option>
-        <option value="2">2 — Элементарный</option>
-        <option value="3">3 — Средний</option>
-        <option value="4">4 — Выше среднего</option>
-        <option value="5">5 — Продвинутый</option>
-        <option value="6">6 — Владение</option>
+        <option value="1">1 — Интернациональные</option>
+        <option value="2">2 — База</option>
+        <option value="3">3 — Наполнение</option>
+        <option value="4">4 — Коммуникация</option>
+        <option value="5">5 — Монологи</option>
+        <option value="6">6 — Резерв</option>
         <option value="S">S — Специальный</option>
       </select>
     </div>
@@ -1397,12 +1400,12 @@
       <div class="form-row" style="margin-bottom: 0;">
         <label for="bulkLevelSelect">Уровень по умолчанию</label>
         <select id="bulkLevelSelect">
-          <option value="1">1 — Начинающий</option>
-          <option value="2">2 — Элементарный</option>
-          <option value="3">3 — Средний</option>
-          <option value="4">4 — Выше среднего</option>
-          <option value="5">5 — Продвинутый</option>
-          <option value="6">6 — Владение</option>
+          <option value="1">1 — Интернациональные</option>
+          <option value="2">2 — База</option>
+          <option value="3">3 — Наполнение</option>
+          <option value="4">4 — Коммуникация</option>
+          <option value="5">5 — Монологи</option>
+          <option value="6">6 — Резерв</option>
           <option value="S">S — Специальный</option>
         </select>
       </div>
@@ -1461,12 +1464,12 @@ house&#9;дом&#9;/haʊs/&#9;My house is big."></textarea>
 <script>
 // ============ Data ============
 const LEVELS = [
-  { code: '1', name: 'Начинающий' },
-  { code: '2', name: 'Элементарный' },
-  { code: '3', name: 'Средний' },
-  { code: '4', name: 'Выше среднего' },
-  { code: '5', name: 'Продвинутый' },
-  { code: '6', name: 'Владение' },
+  { code: '1', name: 'Интернациональные' },
+  { code: '2', name: 'База' },
+  { code: '3', name: 'Наполнение' },
+  { code: '4', name: 'Коммуникация' },
+  { code: '5', name: 'Монологи' },
+  { code: '6', name: 'Резерв' },
   { code: 'S',  name: 'Специальный' },
 ];
 
@@ -2145,64 +2148,47 @@ async function loadWords() {
     }
   }
 
-  // Подгружаем general-vocab.json: новые слова добавляются, существующие обновляются
-  // (перевод, транскрипция, пример, hint), но starred студента сохраняется.
+  // Данные уровней. У каждого уровня своя БД — файл data/level-N.json: он главнее браузера
+  // (правки, переименования тем и удаления подхватываются; starred студента сохраняется).
+  // Если файла уровня нет, слова этого уровня берутся из general-vocab.json (только добавление/обновление).
   try {
-    const res = await fetch('./general-vocab.json');
-    if (res.ok) {
-      const generalSeed = await res.json();
-      items = await dbGetAll();
-      const existingMap = new Map(items.map(w => [w.word.toLowerCase() + '|' + w.level + '|' + (w.hint || ''), w]));
-      const toAdd = [];
-      const toUpdate = [];
-      for (const src of generalSeed) {
-        src.level = normLevel(src.level);
-        if (src.level === '1' || src.level === '2') continue; // эти уровни идут из своих файлов
-        const key = src.word.toLowerCase() + '|' + src.level + '|' + (src.hint || '');
-        const existing = existingMap.get(key);
-        if (existing) {
-          // Обновляем поля из JSON, starred не трогаем
-          let changed = false;
-          for (const field of ['translation', 'ipa', 'example', 'exampleTranslation', 'topic', 'hint']) {
-            if (src[field] !== undefined && src[field] !== existing[field]) {
-              existing[field] = src[field];
-              changed = true;
-            }
-          }
-          if (changed) toUpdate.push(existing);
-        } else {
-          toAdd.push({ ...src, starred: false, exampleTranslation: src.exampleTranslation || '', hint: src.hint || '' });
-        }
-      }
-      if (toAdd.length > 0 || toUpdate.length > 0) {
-        await dbBulkPut([...toAdd, ...toUpdate]);
-        items = await dbGetAll();
-      }
+    const bust = '?v=' + Date.now(), seeds = {}, auth = new Set();
+    for (const lv of ['1', '3', '4', '5', '6']) {
+      try {
+        const r = await fetch('./data/level-' + lv + '.json' + bust, { cache: 'no-store' });
+        if (r.ok) { seeds[lv] = await r.json(); auth.add(lv); }
+      } catch (e) { /* файла нет — это нормально */ }
     }
-  } catch(e) {
-    console.warn('Не удалось загрузить general-vocab.json:', e);
-  }
-
-  // Уровень 1 — отдельный файл data/level-1.json (свой источник данных)
-  try {
-    const r1 = await fetch('./data/level-1.json');
-    if (r1.ok) {
-      const seed = await r1.json();
-      items = await dbGetAll();
-      const have = new Map(items.map(w => [w.word.toLowerCase() + '|' + w.level, w]));
-      const put = [];
-      for (const x of seed) {
-        x.level = '1';
-        const e = have.get(x.word.toLowerCase() + '|1');
+    try {
+      const rg = await fetch('./general-vocab.json' + bust, { cache: 'no-store' });
+      if (rg.ok) {
+        const gen = {};
+        for (const x of await rg.json()) { const lv = normLevel(x.level); if (lv === '2' || seeds[lv]) continue; (gen[lv] = gen[lv] || []).push(x); }
+        Object.assign(seeds, gen);
+      }
+    } catch (e) { console.warn('general-vocab.json:', e); }
+    items = await dbGetAll();
+    const put = [], del = [];
+    for (const lv of Object.keys(seeds)) {
+      const map = new Map(items.filter(w => w.level === lv).map(w => [w.word.toLowerCase() + '|' + (w.hint || ''), w]));
+      const seen = new Set();
+      for (const x of seeds[lv]) {
+        x.level = lv;
+        const k = x.word.toLowerCase() + '|' + (x.hint || ''); seen.add(k);
+        const e = map.get(k);
         if (e) {
           let ch = false;
-          for (const f of ['translation', 'ipa', 'example', 'topic', 'hint']) if (x[f] !== undefined && x[f] !== e[f]) { e[f] = x[f]; ch = true; }
+          for (const f of ['translation', 'ipa', 'example', 'exampleTranslation', 'topic', 'hint']) if (x[f] !== undefined && x[f] !== e[f]) { e[f] = x[f]; ch = true; }
+          if (auth.has(lv) && e.src !== 'file') { e.src = 'file'; ch = true; }
           if (ch) put.push(e);
-        } else put.push({ ...x, starred: false, exampleTranslation: '', hint: x.hint || '', example: x.example || '' });
+        } else put.push({ ...x, starred: false, exampleTranslation: x.exampleTranslation || '', hint: x.hint || '', src: auth.has(lv) ? 'file' : undefined });
       }
-      if (put.length) { await dbBulkPut(put); items = await dbGetAll(); }
+      if (auth.has(lv)) for (const [k, w] of map) if (!seen.has(k) && w.src === 'file') del.push(w.id);
     }
-  } catch (e) { console.warn('level-1.json:', e); }
+    if (put.length) await dbBulkPut(put);
+    if (del.length) await new Promise((res, rej) => { const tx = state.db.transaction(STORE, 'readwrite'); del.forEach(id => tx.objectStore(STORE).delete(id)); tx.oncomplete = res; tx.onerror = e => rej(e.target.error); });
+    if (put.length || del.length) items = await dbGetAll();
+  } catch (e) { console.warn('Синхронизация уровней:', e); }
 
   // Миграция: для старых записей добавляем поле exampleTranslation и hint, если их нет
   const needsUpdate = items.filter(w => w.exampleTranslation === undefined || w.hint === undefined);
@@ -2409,6 +2395,7 @@ function getTopicsForLevel(level) {
 
 function renderTopics() {
   const grid = document.getElementById('topicsGrid');
+  syncL2Toolbar();
   grid.classList.toggle('l2-grid', state.currentLevel === '2');
   if (state.currentLevel === '2') { renderL2Grid(grid); return; }
   const topics = getTopicsForLevel(state.currentLevel);
@@ -4753,7 +4740,7 @@ function l2Gen(k) {
 function renderL2Grid(grid) {
   if (!L2.length) { grid.innerHTML = '<div class="empty-state">Не найден data/level-2.json</div>'; return; }
   const done = l2Done(), seen = {};
-  grid.innerHTML = `<div class="l2-tile l2-testbtn" onclick="openL2Test()">Тест · ${l2Tests().size}</div>` + L2.map((c, i) => { const first = !seen[c.g]; seen[c.g] = 1;
+  grid.innerHTML = L2.map((c, i) => { const first = !seen[c.g]; seen[c.g] = 1;
     return `<div class="l2-tile${first ? ' first' : ''}" data-g="${c.g}" data-cat="${L2_CAT[c.g]}" onclick="openL2(${i})">${c.f.join(', ')}${done.has(c.f.join()) ? '<i>✓</i>' : ''}</div>`; }).join('');
 }
 const l2Tests = () => { try { return new Set(JSON.parse(localStorage.getItem('l2_test') || '[]')); } catch (e) { return new Set(); } };
@@ -4766,9 +4753,9 @@ function l2Modal() {
 function l2Rows(data, test) {
   const st = l2Tests(); let last = -1;
   return data.map(([lv, d, t, a, tr, key]) => { let h = '';
-    if (!test && lv && lv !== last) { last = lv; h = `<tr><td class="lv" colspan="2">Уровень ${lv}</td></tr>`; }
-    const tx = test ? l2Clean(tr) : tr;
-    return h + `<tr><td class="d"><button class="l2-star" title="В тест для самопроверки" onclick="l2Star('${key}',this)">${st.has(key) ? '★' : '☆'}</button> ${d}</td><td>${t.replace('___', `<input data-a="${a}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}${tx ? `<div class="tr">${tx}</div>` : ''}</td></tr>`; }).join('');
+    if (!test && lv && lv !== last) { last = lv; h = `<tr><td class="lv" colspan="3">Уровень ${lv}</td></tr>`; }
+    const tx = test ? l2Clean(tr) : tr, on = st.has(key);
+    return h + `<tr><td class="d">${d}</td><td>${t.replace('___', `<input data-a="${a}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}${tx ? `<div class="tr">${tx}</div>` : ''}</td><td class="s"><button class="l2-star${on ? ' on' : ''}" title="В тест для самопроверки" onclick="l2Star('${key}',this)">${on ? '★' : '☆'}</button></td></tr>`; }).join('');
 }
 function l2Row(c, ix) {
   const ck = c.f.join(), key = ck + '#' + ix;
@@ -4782,7 +4769,7 @@ function openL2(i) {
   const n = c.gen ? l2Gen(c.f[0]).map(r => r[5]) : c.c.map((_, ix) => ix);
   const data = n.map(ix => l2Row(c, ix)).filter(Boolean);
   const m = l2Modal();
-  m.innerHTML = `<div class="modal" style="max-width:640px"><div class="l2-head" data-g="${c.g}">${c.f.map(w => `<b onclick="speak('${w}')">${w}</b>`).join(', ')}<small>${c.n} · ☆ — добавить конструкцию в тест</small></div><table class="l2-t">${l2Rows(data, false)}</table><div id="l2Fb"></div><button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2(${i})">Новые предложения</button> <button class="btn" onclick="closeModal('l2Modal')">Закрыть</button></div>`;
+  m.innerHTML = `<div class="modal" style="max-width:640px"><div class="l2-head" data-g="${c.g}">${c.f.map(w => `<b onclick="speak('${w}')">${w}</b>`).join(', ')}<small>${c.n} · ☆ справа — добавить конструкцию в тест</small></div><table class="l2-t">${l2Rows(data, false)}</table><div id="l2Fb"></div><button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2(${i})">Новые предложения</button> <button class="btn" onclick="closeModal('l2Modal')">Закрыть</button></div>`;
   m.classList.add('show');
 }
 function openL2Test() {
@@ -4790,12 +4777,26 @@ function openL2Test() {
   const data = [...l2Tests()].map(k => { const j = k.lastIndexOf('#'), c = L2.find(e => e.f.join() === k.slice(0, j)); return c && l2Row(c, +k.slice(j + 1)); }).filter(Boolean);
   data.sort(() => Math.random() - .5);
   const m = l2Modal();
-  m.innerHTML = `<div class="modal" style="max-width:640px"><div class="l2-head" data-g="trap"><b>Тест для самопроверки</b><small>${data.length ? 'Подсказки с ответами скрыты · ★ — убрать из теста' : 'Пока пусто: в карточках нажмите ☆ у нужной конструкции'}</small></div><table class="l2-t">${l2Rows(data, true)}</table><div id="l2Fb"></div>${data.length ? '<button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2Test()">Перемешать</button> ' : ''}<button class="btn" onclick="closeModal('l2Modal');renderTopics()">Закрыть</button></div>`;
+  m.innerHTML = `<div class="modal" style="max-width:640px"><div class="l2-head" data-g="trap"><b>Тест для самопроверки</b><small>${data.length ? 'Подсказки с ответами скрыты · ★ справа — убрать из теста' : 'Пока пусто: в карточках нажмите ☆ у нужной конструкции'}</small></div><table class="l2-t">${l2Rows(data, true)}</table><div id="l2Fb"></div>${data.length ? '<button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2Test()">Перемешать</button> ' : ''}<button class="btn" onclick="closeModal('l2Modal');renderTopics()">Закрыть</button></div>`;
   m.classList.add('show');
 }
 function l2Star(key, btn) {
   const st = l2Tests(); if (st.has(key)) st.delete(key); else st.add(key);
-  localStorage.setItem('l2_test', JSON.stringify([...st])); btn.textContent = st.has(key) ? '★' : '☆';
+  localStorage.setItem('l2_test', JSON.stringify([...st]));
+  const on = st.has(key); btn.textContent = on ? '★' : '☆'; btn.classList.toggle('on', on); syncL2Toolbar();
+}
+// На уровне 2 вместо «Избранное» — кнопка «Тест (N)»
+function syncL2Toolbar() {
+  try {
+    const fav = document.getElementById('favoritesBtn'); if (!fav) return;
+    const lst = document.querySelector('[onclick="openStarredList()"]');
+    let t = document.getElementById('testBtn');
+    if (!t) { t = document.createElement('button'); t.id = 'testBtn'; t.className = 'btn'; t.onclick = openL2Test; fav.before(t); }
+    const on = state.currentLevel === '2';
+    if (on && state.trainingMode === 'starred') { state.trainingMode = 'topic'; fav.classList.remove('primary'); }
+    fav.style.display = on ? 'none' : ''; if (lst) lst.style.display = on ? 'none' : '';
+    t.style.display = on ? '' : 'none'; t.textContent = '✎ Тест (' + l2Tests().size + ')';
+  } catch (e) { /* L2-блок ещё не загружен */ }
 }
 function l2Check() {
   const ins = [...document.querySelectorAll('#l2Modal .l2-t input')]; let ok = 0;
