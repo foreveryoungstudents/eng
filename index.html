@@ -4785,7 +4785,7 @@ function l2Gen(k) {
       let ru = fill(r[4][vi][1]);
       ru = ru[0].toUpperCase() + ru.slice(1);
       const gl = r[4][vi][2] ? '; буквально — «' + fill(r[4][vi][2]) + '»' : '';
-      return [r[0], fill(r[3]), t, [...new Set(r[5].split('|').map(a => p[a]))].join('|'), ru + (r[6] ? ' (' + r[6] + gl + ')' : ''), r.ix, p.s + ' (' + cue[r[1]] + ')'];
+      return [r[0], fill(r[3]), t, [...new Set(r[5].split('|').map(a => p[a]))].join('|'), ru + (r[6] ? ' (' + r[6] + gl + ')' : ''), r.ix, (r[5] === 'lu' || r[5] === 'ls') ? '' : p.s + ' (' + cue[r[1]] + ') - ' + [...new Set(r[5].split('|').map(a => p[a]))].join(' / ')];
     });
 }
 function renderL2Grid(grid) {
@@ -4815,8 +4815,8 @@ function l2Rows(data, test) {
     const tx = m ? m[1] : tr || '';
     let nt = m ? m[2] : '';
     if (test && nt) nt = nt.split(':')[0];
-    const on = st.has(key);
-    return h + `<tr><td class="d">${d}${cue ? `<div class="cu">${cue}</div>` : ''}${nt ? `<div class="nt">${nt}</div>` : ''}</td><td>${t.replace('___', `<input data-a="${a}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}${tx ? `<div class="tr">${tx}</div>` : ''}</td><td class="s"><button class="l2-star${on ? ' on' : ''}" title="В тест для самопроверки" onclick="l2Star('${key}',this)">${on ? '★' : '☆'}</button></td></tr>`; }).join('');
+    const on = st.has(key), cu = test && cue ? cue.split(' - ')[0] : cue;  // в тесте форма-ответ после тире скрыта
+    return h + `<tr><td class="d">${d}${cu ? `<div class="cu">${cu}</div>` : ''}${nt ? `<div class="nt">${nt}</div>` : ''}</td><td>${t.replace('___', `<input data-a="${a}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}${tx ? `<div class="tr">${tx}</div>` : ''}</td><td class="s"><button class="l2-star${on ? ' on' : ''}" title="В тест для самопроверки" onclick="l2Star('${key}',this)">${on ? '★' : '☆'}</button></td></tr>`; }).join('');
 }
 
 function l2Row(c, ix) {
