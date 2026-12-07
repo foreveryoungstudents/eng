@@ -3801,6 +3801,449 @@
  },
  {
   "f": [
+   "be",
+   "being",
+   "been"
+  ],
+  "n": "формы be",
+  "g": "aux",
+  "c": [
+   [
+    1,
+    "Инфинитив после will",
+    [
+     [
+      "I will ___ at home.",
+      "be"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Инфинитив после can",
+    [
+     [
+      "She can ___ here at five.",
+      "be"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Present Perfect: «был, бывал»",
+    [
+     [
+      "I have ___ to Rome.",
+      "been"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Приказ с отрицанием",
+    [
+     [
+      "Don’t ___ late!",
+      "be"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Страдательный залог в процессе",
+    [
+     [
+      "The house is ___ built.",
+      "being"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Герундий после предлога",
+    [
+     [
+      "Thank you for ___ here.",
+      "being"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Perfect в пассиве",
+    [
+     [
+      "The work has ___ done.",
+      "been"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Герундий в подлежащем",
+    [
+     [
+      "___ honest is important.",
+      "Being"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Past Perfect",
+    [
+     [
+      "She had ___ there before.",
+      "been"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Причинное «будучи»",
+    [
+     [
+      "___ tired, he went to bed.",
+      "Being"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Модальный + perfect",
+    [
+     [
+      "He must have ___ ill.",
+      "been"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Страдательный залог в процессе (прошедшее)",
+    [
+     [
+      "The car was ___ repaired.",
+      "being"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Страдательный залог в будущем",
+    [
+     [
+      "The letter will ___ sent tomorrow.",
+      "be"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Предписание по плану: «ты должен прибыть»",
+    [
+     [
+      "You are to ___ here at nine.",
+      "be"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Сослагательное после that",
+    [
+     [
+      "It is vital that he ___ on time.",
+      "be"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Perfect participle",
+    [
+     [
+      "Having ___ warned, he left.",
+      "been"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Герундий после отрицания",
+    [
+     [
+      "He denied ___ aware of the plan.",
+      "being"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "f": [
+   "have",
+   "has",
+   "had"
+  ],
+  "n": "три формы have",
+  "g": "aux",
+  "c": [
+   [
+    1,
+    "Иметь в прошлом",
+    [
+     [
+      "Yesterday I ___ a cold.",
+      "had"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Иметь в настоящем: she",
+    [
+     [
+      "She ___ a car.",
+      "has"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Вопрос в прошедшем",
+    [
+     [
+      "Did you ___ lunch?",
+      "have"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Отрицание с she",
+    [
+     [
+      "She doesn’t ___ time.",
+      "have"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Past Perfect",
+    [
+     [
+      "When I arrived, he ___ already left.",
+      "had"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Обязанность в прошлом",
+    [
+     [
+      "I ___ to work late yesterday.",
+      "had"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Совет: «лучше бы ты»",
+    [
+     [
+      "You ___ better go home.",
+      "had"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Услуга: «мне подстригли волосы»",
+    [
+     [
+      "I ___ my hair cut yesterday.",
+      "had"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Третье условное",
+    [
+     [
+      "If I ___ known, I would have come.",
+      "had"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Сожаление о прошлом",
+    [
+     [
+      "I wish I ___ studied more.",
+      "had"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Инверсия вместо if",
+    [
+     [
+      "___ I known, I would have helped.",
+      "Had"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Hardly … when: прошедшее",
+    [
+     [
+      "Hardly ___ he left when it rained.",
+      "had"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "f": [
+   "have had",
+   "has had",
+   "had had"
+  ],
+  "n": "perfect от have",
+  "g": "aux",
+  "c": [
+   [
+    1,
+    "Present Perfect: I / you / we / they",
+    [
+     [
+      "I ___ had a cold this week.",
+      "have"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Present Perfect: he / she / it",
+    [
+     [
+      "She ___ had a cold this week.",
+      "has"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Past Perfect: «до этого имел»",
+    [
+     [
+      "He ___ had a cold before the trip.",
+      "had"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Вопрос Present Perfect",
+    [
+     [
+      "___ you had breakfast?",
+      "Have"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Вопрос Present Perfect: she",
+    [
+     [
+      "___ she had a chance?",
+      "Has"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Отрицание",
+    [
+     [
+      "I haven’t ___ lunch yet.",
+      "had"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Past Perfect: два прошедших",
+    [
+     [
+      "She ___ had a car before she moved.",
+      "had"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Срок: for",
+    [
+     [
+      "We ___ had this car for five years.",
+      "have"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Косвенная речь",
+    [
+     [
+      "He said he ___ had enough.",
+      "had"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Раздражение: «с меня хватит»",
+    [
+     [
+      "She ___ had enough of it!",
+      "has"
+     ]
+    ]
+   ],
+   [
+    6,
+    "До момента в прошлом",
+    [
+     [
+      "Before the war, he ___ had a farm.",
+      "had"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Результат к дате",
+    [
+     [
+      "By 2010 she had ___ three jobs.",
+      "had"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "f": [
    "can",
    "must",
    "should"
@@ -4518,6 +4961,838 @@
      [
       "___ have been many changes.",
       "There"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "f": [
+   "there",
+   "their",
+   "they’re"
+  ],
+  "n": "ловушка: there / their / they're",
+  "g": "trap",
+  "c": [
+   [
+    1,
+    "Место: «там»",
+    [
+     [
+      "Put the bag ___.",
+      "there"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Принадлежность: «их»",
+    [
+     [
+      "This is ___ house.",
+      "their"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Они + являются",
+    [
+     [
+      "___ my friends.",
+      "They're"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Оборот «имеется»",
+    [
+     [
+      "___ is a cat in the garden.",
+      "There"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Принадлежность: «их собака»",
+    [
+     [
+      "___ dog is big.",
+      "Their"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Сокращение: они + являются",
+    [
+     [
+      "I think ___ late.",
+      "they're"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Принадлежность перед существительным",
+    [
+     [
+      "They love ___ children.",
+      "their"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Указание на место вдалеке",
+    [
+     [
+      "Look over ___!",
+      "there"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Сокращение + глагол с -ing",
+    [
+     [
+      "___ coming tomorrow.",
+      "They're"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Оборот «имеются» в вопросе",
+    [
+     [
+      "Are ___ any questions?",
+      "there"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Принадлежность при «каждый из»",
+    [
+     [
+      "Some students forgot ___ books.",
+      "their"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Сокращение в придаточном",
+    [
+     [
+      "I know ___ not telling the truth.",
+      "they're"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Единственное число: их = его/её",
+    [
+     [
+      "Someone left ___ umbrella.",
+      "their"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Формально: «следовательно, там»",
+    [
+     [
+      "Hello ___, everyone!",
+      "there"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "f": [
+   "to",
+   "too",
+   "two"
+  ],
+  "n": "ловушка: to / too / two",
+  "g": "trap",
+  "c": [
+   [
+    1,
+    "Направление",
+    [
+     [
+      "I go ___ school.",
+      "to"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Тоже (в конце)",
+    [
+     [
+      "I like it ___.",
+      "too"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Число",
+    [
+     [
+      "I have ___ brothers.",
+      "two"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Слишком + прилагательное",
+    [
+     [
+      "It is ___ cold.",
+      "too"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Инфинитив: «хочу»",
+    [
+     [
+      "I want ___ sleep.",
+      "to"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Слишком много",
+    [
+     [
+      "There are ___ many people.",
+      "too"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Время: «без десяти»",
+    [
+     [
+      "It is ten ___ five.",
+      "to"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Адресат",
+    [
+     [
+      "Give it ___ me.",
+      "to"
+     ]
+    ]
+   ],
+   [
+    4,
+    "«Вдвоём»",
+    [
+     [
+      "The ___ of us are friends.",
+      "two"
+     ]
+    ]
+   ],
+   [
+    4,
+    "«И она тоже» в середине фразы",
+    [
+     [
+      "She, ___, agreed.",
+      "too"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Слишком … чтобы",
+    [
+     [
+      "He is ___ tired to work.",
+      "too"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Смягчение в отрицании",
+    [
+     [
+      "I’m not ___ sure.",
+      "too"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Столик на двоих",
+    [
+     [
+      "A table for ___.",
+      "two"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Пословица: «двое — компания»",
+    [
+     [
+      "___ is company, three is a crowd.",
+      "Two"
+     ]
+    ]
+   ],
+   [
+    6,
+    "«Слишком хорошо, чтобы быть правдой»",
+    [
+     [
+      "It was ___ good to be true.",
+      "too"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "f": [
+   "its",
+   "it’s"
+  ],
+  "n": "ловушка: its / it's",
+  "g": "trap",
+  "c": [
+   [
+    1,
+    "Принадлежность: «его» (о животном)",
+    [
+     [
+      "The dog wags ___ tail.",
+      "its"
+     ]
+    ]
+   ],
+   [
+    1,
+    "it + is",
+    [
+     [
+      "___ cold today.",
+      "It's"
+     ]
+    ]
+   ],
+   [
+    2,
+    "it + is: «это»",
+    [
+     [
+      "___ a book.",
+      "It's"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Принадлежность: цвет",
+    [
+     [
+      "The car has lost ___ colour.",
+      "its"
+     ]
+    ]
+   ],
+   [
+    3,
+    "it + has (Perfect)",
+    [
+     [
+      "___ been a long day.",
+      "It's"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Принадлежность: название",
+    [
+     [
+      "The company changed ___ name.",
+      "its"
+     ]
+    ]
+   ],
+   [
+    4,
+    "«Пора»",
+    [
+     [
+      "___ time to go.",
+      "It's"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Принадлежность в перечислении",
+    [
+     [
+      "The house and ___ garden are old.",
+      "its"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Формальное подлежащее",
+    [
+     [
+      "___ hard to say.",
+      "It's"
+     ]
+    ]
+   ],
+   [
+    5,
+    "it + has + V3",
+    [
+     [
+      "___ become difficult.",
+      "It's"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Принадлежность: «собственный»",
+    [
+     [
+      "The country has ___ own laws.",
+      "its"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Оговорка",
+    [
+     [
+      "___ not that I dislike it.",
+      "It's"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "f": [
+   "then",
+   "than"
+  ],
+  "n": "ловушка: then / than",
+  "g": "trap",
+  "c": [
+   [
+    1,
+    "Сравнение",
+    [
+     [
+      "She is older ___ me.",
+      "than"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Потом",
+    [
+     [
+      "First eat, ___ sleep.",
+      "then"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Сравнение: «меньше»",
+    [
+     [
+      "It costs less ___ ten euros.",
+      "than"
+     ]
+    ]
+   ],
+   [
+    2,
+    "В то время",
+    [
+     [
+      "I was young ___.",
+      "then"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Последовательность",
+    [
+     [
+      "I called him, and ___ he came.",
+      "then"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Сравнение: «больше»",
+    [
+     [
+      "He knows more ___ I do.",
+      "than"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Следствие в условии",
+    [
+     [
+      "If you want, ___ come.",
+      "then"
+     ]
+    ]
+   ],
+   [
+    4,
+    "«Скорее … чем»",
+    [
+     [
+      "I’d walk rather ___ drive.",
+      "than"
+     ]
+    ]
+   ],
+   [
+    5,
+    "«С тех пор»",
+    [
+     [
+      "Since ___ he has changed.",
+      "then"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Инверсия: «едва… как»",
+    [
+     [
+      "No sooner had he left ___ it rained.",
+      "than"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Вывод: «значит»",
+    [
+     [
+      "If A equals B and B equals C, ___ A equals C.",
+      "then"
+     ]
+    ]
+   ],
+   [
+    6,
+    "«Кроме, иначе чем»",
+    [
+     [
+      "I have no choice other ___ to wait.",
+      "than"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "f": [
+   "your",
+   "you’re"
+  ],
+  "n": "ловушка: your / you're",
+  "g": "trap",
+  "c": [
+   [
+    1,
+    "Принадлежность",
+    [
+     [
+      "What is ___ name?",
+      "your"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Ты + являешься",
+    [
+     [
+      "___ my friend.",
+      "You're"
+     ]
+    ]
+   ],
+   [
+    2,
+    "you + are: «опять опоздал»",
+    [
+     [
+      "___ late again!",
+      "You're"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Принадлежность: вопрос",
+    [
+     [
+      "Is this ___ bag?",
+      "your"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Принадлежность перед существительным",
+    [
+     [
+      "Open ___ book.",
+      "your"
+     ]
+    ]
+   ],
+   [
+    3,
+    "you + are + -ing",
+    [
+     [
+      "___ waiting for me.",
+      "You're"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Предположение",
+    [
+     [
+      "I think ___ right.",
+      "you're"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Благодарность",
+    [
+     [
+      "Thank you for ___ help.",
+      "your"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Слух: «собираешься»",
+    [
+     [
+      "I hear ___ going abroad.",
+      "you're"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Благодарность в письме",
+    [
+     [
+      "Thank you for ___ letter.",
+      "your"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Условие",
+    [
+     [
+      "If ___ ready, we can start.",
+      "you're"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Притяжательное перед герундием",
+    [
+     [
+      "Do you mind ___ coming?",
+      "your"
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "f": [
+   "whose",
+   "who’s"
+  ],
+  "n": "ловушка: whose / who's",
+  "g": "trap",
+  "c": [
+   [
+    1,
+    "Чей",
+    [
+     [
+      "___ bag is this?",
+      "Whose"
+     ]
+    ]
+   ],
+   [
+    1,
+    "Кто + является",
+    [
+     [
+      "___ that?",
+      "Who's"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Кто + is: «кто твой учитель»",
+    [
+     [
+      "___ your teacher?",
+      "Who's"
+     ]
+    ]
+   ],
+   [
+    2,
+    "Чей: вопрос с существительным",
+    [
+     [
+      "___ book is this?",
+      "Whose"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Кто + has: «у кого есть»",
+    [
+     [
+      "___ got a pen?",
+      "Who's"
+     ]
+    ]
+   ],
+   [
+    3,
+    "Чей: без существительного",
+    [
+     [
+      "___ is this?",
+      "Whose"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Относительное: «чей сын»",
+    [
+     [
+      "The woman ___ son is a doctor lives here.",
+      "whose"
+     ]
+    ]
+   ],
+   [
+    4,
+    "Кто + is + -ing",
+    [
+     [
+      "___ coming tonight?",
+      "Who's"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Относительное: человек",
+    [
+     [
+      "I know a man ___ dog can talk.",
+      "whose"
+     ]
+    ]
+   ],
+   [
+    5,
+    "Кто + has + V3",
+    [
+     [
+      "___ been here before?",
+      "Who's"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Относительное: неодушевлённое",
+    [
+     [
+      "A house ___ roof is red lies there.",
+      "whose"
+     ]
+    ]
+   ],
+   [
+    6,
+    "Косвенный вопрос",
+    [
+     [
+      "I wonder ___ at the door.",
+      "who's"
      ]
     ]
    ]
