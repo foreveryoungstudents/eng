@@ -4704,26 +4704,26 @@ const L2P = {
   you:{cx:'ты сам(а), вы сами',s:'you',o:'you',d:'your',r:'yours',x:'yourself',b:'are',v:'like',do:'do',cs:'ты, вы',co:'тебя, тебе, тобой; вас, вам, вами',cd:'твой, твоя, твоё, твои; ваш, ваша, ваше, ваши'},
   he:{cx:'он сам',s:'he',o:'him',d:'his',r:'his',x:'himself',b:'is',v:'likes',do:'does',cs:'он',co:'его, ему, им',cd:'его'},
   she:{cx:'она сама',s:'she',o:'her',d:'her',r:'hers',x:'herself',b:'is',v:'likes',do:'does',cs:'она',co:'её, ей',cd:'её'},
-  we:{cx:'мы сами',s:'we',o:'us',d:'our',r:'ours',x:'ourselves',b:'are',v:'like',do:'do',cs:'мы',co:'нас, нам, нами',cd:'наш, наша, наше, наши'},
+  we:{cx:'мы сами',s:'we',o:'us',d:'our',r:'ours',x:'ourselves',b:'are',v:'like',do:'do',cs:'мы',co:'нас, нам, нами',l:"let us|let's",cd:'наш, наша, наше, наши'},
   they:{cx:'они сами',s:'they',o:'them',d:'their',r:'theirs',x:'themselves',b:'are',v:'like',do:'do',cs:'они',co:'их, им, ими',cd:'их'}
 };
-// [уровень, ключ подсказки слева, флаги (sg — только ед. число, ny — не для you), случай, [[English, русский перевод], …], ответ (s/o/d/r/x; «|» — допустимые), смысловой/стилевой нюанс]
+// [уровень, ключ подсказки слева, флаги (sg — только ед. число, ny — не для you, we — только для we), случай, [[English, русский перевод], …], ответ (s/o/d/r/x; «|» — допустимые), смысловой/стилевой нюанс]
 const L2R = [
  [1,'s','','Подлежащее: кто делает',[['___ {v} tea.','{S} {love} чай.'],['___ {v} music.','{S} {love} музыку.'],['___ {v} dogs.','{S} {love} собак.']],'s',''],
  [1,'s','','Подлежащее при be',[['___ {b} at home.','{S} дома.'],['___ {b} here.','{S} здесь.'],['___ {b} ready.','{S} {ready}.']],'s',''],
  [1,'o','','Дополнение: на кого направлено действие',[['Anna knows ___ well.','Анна хорошо знает {acc}.'],['Tom called ___ yesterday.','Том вчера позвонил {dat}.'],['My mother loves ___.','Моя мама любит {acc}.']],'o',''],
  [1,'d','','Принадлежность: перед существительным',[['This is ___ phone.','Это {pm} телефон.'],['___ car is new.','{pf} машина новая.'],['Where is ___ book?','Где {pf} книга?']],'d',''],
- [2,'r','','Принадлежность: вместо существительного',[['The phone is ___.','Этот телефон — {pm}.'],['That house is ___.','Тот дом — {pm}.'],['The book on the table is ___.','Книга на столе — {pf}.']],'r',''],
+ [2,'r','','Принадлежность: вместо «притяжательное + существительное»',[['The phone is ___.','Этот телефон — {pm}.'],['That house is ___.','Тот дом — {pm}.'],['The book on the table is ___.','Книга на столе — {pf}.']],'r',''],
  [2,'o','','После предлога',[['Anna wants to come with ___.','Анна хочет пойти с {ins}.'],['This gift is for ___.','Этот подарок для {gen}.'],['Tom sat next to ___.','Том сидел рядом с {ins}.']],'o',''],
  [2,'s','sg','Подлежащее с именем',[['{N} and ___ live in Berlin.','{Nn} и {S} {live} в Берлине.'],['{N} and ___ are friends.','{Nn} и {S} — друзья.'],['{N} and ___ work together.','{Nn} и {S} {workp} вместе.']],'s',''],
  [2,'o','sg','Дополнение с именем',[['Anna invited Tom and ___.','Анна пригласила Тома и {acc}.'],['Tom saw Anna and ___.','Том увидел Анну и {acc}.'],['The teacher thanked Anna and ___.','Учитель поблагодарил Анну и {acc}.']],'o',''],
- [3,'o','','Предлог + «и»: между двумя',[['This is between {N} and ___.','Это останется между {Ni} и {ins}.'],['There is no difference between {N} and ___.','Между {Ni} и {ins} нет разницы.'],['Tom stood between {N} and ___.','Том стоял между {Ni} и {ins}.']],'o',''],
+ [3,'o','','Предлог + «и»: между двумя',[['This is between {N} and ___.','Это останется между {Ni} и {ins}.'],['There is no difference between {N} and ___.','Между {Ni} и {ins} нет разницы.'],['The teacher stood between {N} and ___.','Учитель стоял между {Ni} и {ins}.']],'o',''],
  [3,'s','sg','Парное отрицание',[['Neither ___ nor {N} is ready.','Ни {S}, ни {Nn} не готовы.'],['Neither ___ nor {N} knows the answer.','Ни {S}, ни {Nn} не знают ответа.'],['Neither ___ nor {N} likes coffee.','Ни {S}, ни {Nn} не любят кофе.']],'s',''],
  [3,'x','','Возвратное: действие на себя',[['{S} cut ___ yesterday.','Вчера {S} {cut}.'],['{S} hurt ___ at the gym.','{S} {hurt} в спортзале.'],['{S} enjoyed ___ at the party.','{S} {enjoyed} на вечеринке.']],'x','действие направлено на самого себя: форма на -self'],
  [3,'r','','Двойной притяжательный',[['Tom is a friend of ___.','Том — один из {pgp} друзей.'],['Anna is a colleague of ___.','Анна — одна из {pgp} коллег.'],['Is Tom a neighbour of ___?','Том — один из {pgp} соседей?']],'r','«один из многих»: of + абсолютная форма'],
  [3,'s','','Краткий ответ',[['Who wants tea? — ___!','Кто хочет чаю? — {S}!'],['Who broke the window? — ___!','Кто разбил окно? — {S}!'],['Who is ready? — ___!','Кто готов? — {S}!']],'o','разговорный стиль: форма дополнения'],
  [3,'s','','Краткий ответ',[['Who wants tea? — ___ {do}.','Кто хочет чаю? — {S}.'],['Who is ready? — ___ {b}.','Кто готов? — {S}.'],['Who likes jazz? — ___ {v}.','Кто любит джаз? — {S}.']],'s','строгий стиль: форма подлежащего с глаголом'],
- [3,'s','','«Это я»',[['Who is there? — It’s ___.','Кто там? — Это {S}.'],['Who is calling? — It’s ___.','Кто звонит? — Это {S}.'],['Who is at the door? — It’s ___.','Кто за дверью? — Это {S}.']],'o','разговорный стиль: форма дополнения'],
+ [3,'s','','Опознание: «Это {S}»',[['Who is there? — It’s ___.','Кто там? — Это {S}.'],['Who is calling? — It’s ___.','Кто звонит? — Это {S}.'],['Who is at the door? — It’s ___.','Кто за дверью? — Это {S}.']],'o','разговорный стиль: форма дополнения'],
  [4,'s','','Сравнение: than',[['Tom is taller than ___.','Том выше, чем {S}.'],['Anna works harder than ___.','Анна работает усерднее, чем {S}.'],['My brother is older than ___.','Мой брат старше, чем {S}.']],'o','разговорный стиль: форма дополнения'],
  [4,'s','','Сравнение: than',[['Tom is taller than ___ {b}.','Том выше, чем {S}.'],['Anna works harder than ___ {do}.','Анна работает усерднее, чем {S}.'],['My brother is older than ___ {b}.','Мой брат старше, чем {S}.']],'s','строгий стиль: форма подлежащего с глаголом'],
  [4,'s','','Равенство: as … as',[['Anna is as tired as ___.','Анна устала так же, как и {S}.'],['Tom is as busy as ___.','Том занят так же, как и {S}.'],['Anna is as tall as ___.','Анна такого же роста, как и {S}.']],'o','разговорный стиль: форма дополнения'],
@@ -4735,9 +4735,10 @@ const L2R = [
  [5,'d','ny','Перед герундием',[['Do you mind ___ opening the window?','Вы не возражаете против {pg} открывания окна?'],['Do you mind ___ joining us?','Вы не возражаете против {pg} присоединения к вам?'],['Would you mind ___ waiting here?','Вы не против {pg} ожидания здесь?']],'d','строгий книжный стиль: притяжательное; акцент на самом действии'],
  [5,'o','ny','Перед герундием',[['Do you mind ___ opening the window?','Вы не возражаете, если {S} {opn} окно?','против {gen}, {po} окно'],['Do you mind ___ joining us?','Вы не возражаете, если {S} {join} к вам?','против {gen}, {pj} к вам'],['Would you mind ___ waiting here?','Вы не против, если {S} {wait} здесь?','против {gen}, {pw} здесь']],'o','разговорный стиль: форма дополнения; акцент на том, кто действует'],
  [5,'s','','Согласие: «и … тоже»',[['Tom likes tea, and so {do} ___.','Том любит чай, и {S} тоже.'],['Anna lives in Berlin, and so {do} ___.','Анна живёт в Берлине, и {S} тоже.'],['Tom works hard, and so {do} ___.','Том много работает, и {S} тоже.']],'s',''],
- [6,'s','','Подлежащее после who',[['It is ___ who {b} to blame.','Именно {S} {blame}.'],['It is ___ who {b} responsible.','Именно {S} {resp}.'],['It is ___ who {b} wrong.','Именно {S} {wrong}.']],'s','формальный стиль: глагол согласуется с местоимением'],
- [6,'s','ny','Сослагательное: «на месте другого»',[['If ___ were you, I would wait.','Если бы {S} {was} на твоём месте, я бы подождал(а).'],['If ___ were you, I would stay.','Если бы {S} {was} на твоём месте, я бы остался(-лась).'],['If ___ were you, I would call.','Если бы {S} {was} на твоём месте, я бы позвонил(а).']],'s','нереальное условие: were для всех лиц'],
- [6,'x','','Усиление: «сам лично»',[['{S} said so ___.','{S} {self} так {said}.'],['{S} wrote it ___.','{S} {self} это {wrote}.'],['{S} saw it ___.','{S} {self} это {saw}.']],'x','усиление: «сам, лично»']
+ [6,'s','','Выделение: местоимение перед who',[['It is ___ who {b} to blame.','Именно {S} {blame}.'],['It is ___ who {b} responsible.','Именно {S} {resp}.'],['It is ___ who {b} wrong.','Именно {S} {wrong}.']],'s','формальный стиль: глагол после who согласуется с местоимением перед ним'],
+ [6,'s','ny','Сослагательное: «на месте другого»',[['If ___ were you, {s} would wait.','Если бы {S} {was} на твоём месте, {S} бы {bwait}.'],['If ___ were you, {s} would stay.','Если бы {S} {was} на твоём месте, {S} бы {bstay}.'],['If ___ were you, {s} would call.','Если бы {S} {was} на твоём месте, {S} бы {bcall}.']],'s','нереальное условие: were для всех лиц'],
+ [6,'x','','Усиление: «сам лично»',[['{S} said so ___.','{S} {self} так {said}.'],['{S} wrote it ___.','{S} {self} это {wrote}.'],['{S} saw it ___.','{S} {self} это {saw}.']],'x','усиление: «сам, лично»'],
+ [5,'o','we','Let us или let’s: «позвольте» и «давайте»',[['___ try again.','Позвольте нам попробовать ещё раз.'],['___ go first.','Позвольте нам пройти первыми.']],'l','let us и let’s: Let us — просьба к другому, «позвольте нам»; Let’s — предложение сделать вместе, «давайте»']
 ];
 const L2RU = {
   S:['я','ты','он','она','мы','они'], acc:['меня','тебя','его','её','нас','их'], dat:['мне','тебе','ему','ей','нам','им'],
@@ -4761,7 +4762,8 @@ const L2RU = {
   wait:['подожду','подождёшь','подождёт','подождёт','подождём','подождут'], lg:['Позвольте мне пройти вперёд','','Пусть он пройдёт вперёд','Пусть она пройдёт вперёд','Позвольте нам пройти вперёд','Пусть они пройдут вперёд'],
   lt:['Дайте мне попробовать','','Пусть он попробует','Пусть она попробует','Дайте нам попробовать','Пусть они попробуют'],
   ld:['Позвольте мне решить','','Пусть он решит','Пусть она решит','Позвольте нам решить','Пусть они решат'],
-  was:['был(а)','был(а)','был','была','были','были']
+  was:['был(а)','был(а)','был','была','были','были'],
+  bwait:['подождал(а)','подождал(а)','подождал','подождала','подождали','подождали'], bstay:['остался(-лась)','остался(-лась)','остался','осталась','остались','остались'], bcall:['позвонил(а)','позвонил(а)','позвонил','позвонила','позвонили','позвонили']
 };
 const L2NAMES = [['Anna','Анна','Анной'],['Tom','Том','Томом'],['my brother','мой брат','моим братом'],['my sister','моя сестра','моей сестрой']];
 const L2LAST = {};
@@ -4769,19 +4771,19 @@ function l2Gen(k) {
   const p = L2P[k], ki = ['I','you','he','she','we','they'].indexOf(k), pl = ki > 3;
   const cue = {s: p.cs, o: p.co, d: p.cd, r: p.cd, x: p.cx};
   return L2R.map((r, ix) => { const q = r.slice(); q.ix = ix; return q; })
-    .filter(r => !(r[2] === 'sg' && pl) && !(r[2] === 'ny' && k === 'you'))
+    .filter(r => !(r[2] === 'sg' && pl) && !(r[2] === 'ny' && k === 'you') && !(r[2] === 'we' && k !== 'we'))
     .map(r => {
       const lk = k + '#' + r.ix, n = r[4].length; let vi = Math.floor(Math.random() * n);
       if (n > 1 && L2LAST[lk] === vi) vi = (vi + 1 + Math.floor(Math.random() * (n - 1))) % n;  // каждый раз другое предложение
       L2LAST[lk] = vi;
       const nm = L2NAMES[Math.floor(Math.random() * L2NAMES.length)];
-      let t = r[4][vi][0].replace(/\{N\}/g, nm[0]).replace('{v}', p.v).replace('{b}', p.b).replace('{do}', p.do).replace('{S}', p.s[0].toUpperCase() + p.s.slice(1));
+      let t = r[4][vi][0].replace(/\{N\}/g, nm[0]).replace('{v}', p.v).replace('{b}', p.b).replace('{do}', p.do).replace('{s}', p.s).replace('{S}', p.s[0].toUpperCase() + p.s.slice(1));
       if (t[0] !== '_') t = t[0].toUpperCase() + t.slice(1);
       const fill = x => x.replace(/\{(\w+)\}/g, (m, w) => w === 'Nn' ? nm[1] : w === 'Ni' ? nm[2] : L2RU[w] ? L2RU[w][ki] : m);
       let ru = fill(r[4][vi][1]);
       ru = ru[0].toUpperCase() + ru.slice(1);
       const gl = r[4][vi][2] ? '; буквально — «' + fill(r[4][vi][2]) + '»' : '';
-      return [r[0], r[3], t, [...new Set(r[5].split('|').map(a => p[a]))].join('|'), ru + (r[6] ? ' (' + r[6] + gl + ')' : ''), r.ix, p.s + ' (' + cue[r[1]] + ')'];
+      return [r[0], fill(r[3]), t, [...new Set(r[5].split('|').map(a => p[a]))].join('|'), ru + (r[6] ? ' (' + r[6] + gl + ')' : ''), r.ix, p.s + ' (' + cue[r[1]] + ')'];
     });
 }
 function renderL2Grid(grid) {
@@ -4819,7 +4821,7 @@ function l2Row(c, ix) {
 function openL2(i) {
   const c = L2[i]; L2S = {i, c};
   const n = c.gen ? l2Gen(c.f[0]).map(r => r[5]) : c.c.map((_, ix) => ix);
-  const data = n.map(ix => l2Row(c, ix)).filter(Boolean);
+  const data = n.map(ix => l2Row(c, ix)).filter(Boolean).sort((a, b) => a[0] - b[0]);
   const m = l2Modal();
   m.innerHTML = `<div class="modal" style="max-width:640px"><div class="l2-head" data-g="${c.g}">${c.f.map(w => l2W(c, w)).join(', ')}<small>${c.n} · ☆ справа — добавить конструкцию в тест</small></div><table class="l2-t">${l2Rows(data, false)}</table><div id="l2Fb"></div><button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2(${i})">Новые предложения</button> <button class="btn" onclick="closeModal('l2Modal')">Закрыть</button></div>`;
   m.classList.add('show');
