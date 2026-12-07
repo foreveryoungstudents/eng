@@ -1117,7 +1117,11 @@
 
 .l2-tile.first:hover::after{content:attr(data-cat);position:absolute;left:-3px;bottom:calc(100% + 4px);padding:2px 8px;border-radius:var(--radius-sm);background:var(--btn-bg);color:var(--btn-text);font-size:11px;letter-spacing:.4px;z-index:5}
 .l2-head{padding:2px 0 10px 12px;border-left:3px solid var(--c);margin-bottom:6px}
-.l2-head b{font-size:20px;font-weight:500;color:var(--title);cursor:pointer;letter-spacing:.3px}
+.l2-head b{font-size:20px;font-weight:500;color:var(--title);letter-spacing:.3px}
+.l2-w{position:relative;display:inline-flex;align-items:center;gap:4px}
+.l2-w[data-ipa]:hover::after{content:attr(data-ipa);position:absolute;top:calc(100% + 4px);left:0;padding:2px 9px;border-radius:var(--radius-sm);background:var(--btn-bg);color:var(--btn-text);font-size:13px;font-weight:400;letter-spacing:.3px;white-space:nowrap;z-index:6}
+.l2-spk{background:none;border:0;cursor:pointer;color:var(--text-muted);padding:2px;line-height:0;transition:color .12s}
+.l2-spk:hover{color:var(--title)}
 .l2-head small{display:block;margin-top:2px;font-size:12px;color:var(--text-muted);font-style:italic}
 .l2-t{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:14px}
 .l2-t td{padding:9px 6px;border-bottom:0.5px solid var(--border);vertical-align:middle}
@@ -4752,6 +4756,11 @@ function renderL2Grid(grid) {
 }
 const l2Tests = () => { try { return new Set(JSON.parse(localStorage.getItem('l2_test') || '[]')); } catch (e) { return new Set(); } };
 const l2Clean = t => t ? t.replace(/\(([^():]*):[^()]*\)\s*$/, '($1)') : '';
+const L2_SPK = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
+function l2W(c, w) {
+  const p = c.ipa && c.ipa[w];
+  return `<span class="l2-w"${p ? ` data-ipa="${p}"` : ''}><b>${w}</b><button class="l2-spk" title="Послушать" onclick="speak('${w}')">${L2_SPK}</button></span>`;
+}
 function l2Modal() {
   let m = document.getElementById('l2Modal');
   if (!m) { m = document.createElement('div'); m.className = 'modal-overlay'; m.id = 'l2Modal'; document.body.appendChild(m); m.onclick = e => { if (e.target === m) closeModal('l2Modal'); }; }
@@ -4776,7 +4785,7 @@ function openL2(i) {
   const n = c.gen ? l2Gen(c.f[0]).map(r => r[5]) : c.c.map((_, ix) => ix);
   const data = n.map(ix => l2Row(c, ix)).filter(Boolean);
   const m = l2Modal();
-  m.innerHTML = `<div class="modal" style="max-width:640px"><div class="l2-head" data-g="${c.g}">${c.f.map(w => `<b onclick="speak('${w}')">${w}</b>`).join(', ')}<small>${c.n} · ☆ справа — добавить конструкцию в тест</small></div><table class="l2-t">${l2Rows(data, false)}</table><div id="l2Fb"></div><button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2(${i})">Новые предложения</button> <button class="btn" onclick="closeModal('l2Modal')">Закрыть</button></div>`;
+  m.innerHTML = `<div class="modal" style="max-width:640px"><div class="l2-head" data-g="${c.g}">${c.f.map(w => l2W(c, w)).join(', ')}<small>${c.n} · ☆ справа — добавить конструкцию в тест</small></div><table class="l2-t">${l2Rows(data, false)}</table><div id="l2Fb"></div><button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2(${i})">Новые предложения</button> <button class="btn" onclick="closeModal('l2Modal')">Закрыть</button></div>`;
   m.classList.add('show');
 }
 function openL2Test() {
