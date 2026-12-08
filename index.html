@@ -4815,8 +4815,8 @@ function l2Rows(data, test) {
     const tx = m ? m[1] : tr || '';
     let nt = m ? m[2] : '';
     if (test && nt) nt = nt.split(':')[0];
-    const on = st.has(key), cu = test && cue ? cue.split(' - ')[0] : cue;  // в тесте форма-ответ после тире скрыта
-    return h + `<tr><td class="d">${d}${cu ? `<div class="cu">${cu}</div>` : ''}${nt ? `<div class="nt">${nt}</div>` : ''}</td><td>${t.replace('___', `<input data-a="${a}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}${tx ? `<div class="tr">${tx}</div>` : ''}</td><td class="s"><button class="l2-star${on ? ' on' : ''}" title="В тест для самопроверки" onclick="l2Star('${key}',this)">${on ? '★' : '☆'}</button></td></tr>`; }).join('');
+    const on = st.has(key), cu = test && cue ? cue.split(' - ')[0] : cue, dd = (test === 'card' && tx) ? '' : d;  // в тесте форма-ответ после тире скрыта
+    return h + `<tr><td class="d">${dd}${cu ? `<div class="cu">${cu}</div>` : ''}${nt ? `<div class="nt">${nt}</div>` : ''}</td><td>${t.replace('___', `<input data-a="${a}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}${tx ? `<div class="tr">${tx}</div>` : ''}</td><td class="s"><button class="l2-star${on ? ' on' : ''}" title="В тест для самопроверки" onclick="l2Star('${key}',this)">${on ? '★' : '☆'}</button></td></tr>`; }).join('');
 }
 
 function l2Row(c, ix) {
@@ -4828,12 +4828,12 @@ function l2Row(c, ix) {
   L2LAST[lk] = vi; const x = r[2][vi];
   return [r[0], r[1], x[0].replace(/\{N\}/g, ['Anna', 'Tom', 'my wife'][Math.floor(Math.random() * 3)]), x[1], x[2], key];
 }
-function openL2(i) {
+function openL2(i, test) {
   const c = L2[i]; L2S = {i, c};
   const n = c.gen ? l2Gen(c.f[0]).map(r => r[5]) : c.c.map((_, ix) => ix);
   const data = n.map(ix => l2Row(c, ix)).filter(Boolean).sort((a, b) => a[0] - b[0]);
   const m = l2Modal();
-  m.innerHTML = `<div class="modal" style="max-width:640px"><div class="l2-head" data-g="${c.g}">${c.f.map(w => l2W(c, w)).join(', ')}<small>${c.n} · ☆ справа — добавить конструкцию в тест</small></div><table class="l2-t">${l2Rows(data, false)}</table><div id="l2Fb"></div><button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2(${i})">Новые предложения</button> <button class="btn" onclick="closeModal('l2Modal')">Закрыть</button></div>`;
+  m.innerHTML = `<div class="modal" style="max-width:640px"><div class="l2-head" data-g="${c.g}">${c.f.map(w => l2W(c, w)).join(', ')}<small>${test ? c.n + ' · режим теста: без объяснений и подсказок' : c.n + ' · ☆ справа — добавить конструкцию в тест'}</small></div><table class="l2-t">${l2Rows(data, test ? 'card' : false)}</table><div id="l2Fb"></div><button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2(${i}, ${!!test})">Новые предложения</button> <button class="btn" onclick="openL2(${i}, ${!test})">${test ? 'Режим карточки' : 'Режим теста'}</button> <button class="btn" onclick="closeModal('l2Modal')">Закрыть</button></div>`;
   m.classList.add('show');
 }
 function openL2Test() {
