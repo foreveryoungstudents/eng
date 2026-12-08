@@ -4696,6 +4696,7 @@ const L2_CAT = {pron:'Местоимения',det:'Артикли и опред�
 const l2Done = () => { try { return new Set(JSON.parse(localStorage.getItem('l2_done') || '[]')); } catch (e) { return new Set(); } };
 async function loadL2() {
   try { const r = await fetch('./data/level-2.json?v=' + Date.now()); if (r.ok) L2 = await r.json(); } catch (e) { console.warn('level-2.json:', e); }
+  l2PruneTests();
   if (state.currentLevel === '2') renderTopics();
 }
 
@@ -4816,18 +4817,40 @@ function l2Rows(data, test) {
     let nt = m ? m[2] : '';
     if (test && nt) nt = nt.split(':')[0];
     const on = st.has(key), cu = test && cue ? cue.split(' - ')[0] : cue, dd = (test === 'card' && tx) ? '' : d;  // в тесте форма-ответ после тире скрыта
-    return h + `<tr><td class="d">${dd}${cu ? `<div class="cu">${cu}</div>` : ''}${nt ? `<div class="nt">${nt}</div>` : ''}</td><td>${t.replace('___', `<input data-a="${a}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}${tx ? `<div class="tr">${tx}</div>` : ''}</td><td class="s"><button class="l2-star${on ? ' on' : ''}" title="В тест для самопроверки" onclick="l2Star('${key}',this)">${on ? '★' : '☆'}</button></td></tr>`; }).join('');
+    return h + `<tr><td class="d">${dd}${cu ? `<div class="cu">${cu}</div>` : ''}${nt ? `<div class="nt">${nt}</div>` : ''}</td><td>${t.replace('___', `<input data-a="${a}" autocomplete="off" onkeydown="if(event.key==='Enter')l2Check()">`)}${tx ? `<div class="tr">${tx}</div>` : ''}</td><td class="s"><button class="l2-star${on ? ' on' : ''}" title="В тест для самопроверки" onclick="l2Star('${encodeURIComponent(key).replace(/'/g, '%27')}',this)">${on ? '★' : '☆'}</button></td></tr>`; }).join('');
 }
 
+// Ключ конструкции в тесте — по содержанию случая (карточка + описание + ответ), а не по номеру:
+// правки и перестановки в level-2.json больше не ломают сохранённые звёздочки.
+function l2Key(c, desc, ans) { return (c.id || c.f.join()) + '#' + desc + '|' + ans; }
+function l2SKey(c, cs) { return l2Key(c, cs[1], cs[2][0][1] + '|' + cs[2][0][0]); }
+function l2GenKey(c, x) { const m = x[4].match(/\(([^()]*)\)\s*$/); return l2Key(c, x[1] + '|' + (m ? m[1].split(':')[0] : ''), x[3]); }
 function l2Row(c, ix) {
-  const ck = c.id || c.f.join(), key = ck + '#' + ix;
-  if (c.gen) { const x = l2Gen(c.f[0]).find(r => r[5] === ix); return x && [x[0], x[1], x[2], x[3], x[4], key, x[6]]; }
+  if (c.gen) { const x = l2Gen(c.f[0]).find(r => r[5] === ix); return x && [x[0], x[1], x[2], x[3], x[4], l2GenKey(c, x), x[6]]; }
   const r = c.c[ix]; if (!r) return null;
-  const lk = ck + '#' + ix, n = r[2].length; let vi = Math.floor(Math.random() * n);
-  if (n > 1 && L2LAST[lk] === vi) vi = (vi + 1 + Math.floor(Math.random() * (n - 1))) % n;  // каждый раз другое предложение
-  L2LAST[lk] = vi; const x = r[2][vi];
+  const key = l2SKey(c, r), n = r[2].length; let vi = Math.floor(Math.random() * n);
+  if (n > 1 && L2LAST[key] === vi) vi = (vi + 1 + Math.floor(Math.random() * (n - 1))) % n;  // каждый раз другое предложение
+  L2LAST[key] = vi; const x = r[2][vi];
   return [r[0], r[1], x[0].replace(/\{N\}/g, ['Anna', 'Tom', 'my wife'][Math.floor(Math.random() * 3)]), x[1], x[2], key];
 }
+// Находит случай по сохранённому ключу (понимает и старые ключи «карточка#номер»)
+function l2Find(key) {
+  const c = L2.find(e => key.startsWith((e.id || e.f.join()) + '#')); if (!c) return null;
+  const tail = key.slice((c.id || c.f.join()).length + 1);
+  if (/^\d+$/.test(tail)) return l2Row(c, +tail);
+  if (c.gen) { const x = l2Gen(c.f[0]).find(r => l2GenKey(c, r) === key); return x && l2Row(c, x[5]); }
+  const ix = c.c.findIndex(cs => l2SKey(c, cs) === key);
+  return ix < 0 ? null : l2Row(c, ix);
+}
+// Убирает из теста конструкции, которых больше нет, и обновляет счётчик на кнопке
+function l2PruneTests() {
+  if (!L2.length) return;
+  const st = l2Tests(), out = new Set();
+  st.forEach(k => { const r = l2Find(k); if (r) out.add(r[5]); });
+  if (out.size !== st.size || [...out].some(k => !st.has(k))) localStorage.setItem('l2_test', JSON.stringify([...out]));
+  syncL2Toolbar();
+}
+
 function openL2(i, test) {
   const c = L2[i]; L2S = {i, c};
   const n = c.gen ? l2Gen(c.f[0]).map(r => r[5]) : c.c.map((_, ix) => ix);
@@ -4838,13 +4861,15 @@ function openL2(i, test) {
 }
 function openL2Test() {
   L2S = {test: true, c: {f: []}};
-  const data = [...l2Tests()].map(k => { const j = k.lastIndexOf('#'), c = L2.find(e => (e.id || e.f.join()) === k.slice(0, j)); return c && l2Row(c, +k.slice(j + 1)); }).filter(Boolean);
+  l2PruneTests();
+  const data = [...l2Tests()].map(l2Find).filter(Boolean);
   data.sort(() => Math.random() - .5);
   const m = l2Modal();
   m.innerHTML = `<div class="modal" style="max-width:640px"><div class="l2-head" data-g="trap"><b>Тест для самопроверки</b><small>${data.length ? 'Подсказки с ответами скрыты · ★ справа — убрать из теста' : 'Пока пусто: в карточках нажмите ☆ у нужной конструкции'}</small></div><table class="l2-t">${l2Rows(data, true)}</table><div id="l2Fb"></div>${data.length ? '<button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2Test()">Перемешать</button> ' : ''}<button class="btn" onclick="closeModal('l2Modal');renderTopics()">Закрыть</button></div>`;
   m.classList.add('show');
 }
 function l2Star(key, btn) {
+  key = decodeURIComponent(key);
   const st = l2Tests(); if (st.has(key)) st.delete(key); else st.add(key);
   localStorage.setItem('l2_test', JSON.stringify([...st]));
   const on = st.has(key); btn.textContent = on ? '★' : '☆'; btn.classList.toggle('on', on); syncL2Toolbar();
