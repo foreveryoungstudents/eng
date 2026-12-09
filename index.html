@@ -1126,6 +1126,7 @@
 .l2-t{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:14px}
 .l2-t td{padding:9px 6px;border-bottom:0.5px solid var(--border);vertical-align:middle}
 .l2-t .lv{padding-top:16px;border:0;font-size:11px;letter-spacing:.8px;text-transform:uppercase;color:var(--text-soft)}
+.l2-warn{flex:1 1 100%;padding:8px 12px;border:0.5px solid var(--danger);border-radius:var(--radius-sm);background:var(--danger-soft);color:var(--danger);font-size:13px;line-height:1.4}
 .l2-testbtn{border-style:dashed;border-left-width:.5px;font-weight:500;color:var(--title)}
 .l2-t .s{width:46px;text-align:center}
 .l2-star{background:none;border:0;cursor:pointer;color:var(--text-muted);font-size:26px;line-height:1;padding:0 4px;transition:transform .12s,color .12s}
@@ -4690,15 +4691,16 @@ document.querySelectorAll('.modal-overlay').forEach(m => {
 })();
 </script>
 <script>
-// ===== Уровень 2: клетка = набор форм; карточка = таблица случаев (данные: data/level-2.json) =====
-let L2 = [], L2S = null, L2G = {};
+// ===== Уровень 2: клетка = набор форм; карточка = таблица случаев (данные: data/level-2/*.json) =====
+let L2 = [], L2S = null, L2G = {}, L2FAIL = [];  // L2FAIL — файлы, которые не удалось загрузить
 const L2_CAT = {pron:'Местоимения',det:'Артикли и определители',prep:'Предлоги',conj:'Союзы',q:'Вопросительные слова',aux:'Вспомогательные глаголы',modal:'Модальные глаголы',part:'Частицы и конструкции',adv:'Наречия и связки',trap:'Пары-ловушки'};
 const l2Done = () => { try { return new Set(JSON.parse(localStorage.getItem('l2_done') || '[]')); } catch (e) { return new Set(); } };
 async function loadL2() {
   // data/level-2/index.json — список файлов карточек; каждая карточка — свой файл data/level-2/NN-слова.json.
   // Карточка с полем gen строится генератором по общему файлу правил (data/level-2/_….json), формы — в самой карточке.
+  L2FAIL = [];
   const base = './data/level-2/', bust = '?v=' + Date.now();
-  const get = async f => { try { const x = await fetch(base + f + bust); if (x.ok) return await x.json(); } catch (e) { /* ниже — предупреждение */ } console.warn('level-2: не загружен ' + f); return null; };
+  const get = async f => { try { const x = await fetch(base + f + bust); if (x.ok) return await x.json(); } catch (e) { /* ниже — предупреждение */ } L2FAIL.push(f); console.warn('level-2: не загружен ' + f); return null; };
   try {
     const files = await get('index.json');
     if (files) L2 = (await Promise.all(files.map(get))).filter(Boolean);
@@ -4730,9 +4732,10 @@ function l2Gen(c) {
     });
 }
 function renderL2Grid(grid) {
-  if (!L2.length) { grid.innerHTML = '<div class="empty-state">Не найдены карточки в data/level-2/</div>'; return; }
+  const warn = L2FAIL.length ? `<div class="l2-warn">⚠ Не загружено файлов: ${L2FAIL.length} (${L2FAIL.join(', ')}). Проверьте папку data/level-2/ и список в index.json — эти карточки не показаны.</div>` : '';
+  if (!L2.length) { grid.innerHTML = warn || '<div class="empty-state">Не найдены карточки в data/level-2/</div>'; return; }
   const done = l2Done(), seen = {};
-  grid.innerHTML = L2.map((c, i) => { const first = !seen[c.g]; seen[c.g] = 1;
+  grid.innerHTML = warn + L2.map((c, i) => { const first = !seen[c.g]; seen[c.g] = 1;
     return `<div class="l2-tile${first ? ' first' : ''}" data-g="${c.g}" data-cat="${L2_CAT[c.g]}" onclick="openL2(${i})">${c.f.join(', ')}${done.has(c.id || c.f.join()) ? '<i>✓</i>' : ''}</div>`; }).join('');
 }
 const l2Tests = () => { try { return new Set(JSON.parse(localStorage.getItem('l2_test') || '[]')); } catch (e) { return new Set(); } };
@@ -4749,8 +4752,10 @@ function l2Modal() {
 }
 function l2Rows(data, test) {
   const st = l2Tests(); let last = -1;
-  return data.map(([lv, d, t, a, tr, key, cue]) => { let h = '';
-    if (!test && lv && lv !== last) { last = lv; h = `<tr><td class="lv" colspan="3">Уровень ${lv}</td></tr>`; }
+  return data.map(([lv, d, t, a, tr, key, cue, grp]) => { let h = '';
+    // заголовки: если у случаев есть ситуация (4-й элемент) — по ситуациям, иначе по уровням
+    const gk = grp || lv;
+    if (!test && gk && gk !== last) { last = gk; h = `<tr><td class="lv" colspan="3">${grp || 'Уровень ' + lv}</td></tr>`; }
     // перевод — справа, чистый; пояснение «(нюанс: подсказка)» — слева, под описанием случая
     const m = tr ? tr.match(/^(.*)\s\(([^()]*)\)\s*$/) : null;
     const tx = m ? m[1] : tr || '';
@@ -4761,7 +4766,7 @@ function l2Rows(data, test) {
 }
 
 // Ключ конструкции в тесте — по содержанию случая (карточка + описание + ответ), а не по номеру:
-// правки и перестановки в level-2.json больше не ломают сохранённые звёздочки.
+// правки и перестановки в данных больше не ломают сохранённые звёздочки.
 function l2Key(c, desc, ans) { return (c.id || c.f.join()) + '#' + desc + '|' + ans; }
 function l2SKey(c, cs) { return l2Key(c, cs[1], cs[2][0][1] + '|' + cs[2][0][0]); }
 function l2GenKey(c, x) { const m = x[4].match(/\(([^()]*)\)\s*$/); return l2Key(c, x[1] + '|' + (m ? m[1].split(':')[0] : ''), x[3]); }
@@ -4771,7 +4776,7 @@ function l2Row(c, ix) {
   const key = l2SKey(c, r), n = r[2].length; let vi = Math.floor(Math.random() * n);
   if (n > 1 && L2LAST[key] === vi) vi = (vi + 1 + Math.floor(Math.random() * (n - 1))) % n;  // каждый раз другое предложение
   L2LAST[key] = vi; const x = r[2][vi];
-  return [r[0], r[1], x[0].replace(/\{N\}/g, ['Anna', 'Tom', 'my wife'][Math.floor(Math.random() * 3)]), x[1], x[2], key];
+  return [r[0], r[1], x[0].replace(/\{N\}/g, ['Anna', 'Tom', 'my wife'][Math.floor(Math.random() * 3)]), x[1], x[2], key, '', r[3]];  // r[3] — ситуация (необязательная группа)
 }
 // Находит случай по сохранённому ключу (понимает и старые ключи «карточка#номер»)
 function l2Find(key) {
@@ -4794,7 +4799,8 @@ function l2PruneTests() {
 function openL2(i, test) {
   const c = L2[i]; L2S = {i, c};
   const n = c.gen ? l2Gen(c).map(r => r[5]) : c.c.map((_, ix) => ix);
-  const data = n.map(ix => l2Row(c, ix)).filter(Boolean).sort((a, b) => a[0] - b[0]);
+  const data = n.map(ix => l2Row(c, ix)).filter(Boolean);
+  if (c.gen || !c.c.some(x => x[3])) data.sort((a, b) => a[0] - b[0]);  // карточки с ситуациями идут в порядке файла
   const m = l2Modal();
   m.innerHTML = `<div class="modal" style="max-width:640px"><div class="l2-head" data-g="${c.g}">${c.f.map(w => l2W(c, w)).join(', ')}<small>${test ? c.n + ' · режим теста: без объяснений и подсказок' : c.n + ' · ☆ справа — добавить конструкцию в тест'}</small></div><table class="l2-t">${l2Rows(data, test ? 'card' : false)}</table><div id="l2Fb"></div><button class="btn primary" onclick="l2Check()">Проверить</button> <button class="btn" onclick="openL2(${i}, ${!!test})">Новые предложения</button> <button class="btn" onclick="openL2(${i}, ${!test})">${test ? 'Режим карточки' : 'Режим теста'}</button> <button class="btn" onclick="closeModal('l2Modal')">Закрыть</button></div>`;
   m.classList.add('show');
