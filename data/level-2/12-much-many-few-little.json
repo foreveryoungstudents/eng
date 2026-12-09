@@ -1,0 +1,42 @@
+{
+ "id": "much,many,few,little",
+ "n": "количество",
+ "g": "det",
+ "f": ["much","many","few","little"],
+ "ipa": {"much":"/mʌtʃ/","many":"/ˈmeni/","few":"/fjuː/","little":"/ˈlɪtl/"},
+ "c": [
+  [1, "Неисчисляемое в вопросе", [
+    ["How ___ water do you need?","much"]
+  ]],
+  [1, "Исчисляемое во мн. числе в вопросе", [
+    ["How ___ books do you have?","many"]
+  ]],
+  [2, "Мало (исчисляемое)", [
+    ["I have ___ friends here.","few"]
+  ]],
+  [2, "Мало (неисчисляемое)", [
+    ["There is ___ time.","little"]
+  ]],
+  [3, "Немного, но достаточно (исчисляемое)", [
+    ["We have a ___ friends here.","few"]
+  ]],
+  [3, "Немного, но достаточно (неисчисляемое)", [
+    ["We have a ___ time.","little"]
+  ]],
+  [3, "Отрицание + неисчисляемое", [
+    ["I don’t have ___ money.","much"]
+  ]],
+  [4, "«Слишком много» (исчисляемое)", [
+    ["There are too ___ cars.","many"]
+  ]],
+  [5, "Почти никто (подлежащее)", [
+    ["___ people know the truth.","Few"]
+  ]],
+  [6, "Книжное: «те немногие, кто»", [
+    ["The ___ who remain are loyal.","few"]
+  ]],
+  [6, "Устойчивое: «постепенно»", [
+    ["___ by little, he improved.","Little"]
+  ]]
+ ]
+}

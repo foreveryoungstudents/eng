@@ -1,0 +1,45 @@
+{
+ "id": "it,there",
+ "n": "формальные подлежащие",
+ "g": "part",
+ "f": ["it","there"],
+ "ipa": {"it":"/ɪt/","there":"/ðeə/"},
+ "c": [
+  [1, "Время", [
+    ["___ is five o’clock.","It"]
+  ]],
+  [1, "Погода", [
+    ["___ is cold today.","It"]
+  ]],
+  [2, "Наличие (ед.)", [
+    ["___ is a book on the table.","There"]
+  ]],
+  [2, "Наличие (мн.)", [
+    ["___ are two cups on the table.","There"]
+  ]],
+  [3, "Расстояние", [
+    ["___ is 5 km to the station.","It"]
+  ]],
+  [3, "Вопрос о наличии", [
+    ["Is ___ a bank near here?","there"]
+  ]],
+  [4, "Формальное подлежащее", [
+    ["___ is important to sleep well.","It"]
+  ]],
+  [4, "Будущее событие", [
+    ["___ will be a party tonight.","There"]
+  ]],
+  [5, "Выделение: «Это Том позвонил»", [
+    ["___ was Tom who called.","It"]
+  ]],
+  [5, "«Кажется, есть»", [
+    ["___ seems to be a problem.","There"]
+  ]],
+  [6, "Формальное дополнение", [
+    ["I find ___ hard to believe.","it"]
+  ]],
+  [6, "Perfect: «были перемены»", [
+    ["___ have been many changes.","There"]
+  ]]
+ ]
+}

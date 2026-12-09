@@ -1,0 +1,66 @@
+{
+ "id": "am,is,are",
+ "n": "глагол be",
+ "g": "aux",
+ "f": ["am","is","are"],
+ "ipa": {"am":"/æm/","is":"/ɪz/","are":"/ɑː/"},
+ "c": [
+  [1, "С I", [
+    ["I ___ happy.","am","Я счастлив. (be с I: am)"]
+  ]],
+  [1, "С he / she / it", [
+    ["She ___ a doctor.","is","Она врач. (be с she: is)"]
+  ]],
+  [1, "С we / you / they", [
+    ["They ___ students.","are","Они студенты. (be с they: are)"]
+  ]],
+  [2, "Вопрос", [
+    ["___ you a student?","Are","Ты студент? (вопрос с be: Are)"]
+  ]],
+  [2, "Оборот «имеется» + ед. число", [
+    ["There ___ a book on the table.","is","На столе лежит книга. (there + ед. число: is)"]
+  ]],
+  [2, "Оборот «имеются» + мн. число", [
+    ["There ___ two books on the table.","are","На столе лежат две книги. (there + мн. число: are)"]
+  ]],
+  [3, "Два подлежащих через and", [
+    ["Tom and Anna ___ here.","are","Том и Анна здесь. (два подлежащих: are)"]
+  ]],
+  [3, "Everybody / everyone: ед. число", [
+    ["Everybody ___ here.","is","Все здесь. (everybody — ед. число: is)"]
+  ]],
+  [3, "The news — ед. число", [
+    ["The news ___ good.","is","Новости хорошие. (news — ед. число: is)"]
+  ]],
+  [4, "Neither of: ед. число", [
+    ["Neither of them ___ ready.","is","Никто из них не готов. (neither of — ед. число: is)"]
+  ]],
+  [4, "Either … or: по ближайшему", [
+    ["Either you or he ___ wrong.","is","Либо ты, либо он неправ. (глагол по ближайшему подлежащему: is)"]
+  ]],
+  [4, "The police: мн. число", [
+    ["The police ___ here.","are","Полиция здесь. (police — мн. число: are)"]
+  ]],
+  [4, "Сумма денег как единое целое", [
+    ["Ten dollars ___ a lot.","is","Десять долларов — это много. (сумма как единое целое: is)"]
+  ]],
+  [5, "Not only … but also: по ближайшему", [
+    ["Not only Tom but also his friends ___ coming.","are","Придёт не только Том, но и его друзья. (глагол по ближайшему подлежащему: are)"]
+  ]],
+  [5, "The number of: ед. число", [
+    ["The number of students ___ growing.","is","Число студентов растёт. (the number of — ед. число: is)"]
+  ]],
+  [5, "A number of: мн. число", [
+    ["A number of students ___ absent.","are","Несколько студентов отсутствуют. (a number of — мн. число: are)"]
+  ]],
+  [6, "Inversion: Here + be", [
+    ["Here ___ the keys.","are","Вот ключи. (инверсия после here: are)"]
+  ]],
+  [6, "Названия наук: ед. число", [
+    ["Mathematics ___ difficult.","is","Математика сложна. (название науки — ед. число: is)"]
+  ]],
+  [6, "Придаточное в роли подлежащего: «то, что мне нужно»", [
+    ["What I need ___ some rest.","is","Мне нужно немного отдохнуть. (подлежащее-придаточное: is)"]
+  ]]
+ ]
+}

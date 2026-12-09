@@ -1,0 +1,51 @@
+{
+ "id": "there,their,they’re",
+ "n": "ловушка: there / their / they're",
+ "g": "trap",
+ "f": ["there","their","they’re"],
+ "ipa": {"there":"/ðeə/","their":"/ðeə/","they’re":"/ðeə/"},
+ "c": [
+  [1, "Место: «там»", [
+    ["Put the bag ___.","there"]
+  ]],
+  [1, "Принадлежность: «их»", [
+    ["This is ___ house.","their"]
+  ]],
+  [1, "Они + являются", [
+    ["___ my friends.","They're"]
+  ]],
+  [2, "Оборот «имеется»", [
+    ["___ is a cat in the garden.","There"]
+  ]],
+  [2, "Принадлежность: «их собака»", [
+    ["___ dog is big.","Their"]
+  ]],
+  [2, "Сокращение: они + являются", [
+    ["I think ___ late.","they're"]
+  ]],
+  [3, "Принадлежность перед существительным", [
+    ["They love ___ children.","their"]
+  ]],
+  [3, "Указание на место вдалеке", [
+    ["Look over ___!","there"]
+  ]],
+  [4, "Сокращение + глагол с -ing", [
+    ["___ coming tomorrow.","They're"]
+  ]],
+  [4, "Оборот «имеются» в вопросе", [
+    ["Are ___ any questions?","there"]
+  ]],
+  [5, "Принадлежность: «их» (= «свои», о подлежащем)", [
+    ["Some students forgot ___ books.","their"]
+  ]],
+  [5, "Сокращение в придаточном", [
+    ["I know ___ not telling the truth.","they're"]
+  ]],
+  [6, "Единственное число: их = его/её", [
+    ["Someone left ___ umbrella.","their"]
+  ]],
+  [6, "Устойчивое неформальное обращение с «там»", [
+    ["Hello ___, everyone!","there"]
+  ]]
+ ]
+}

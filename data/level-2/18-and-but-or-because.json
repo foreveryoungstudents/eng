@@ -1,0 +1,51 @@
+{
+ "id": "and,but,or,because",
+ "n": "союзы",
+ "g": "conj",
+ "f": ["and","but","or","because"],
+ "ipa": {"and":"/ænd/","but":"/bʌt/","or":"/ɔː/","because":"/bɪˈkɒz/"},
+ "c": [
+  [1, "Добавление", [
+    ["Tea ___ coffee.","and"]
+  ]],
+  [1, "Противопоставление", [
+    ["He is rich, ___ unhappy.","but"]
+  ]],
+  [1, "Выбор", [
+    ["Tea ___ coffee?","or"]
+  ]],
+  [1, "Причина", [
+    ["I stay home ___ I am ill.","because"]
+  ]],
+  [2, "Выбор в вопросе", [
+    ["Do you want tea ___ coffee?","or"]
+  ]],
+  [2, "Контраст: «устал, но счастлив»", [
+    ["He is tired ___ happy.","but"]
+  ]],
+  [3, "Приказ + угроза: «иначе»", [
+    ["Hurry up, ___ you will be late.","or"]
+  ]],
+  [3, "Приказ + результат: «и тогда»", [
+    ["Study hard, ___ you will pass.","and"]
+  ]],
+  [4, "Парный союз «и … и …»", [
+    ["Both Anna ___ Tom came.","and"]
+  ]],
+  [4, "Парный союз «или … или …»", [
+    ["Either you leave ___ I call the police.","or"]
+  ]],
+  [5, "Не … а …", [
+    ["She is not lazy ___ tired.","but"]
+  ]],
+  [5, "Причина после отрицания", [
+    ["I didn’t go ___ I was ill.","because"]
+  ]],
+  [6, "Парный союз «не только … но и …»", [
+    ["Not only tea ___ also coffee.","but"]
+  ]],
+  [6, "Оговорка: «не то чтобы…, просто…»", [
+    ["It’s not that I dislike it, ___ I have no time.","but"]
+  ]]
+ ]
+}

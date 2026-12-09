@@ -1,0 +1,69 @@
+{
+ "id": "in,on,at",
+ "n": "предлоги места и времени",
+ "g": "prep",
+ "f": ["in","on","at"],
+ "ipa": {"in":"/ɪn/","on":"/ɒn/","at":"/æt/"},
+ "c": [
+  [1, "Город, страна", [
+    ["I live ___ Berlin.","in"]
+  ]],
+  [1, "Поверхность", [
+    ["The cup is ___ the table.","on"]
+  ]],
+  [1, "Точное время", [
+    ["The lesson is ___ 5 o’clock.","at"]
+  ]],
+  [2, "День недели", [
+    ["I work ___ Monday.","on"]
+  ]],
+  [2, "Месяц", [
+    ["My birthday is ___ May.","in"]
+  ]],
+  [2, "Дом, работа", [
+    ["She is ___ home.","at"]
+  ]],
+  [3, "Часть дня", [
+    ["I read ___ the morning.","in"]
+  ]],
+  [3, "Ночь", [
+    ["I can’t sleep ___ night.","at"]
+  ]],
+  [3, "Транспорт: автобус, поезд", [
+    ["I am ___ the bus.","on"]
+  ]],
+  [3, "Транспорт: машина, такси", [
+    ["I am ___ the car.","in"]
+  ]],
+  [4, "Прибыть в город", [
+    ["We arrive ___ Berlin at six.","in"]
+  ]],
+  [4, "Прибыть в точку (станция)", [
+    ["We arrive ___ the station at six.","at"]
+  ]],
+  [4, "Вовремя, по расписанию", [
+    ["The train is ___ time.","on"]
+  ]],
+  [5, "В целом", [
+    ["___ the whole, I agree.","On"]
+  ]],
+  [5, "Нарочно", [
+    ["He did it ___ purpose.","on"]
+  ]],
+  [5, "По моему мнению", [
+    ["___ my opinion, it is wrong.","In"]
+  ]],
+  [5, "Как минимум", [
+    ["I need ___ least an hour.","at"]
+  ]],
+  [6, "На грани", [
+    ["She is ___ the verge of tears.","on"]
+  ]],
+  [6, "На свободе (о беглеце)", [
+    ["The thief is still ___ large.","at"]
+  ]],
+  [6, "В противоречии с кем-то", [
+    ["He is ___ odds with his boss.","at"]
+  ]]
+ ]
+}
