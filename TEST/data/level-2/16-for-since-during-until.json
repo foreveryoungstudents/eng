@@ -1,0 +1,45 @@
+{
+ "id": "for,since,during,until",
+ "n": "время",
+ "g": "prep",
+ "f": ["for","since","during","until"],
+ "ipa": {"for":"/fɔː/","since":"/sɪns/","during":"/ˈdjʊərɪŋ/","until":"/ənˈtɪl/"},
+ "c": [
+  [1, "Длительность: «два часа»", [
+    ["I work ___ two hours.","for"]
+  ]],
+  [1, "До момента", [
+    ["Wait ___ Friday.","until"]
+  ]],
+  [2, "С момента (год, месяц)", [
+    ["I live here ___ 2020.","since"]
+  ]],
+  [2, "В течение события", [
+    ["I sleep ___ the night.","during"]
+  ]],
+  [3, "Длительность в Perfect", [
+    ["We have known him ___ ten years.","for"]
+  ]],
+  [3, "Точка отсчёта в Perfect", [
+    ["She has worked here ___ May.","since"]
+  ]],
+  [4, "«Не раньше, чем»", [
+    ["I won’t go ___ she calls.","until"]
+  ]],
+  [4, "Во время фильма", [
+    ["Don’t talk ___ the film.","during"]
+  ]],
+  [5, "Срок в будущем", [
+    ["I’m going away ___ a week.","for"]
+  ]],
+  [6, "«Только потом я понял»", [
+    ["Not ___ later did I understand.","until"]
+  ]],
+  [6, "«Давным-давно не видел»", [
+    ["I haven’t seen her ___ ages.","for"]
+  ]],
+  [6, "«С тех пор»", [
+    ["___ then, he has changed.","Since"]
+  ]]
+ ]
+}

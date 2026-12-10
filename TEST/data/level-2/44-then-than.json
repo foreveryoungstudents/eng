@@ -1,0 +1,45 @@
+{
+ "id": "then,than",
+ "n": "ловушка: then / than",
+ "g": "trap",
+ "f": ["then","than"],
+ "ipa": {"then":"/ðen/","than":"/ðæn/"},
+ "c": [
+  [1, "Сравнение", [
+    ["She is older ___ me.","than"]
+  ]],
+  [1, "Потом", [
+    ["First eat, ___ sleep.","then"]
+  ]],
+  [2, "Сравнение: «меньше»", [
+    ["It costs less ___ ten euros.","than"]
+  ]],
+  [2, "В то время", [
+    ["I was young ___.","then"]
+  ]],
+  [3, "Последовательность", [
+    ["I called him, and ___ he came.","then"]
+  ]],
+  [3, "Сравнение: «больше»", [
+    ["He knows more ___ I do.","than"]
+  ]],
+  [4, "Следствие в условии", [
+    ["If you want, ___ come.","then"]
+  ]],
+  [4, "«Скорее … чем»", [
+    ["I’d walk rather ___ drive.","than"]
+  ]],
+  [5, "«С тех пор»", [
+    ["Since ___ he has changed.","then"]
+  ]],
+  [5, "Инверсия: «едва… как»", [
+    ["No sooner had he left ___ it rained.","than"]
+  ]],
+  [6, "Вывод: «значит»", [
+    ["If A equals B and B equals C, ___ A equals C.","then"]
+  ]],
+  [6, "«Кроме, иначе чем»", [
+    ["I have no choice other ___ to wait.","than"]
+  ]]
+ ]
+}

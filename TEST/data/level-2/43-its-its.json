@@ -1,0 +1,45 @@
+{
+ "id": "its,it’s",
+ "n": "ловушка: its / it's",
+ "g": "trap",
+ "f": ["its","it’s"],
+ "ipa": {"its":"/ɪts/","it’s":"/ɪts/"},
+ "c": [
+  [1, "Принадлежность: «его» (о животном)", [
+    ["The dog wags ___ tail.","its"]
+  ]],
+  [1, "it + is", [
+    ["___ cold today.","It's"]
+  ]],
+  [2, "it + is: «это»", [
+    ["___ a book.","It's"]
+  ]],
+  [2, "Принадлежность: цвет", [
+    ["The car has lost ___ colour.","its"]
+  ]],
+  [3, "it + has (Perfect)", [
+    ["___ been a long day.","It's"]
+  ]],
+  [3, "Принадлежность: название", [
+    ["The company changed ___ name.","its"]
+  ]],
+  [4, "«Пора»", [
+    ["___ time to go.","It's"]
+  ]],
+  [4, "Принадлежность в перечислении", [
+    ["The house and ___ garden are old.","its"]
+  ]],
+  [5, "Формальное подлежащее", [
+    ["___ hard to say.","It's"]
+  ]],
+  [5, "it + has + V3", [
+    ["___ become difficult.","It's"]
+  ]],
+  [6, "Принадлежность: «собственный»", [
+    ["The country has ___ own laws.","its"]
+  ]],
+  [6, "Оговорка", [
+    ["___ not that I dislike it.","It's"]
+  ]]
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "when,then",
+ "n": "путают: when и then",
+ "g": "adv",
+ "f": ["when","then"],
+ "ipa": {"when":"/wen/","then":"/ðen/"},
+ "c": [
+  [1, "Вопрос о времени", [
+    ["___ is your birthday?","When"]
+  ]],
+  [1, "«Потом»", [
+    ["I eat, ___ I sleep.","then"]
+  ]],
+  [2, "«Тогда» (в то время)", [
+    ["I was young ___.","then"]
+  ]],
+  [2, "Время действия", [
+    ["Call me ___ you arrive.","when"]
+  ]],
+  [3, "Косвенный вопрос", [
+    ["I don’t know ___ he came.","when"]
+  ]],
+  [3, "«В таком случае»", [
+    ["If you are tired, ___ go to bed.","then"]
+  ]],
+  [4, "Одновременность в прошлом", [
+    ["I was reading ___ you called.","when"]
+  ]],
+  [4, "Последовательность", [
+    ["First wash your hands, ___ eat.","then"]
+  ]],
+  [5, "«К тому времени»", [
+    ["By ___, he was gone.","then"]
+  ]],
+  [5, "Время, в которое", [
+    ["Do you remember the day ___ we met?","when"]
+  ]],
+  [6, "«Время от времени»", [
+    ["Now and ___ he calls me.","then"]
+  ]],
+  [6, "«Именно тогда, когда»", [
+    ["Just ___ I needed him, he left.","when"]
+  ]]
+ ]
+}

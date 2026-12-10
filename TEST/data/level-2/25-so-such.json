@@ -1,0 +1,45 @@
+{
+ "id": "so,such",
+ "n": "степень и результат",
+ "g": "adv",
+ "f": ["so","such"],
+ "ipa": {"so":"/səʊ/","such":"/sʌtʃ/"},
+ "c": [
+  [1, "Так + прилагательное", [
+    ["She is ___ happy.","so"]
+  ]],
+  [1, "«Итак, поэтому»", [
+    ["It rains, ___ I stay home.","so"]
+  ]],
+  [2, "Такой + существительное с артиклем", [
+    ["It is ___ a nice day.","such"]
+  ]],
+  [2, "«И я тоже»", [
+    ["I like tea. — ___ do I.","So"]
+  ]],
+  [3, "Количество: «так много» (до many / much)", [
+    ["I have ___ many friends.","so"]
+  ]],
+  [3, "Такой + мн. число без артикля", [
+    ["They are ___ nice people.","such"]
+  ]],
+  [4, "Цель: «чтобы»", [
+    ["I left early ___ that I wouldn’t be late.","so"]
+  ]],
+  [4, "Степень с результатом", [
+    ["He was ___ tired that he fell asleep.","so"]
+  ]],
+  [5, "Устойчивое: «пока что»", [
+    ["___ far, so good.","So"]
+  ]],
+  [5, "Такой … что", [
+    ["It was ___ a good film that I saw it twice.","such"]
+  ]],
+  [6, "Цель: «чтобы» (формально)", [
+    ["He spoke slowly ___ as to be understood.","so"]
+  ]],
+  [6, "Устойчивое: «такова жизнь»", [
+    ["___ is life.","Such"]
+  ]]
+ ]
+}

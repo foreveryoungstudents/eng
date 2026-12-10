@@ -1,0 +1,48 @@
+{
+ "id": "than,as,like",
+ "n": "сравнение",
+ "g": "conj",
+ "f": ["than","as","like"],
+ "ipa": {"than":"/ðæn/","as":"/æz/","like":"/laɪk/"},
+ "c": [
+  [1, "«Больше, чем»", [
+    ["He is taller ___ me.","than"]
+  ]],
+  [1, "«Как» (похоже на)", [
+    ["She sings ___ a bird.","like"]
+  ]],
+  [2, "«Такой же … как»", [
+    ["I am as tall ___ you.","as"]
+  ]],
+  [2, "«Не такой … как»", [
+    ["I am not so old ___ you.","as"]
+  ]],
+  [3, "«В роли, как»", [
+    ["He works ___ a teacher.","as"]
+  ]],
+  [3, "«Больше, чем думал»", [
+    ["It costs more ___ I thought.","than"]
+  ]],
+  [4, "«Выглядишь как»", [
+    ["You look ___ your father.","like"]
+  ]],
+  [4, "Инверсия: «едва… как»", [
+    ["No sooner had he left ___ it rained.","than"]
+  ]],
+  [5, "«Тот же, что»", [
+    ["This is the same ___ yesterday.","as"]
+  ]],
+  [5, "«Такие люди, как»", [
+    ["Such people ___ Tom are rare.","as"]
+  ]],
+  [6, "«Как можно скорее»", [
+    ["Come as soon ___ possible.","as"]
+  ]],
+  [6, "«Скорее … чем»", [
+    ["I would walk rather ___ drive.","than"]
+  ]],
+  [6, "«Как друг, в качестве»", [
+    ["___ a friend, I advise you.","As"]
+  ]]
+ ]
+}

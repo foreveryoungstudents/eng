@@ -1,0 +1,45 @@
+{
+ "id": "whose,who’s",
+ "n": "ловушка: whose / who's",
+ "g": "trap",
+ "f": ["whose","who’s"],
+ "ipa": {"whose":"/huːz/","who’s":"/huːz/"},
+ "c": [
+  [1, "Чей", [
+    ["___ bag is this?","Whose"]
+  ]],
+  [1, "Кто + является", [
+    ["___ that?","Who's"]
+  ]],
+  [2, "Кто + is: «кто твой учитель»", [
+    ["___ your teacher?","Who's"]
+  ]],
+  [2, "Чей: вопрос с существительным", [
+    ["___ book is this?","Whose"]
+  ]],
+  [3, "Кто + has: «у кого есть»", [
+    ["___ got a pen?","Who's"]
+  ]],
+  [3, "Чей: без существительного", [
+    ["This bag isn’t mine. ___ is it?","Whose"]
+  ]],
+  [4, "Относительное: «чей сын»", [
+    ["The woman ___ son is a doctor lives here.","whose"]
+  ]],
+  [4, "Кто + is + -ing", [
+    ["___ coming tonight?","Who's"]
+  ]],
+  [5, "Относительное: человек", [
+    ["I know a man ___ dog can talk.","whose"]
+  ]],
+  [5, "Кто + has + V3", [
+    ["___ been here before?","Who's"]
+  ]],
+  [6, "Относительное: неодушевлённое", [
+    ["I like the house ___ roof is red.","whose"]
+  ]],
+  [6, "Косвенный вопрос", [
+    ["I wonder ___ at the door.","who's"]
+  ]]
+ ]
+}
