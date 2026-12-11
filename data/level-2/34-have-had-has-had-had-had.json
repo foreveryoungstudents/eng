@@ -1,0 +1,45 @@
+{
+ "id": "have had,has had,had had",
+ "n": "perfect от have",
+ "g": "aux",
+ "f": ["have had","has had","had had"],
+ "ipa": {"have had":"/hæv hæd/","has had":"/hæz hæd/","had had":"/hæd hæd/"},
+ "c": [
+  [1, "Present Perfect: I / you / we / they", [
+    ["I ___ had a cold this week.","have","На этой неделе у меня был насморк. (Present Perfect, I: have)"]
+  ]],
+  [1, "Present Perfect: he / she / it", [
+    ["She ___ had a cold this week.","has","На этой неделе у неё был насморк. (Present Perfect, she: has)"]
+  ]],
+  [2, "Past Perfect: «до этого имел»", [
+    ["He ___ had a cold before the trip.","had","Перед поездкой он переболел. (Past Perfect: had)"]
+  ]],
+  [2, "Вопрос Present Perfect", [
+    ["___ you had breakfast?","Have","Ты уже завтракал? (вопрос в Present Perfect: Have)"]
+  ]],
+  [3, "Вопрос Present Perfect: she", [
+    ["___ she had a chance?","Has","У неё был шанс? (вопрос в Present Perfect, she: Has)"]
+  ]],
+  [3, "Отрицание", [
+    ["I haven’t ___ lunch yet.","had","Я ещё не обедал. (отрицание в Present Perfect: had)"]
+  ]],
+  [4, "Past Perfect: два прошедших", [
+    ["She ___ had a car before she moved.","had","До переезда у неё была машина. (Past Perfect: had)"]
+  ]],
+  [4, "Срок: for", [
+    ["We ___ had this car for five years.","have","Эта машина у нас уже пять лет. (срок: for: have)"]
+  ]],
+  [5, "Косвенная речь", [
+    ["He said he ___ had enough.","had","Он сказал, что с него хватит. (косвенная речь: had)"]
+  ]],
+  [5, "Раздражение: «с меня хватит»", [
+    ["She ___ had enough of it!","has","С неё хватит! (раздражение: has)"]
+  ]],
+  [6, "До момента в прошлом", [
+    ["Before the war, he ___ had a farm.","had","До войны у него была ферма. (до момента в прошлом: had)"]
+  ]],
+  [6, "Результат к дате", [
+    ["By 2010 she had ___ three jobs.","had","К 2010 году у неё было уже три работы. (результат к дате: had)"]
+  ]]
+ ]
+}

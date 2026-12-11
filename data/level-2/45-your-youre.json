@@ -1,0 +1,45 @@
+{
+ "id": "your,you’re",
+ "n": "ловушка: your / you're",
+ "g": "trap",
+ "f": ["your","you’re"],
+ "ipa": {"your":"/jɔː/","you’re":"/jɔː/"},
+ "c": [
+  [1, "Принадлежность", [
+    ["What is ___ name?","your"]
+  ]],
+  [1, "Ты + являешься", [
+    ["___ my friend.","You're"]
+  ]],
+  [2, "you + are: «опять опоздал»", [
+    ["___ late again!","You're"]
+  ]],
+  [2, "Принадлежность: вопрос", [
+    ["Is this ___ bag?","your"]
+  ]],
+  [3, "Принадлежность перед существительным", [
+    ["Open ___ book.","your"]
+  ]],
+  [3, "you + are + -ing", [
+    ["___ waiting for me.","You're"]
+  ]],
+  [4, "Предположение", [
+    ["I think ___ right.","you're"]
+  ]],
+  [4, "Благодарность", [
+    ["Thank you for ___ help.","your"]
+  ]],
+  [5, "Слух: «собираешься»", [
+    ["I hear ___ going abroad.","you're"]
+  ]],
+  [5, "Благодарность в письме", [
+    ["Thank you for ___ letter.","your"]
+  ]],
+  [6, "Условие", [
+    ["If ___ ready, we can start.","you're"]
+  ]],
+  [6, "Притяжательное перед герундием", [
+    ["Do you mind ___ coming?","your"]
+  ]]
+ ]
+}

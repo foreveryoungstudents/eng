@@ -1,0 +1,45 @@
+{
+ "id": "how,which,whose,when",
+ "n": "вопросы",
+ "g": "q",
+ "f": ["how","which","whose","when"],
+ "ipa": {"how":"/haʊ/","which":"/wɪtʃ/","whose":"/huːz/","when":"/wen/"},
+ "c": [
+  [1, "Способ", [
+    ["___ do you do it?","How"]
+  ]],
+  [1, "Время", [
+    ["___ is the lesson?","When"]
+  ]],
+  [2, "Выбор из известных", [
+    ["___ bag is yours?","Which"]
+  ]],
+  [2, "Принадлежность", [
+    ["___ phone is this?","Whose"]
+  ]],
+  [3, "Степень: «как стар»", [
+    ["___ old are you?","How"]
+  ]],
+  [3, "Выбор из двух", [
+    ["___ do you prefer, tea or coffee?","Which"]
+  ]],
+  [4, "Принадлежность без существительного", [
+    ["___ is this book?","Whose"]
+  ]],
+  [4, "Косвенный вопрос", [
+    ["I don’t know ___ he comes.","when"]
+  ]],
+  [5, "Относительное: «который»", [
+    ["The book, ___ I bought, is good.","which"]
+  ]],
+  [5, "Относительное: «чей»", [
+    ["The man ___ car was stolen called me.","whose"]
+  ]],
+  [6, "Разговорное: «как так вышло»", [
+    ["___ come you are here?","How"]
+  ]],
+  [6, "Усиление: «как, чёрт возьми»", [
+    ["___ on earth did you do it?","How"]
+  ]]
+ ]
+}

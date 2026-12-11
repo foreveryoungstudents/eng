@@ -1,0 +1,45 @@
+{
+ "id": "yet,still,already",
+ "n": "ещё, уже, всё ещё",
+ "g": "adv",
+ "f": ["yet","still","already"],
+ "ipa": {"yet":"/jet/","still":"/stɪl/","already":"/ɔːlˈredi/"},
+ "c": [
+  [1, "«Уже» в утверждении", [
+    ["I have ___ finished.","already"]
+  ]],
+  [1, "«Ещё не» в отрицании", [
+    ["I haven’t finished ___.","yet"]
+  ]],
+  [2, "«Уже?» в вопросе", [
+    ["Have you eaten ___?","yet"]
+  ]],
+  [2, "«Всё ещё»", [
+    ["She is ___ at work.","still"]
+  ]],
+  [3, "«Всё ещё не знает»", [
+    ["He ___ doesn’t know.","still"]
+  ]],
+  [3, "Короткий ответ: «Ещё нет»", [
+    ["Have you finished? — Not ___.","yet"]
+  ]],
+  [4, "«Однако, но»", [
+    ["It is cheap, ___ good.","yet"]
+  ]],
+  [4, "«Ещё одна» (добавление)", [
+    ["He made ___ another mistake.","yet"]
+  ]],
+  [5, "«Пока что»", [
+    ["As ___, there is no news.","yet"]
+  ]],
+  [5, "Удивление: «уже здесь?»", [
+    ["Are you ___ here?","already"]
+  ]],
+  [6, "«Ещё впереди»", [
+    ["The best is ___ to come.","yet"]
+  ]],
+  [6, "«И всё же»", [
+    ["She was kind, and ___ strict.","yet"]
+  ]]
+ ]
+}

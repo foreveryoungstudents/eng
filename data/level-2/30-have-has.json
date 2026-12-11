@@ -1,0 +1,54 @@
+{
+ "id": "have,has",
+ "n": "глагол have",
+ "g": "aux",
+ "f": ["have","has"],
+ "ipa": {"have":"/hæv/","has":"/hæz/"},
+ "c": [
+  [1, "С I / you / we / they", [
+    ["I ___ a car.","have","У меня есть машина. (have с I: have)"]
+  ]],
+  [1, "С he / she / it", [
+    ["She ___ a dog.","has","У неё есть собака. (have с she: has)"]
+  ]],
+  [2, "Семья", [
+    ["He ___ two sisters.","has","У него две сестры. (семья, he: has)"]
+  ]],
+  [2, "Два подлежащих", [
+    ["Tom and Anna ___ a baby.","have","У Тома и Анны есть ребёнок. (два подлежащих: have)"]
+  ]],
+  [3, "Present Perfect с I / you / we / they", [
+    ["I ___ seen it.","have","Я это видел. (Present Perfect с I: have)"]
+  ]],
+  [3, "Present Perfect с he / she / it", [
+    ["She ___ already left.","has","Она уже ушла. (Present Perfect с she: has)"]
+  ]],
+  [4, "Everyone: ед. число", [
+    ["Everyone ___ a right to speak.","has","У каждого есть право голоса. (everyone — ед. число: has)"]
+  ]],
+  [4, "Neither of: ед. число", [
+    ["Neither of them ___ a car.","has","Ни у одного из них нет машины. (neither of — ед. число: has)"]
+  ]],
+  [4, "have to: «должен» с he / she", [
+    ["She ___ to work today.","has","Ей сегодня нужно работать. (have to, she: has)"]
+  ]],
+  [5, "Вопрос в Present Perfect", [
+    ["___ you ever been to Rome?","Have","Ты когда-нибудь был в Риме? (вопрос в Present Perfect: Have)"]
+  ]],
+  [5, "Коллектив как единое целое", [
+    ["The team ___ won.","has","Команда победила. (коллектив как единое целое: has)"]
+  ]],
+  [5, "Neither … nor: по ближайшему", [
+    ["Neither he nor I ___ been there.","have","Ни он, ни я там не были. (глагол по ближайшему подлежащему: have)"]
+  ]],
+  [6, "Rarely + инверсия", [
+    ["Rarely ___ I seen such a view.","have","Редко мне доводилось видеть такой вид. (инверсия после rarely: have)"]
+  ]],
+  [6, "Never + инверсия", [
+    ["Never ___ they been so happy.","have","Они никогда не были так счастливы. (инверсия после never: have)"]
+  ]],
+  [6, "along with: подлежащее — первое слово", [
+    ["Anna, along with her parents, ___ arrived.","has","Анна вместе с родителями приехала. (подлежащее — Anna: has)"]
+  ]]
+ ]
+}

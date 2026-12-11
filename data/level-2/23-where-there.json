@@ -1,0 +1,45 @@
+{
+ "id": "where,there",
+ "n": "путают: where и there",
+ "g": "adv",
+ "f": ["where","there"],
+ "ipa": {"where":"/weə/","there":"/ðeə/"},
+ "c": [
+  [1, "Вопрос о месте", [
+    ["___ is my bag?","Where"]
+  ]],
+  [1, "Указание места: «там»", [
+    ["My bag is ___.","there"]
+  ]],
+  [2, "Вопрос: куда", [
+    ["___ do you go?","Where"]
+  ]],
+  [2, "«Там» после «был» или глагола движения", [
+    ["I was ___ yesterday.","there"]
+  ]],
+  [3, "Косвенный вопрос", [
+    ["I know ___ she lives.","where"]
+  ]],
+  [3, "Оборот «имеется»", [
+    ["___ is a bank here.","There"]
+  ]],
+  [4, "Место, в котором", [
+    ["This is the city ___ I was born.","where"]
+  ]],
+  [4, "Устойчивое неформальное обращение с «там»", [
+    ["Hello ___!","there"]
+  ]],
+  [5, "«Туда, куда»", [
+    ["I’ll go ___ you go.","where"]
+  ]],
+  [5, "Указание на дом вдалеке", [
+    ["He lives ___, in that house.","there"]
+  ]],
+  [6, "«Где воля, там и путь»", [
+    ["___ there is a will, there is a way.","Where"]
+  ]],
+  [6, "Далеко от говорящего", [
+    ["Put it over ___, please.","there"]
+  ]]
+ ]
+}
