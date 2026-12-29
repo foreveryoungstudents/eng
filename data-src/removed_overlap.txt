@@ -1,0 +1,282 @@
+# Слова A1-A2, убранные как уже имеющиеся в интернациональных словах или базовых карточках (не подключается).
+# Формат: слово | перевод | где найдено | тема
+
+I | я | basic cards: 01-i-me-my-mine | Местоимения
+me | меня, мне | basic cards: 01-i-me-my-mine | Местоимения
+mine | мой (притяжат.) | basic cards: 01-i-me-my-mine | Местоимения
+my | мой, моя | basic cards: 01-i-me-my-mine | Местоимения
+myself | себя (о себе) | basic cards: 01-i-me-my-mine | Местоимения
+you | вы, (ты) | basic cards: 02-you-your-yours | Местоимения
+you | вы, (ты) (обобщённо) | basic cards: 02-you-your-yours | Местоимения
+your | ваш, (твой) | basic cards: 02-you-your-yours | Местоимения
+yours | ваш, (твой) (притяжат.) | basic cards: 02-you-your-yours | Местоимения
+yourself | себя, сам (о тебе) | basic cards: 02-you-your-yours | Местоимения
+he | он | basic cards: 03-he-him-his | Местоимения
+him | его, ему | basic cards: 03-he-him-his | Местоимения
+himself | себя (о нём) | basic cards: 03-he-him-his | Местоимения
+his | его | basic cards: 03-he-him-his | Местоимения
+his | его (притяжат.) | basic cards: 03-he-him-his | Местоимения
+her | её, ей | basic cards: 04-she-her-hers | Местоимения
+hers | её (притяжат.) | basic cards: 04-she-her-hers | Местоимения
+herself | себя (о ней) | basic cards: 04-she-her-hers | Местоимения
+she | она | basic cards: 04-she-her-hers | Местоимения
+our | наш | basic cards: 05-we-us-our-ours | Местоимения
+ours | наш (притяжат.) | basic cards: 05-we-us-our-ours | Местоимения
+ourselves | себя, сами (о нас) | basic cards: 05-we-us-our-ours | Местоимения
+us | нас, нам | basic cards: 05-we-us-our-ours | Местоимения
+we | мы | basic cards: 05-we-us-our-ours | Местоимения
+their | их | basic cards: 06-they-them-their-theirs | Местоимения
+theirs | их (притяжат.) | basic cards: 06-they-them-their-theirs | Местоимения
+them | их, им | basic cards: 06-they-them-their-theirs | Местоимения
+themselves | себя, сами (о них) | basic cards: 06-they-them-their-theirs | Местоимения
+they | они | basic cards: 06-they-them-their-theirs | Местоимения
+that | тот, та (упомянутый) | basic cards: 07-this-that-these-those | Местоимения
+that | тот, та (видимый) | basic cards: 07-this-that-these-those | Местоимения
+that | что (союз) | basic cards: 07-this-that-these-those | Служебные слова
+these | эти | basic cards: 07-this-that-these-those | Местоимения
+this | этот (упомянутый) | basic cards: 07-this-that-these-those | Местоимения
+this | этот (видимый) | basic cards: 07-this-that-these-those | Местоимения
+this | этот (время) | basic cards: 07-this-that-these-those | Местоимения
+this | это, этот (упомянутый, видимый) | basic cards: 07-this-that-these-those | Местоимения
+those | те | basic cards: 07-this-that-these-those | Местоимения
+anything | что-нибудь, ничего | basic cards: 08-something-anything-nothing-everything | Вопросительные слова
+anything | что угодно | basic cards: 08-something-anything-nothing-everything | Местоимения
+nothing | ничего | basic cards: 08-something-anything-nothing-everything | Описания
+something | что-то | basic cards: 08-something-anything-nothing-everything | Местоимения
+it | это, оно | basic cards: 09-it-this | Местоимения
+it | он/она/оно (предмет, животное, младенец) | basic cards: 09-it-this | Местоимения
+it | это (о времени, погоде) | basic cards: 09-it-this | Местоимения
+IT | информационные технологии | basic cards: 09-it-this | Технологии
+the | (арт. перед превосх.) | basic cards: 10-a-an-the | Служебные слова
+any | любой | basic cards: 11-some-any | Описания
+any | какой-нибудь | basic cards: 11-some-any | Описания
+some | некоторые | basic cards: 11-some-any | Описания
+some | немного, несколько | basic cards: 11-some-any | Описания
+little | маленький (юный) | basic cards: 12-much-many-few-little | Люди
+little | маленький | basic cards: 12-much-many-few-little | Описания
+many | много (исчисл.) | basic cards: 12-much-many-few-little | Описания
+much | много (вопрос) | basic cards: 12-much-many-few-little | Описания
+much | много (в отриц.) | basic cards: 12-much-many-few-little | Служебные слова
+both | оба | basic cards: 13-every-each-all-both | Описания
+at | на (направление) | basic cards: 15-in-on-at | Служебные слова
+at | собака (@ в e-mail) | basic cards: 15-in-on-at | Служебные слова
+at | в (время) | basic cards: 15-in-on-at | Служебные слова
+at | в, на (место) | basic cards: 15-in-on-at | Служебные слова
+at | над, из-за, по причине | basic cards: 15-in-on-at | Служебные слова
+in | в течение | basic cards: 15-in-on-at | Служебные слова
+in | в, внутри | basic cards: 15-in-on-at | Служебные слова
+in | в, внутрь | basic cards: 15-in-on-at | Описания
+in | в составе | basic cards: 15-in-on-at | Описания
+on | в (день/дата) | basic cards: 15-in-on-at | Служебные слова
+on | на, об (связь) | basic cards: 15-in-on-at | Служебные слова
+on | на (поверхность) | basic cards: 15-in-on-at | Служебные слова
+on | в записи, в эфире | basic cards: 15-in-on-at | Медиа
+on | на (об одежде) | basic cards: 15-in-on-at | Одежда
+since | с (о времени) | basic cards: 16-for-since-during-until | Время
+until | до (времени) | basic cards: 16-for-since-during-until | Служебные слова
+of | принадлежащий | basic cards: 17-to-from-with-of | Служебные слова
+of | из, от (количество) | basic cards: 17-to-from-with-of | Служебные слова
+of | с, из (содержание) | basic cards: 17-to-from-with-of | Служебные слова
+of | из (число) | basic cards: 17-to-from-with-of | Служебные слова
+of | от (положение) | basic cards: 17-to-from-with-of | Служебные слова
+to | частица to (инфинитив) | basic cards: 17-to-from-with-of | Служебные слова
+to | без (о времени) | basic cards: 17-to-from-with-of | Служебные слова
+to | к, в (направление) | basic cards: 17-to-from-with-of | Служебные слова
+to | (вместо повтора гл.) | basic cards: 17-to-from-with-of | Служебные слова
+to | кому (получатель) | basic cards: 17-to-from-with-of | Служебные слова
+with | с, вместе | basic cards: 17-to-from-with-of | Служебные слова
+with | с (обладание) | basic cards: 17-to-from-with-of | Служебные слова
+with | с (при помощи) | basic cards: 17-to-from-with-of | Служебные слова
+because | потому что | basic cards: 18-and-but-or-because | Служебные слова
+but | но | basic cards: 18-and-but-or-because | Служебные слова
+or | или | basic cards: 18-and-but-or-because | Служебные слова
+or | ни... ни | basic cards: 18-and-but-or-because | Служебные слова
+if | если | basic cards: 19-if-when-although-unless | Служебные слова
+when | когда | basic cards: 19-if-when-although-unless | Вопросительные слова
+when | когда | basic cards: 19-if-when-although-unless | Служебные слова
+as | как, в качестве (работы) | basic cards: 20-than-as-like | Деньги и работа
+as | так как, потому что | basic cards: 20-than-as-like | Служебные слова
+like | нравиться | basic cards: 20-than-as-like | Эмоции
+like | как (подобно) | basic cards: 20-than-as-like | Служебные слова
+than | чем (сравнение) | basic cards: 20-than-as-like | Служебные слова
+than | чем (сравнение) | basic cards: 20-than-as-like | Служебные слова
+what | что, какой | basic cards: 21-what-where-who-why | Вопросительные слова
+where | где, куда | basic cards: 21-what-where-who-why | Вопросительные слова
+where | где, куда | basic cards: 21-what-where-who-why | Служебные слова
+who | кто | basic cards: 21-what-where-who-why | Вопросительные слова
+who | кто, который | basic cards: 21-what-where-who-why | Местоимения
+why | почему | basic cards: 21-what-where-who-why | Вопросительные слова
+how | как, сколько | basic cards: 22-how-which-whose-when | Вопросительные слова
+how | как (о самочувствии) | basic cards: 22-how-which-whose-when | Тело и здоровье
+which | который | basic cards: 22-how-which-whose-when | Вопросительные слова
+which | какой, который | basic cards: 22-how-which-whose-when | Местоимения
+there | туда | basic cards: 23-where-there | Описания
+there | там | basic cards: 23-where-there | Описания
+then | тогда | basic cards: 24-when-then | Время
+then | затем, потом | basic cards: 24-when-then | Время
+then | тогда, в таком случае | basic cards: 24-when-then | Служебные слова
+so | итак, так | basic cards: 25-so-such | Общение
+so | такой, настолько | basic cards: 25-so-such | Описания
+still | всё ещё | basic cards: 26-yet-still-already | Время
+yet | ещё (в вопросах) | basic cards: 26-yet-still-already | Время
+just | только что, недавно | basic cards: 27-just-only | Время
+only | только | basic cards: 27-just-only | Служебные слова
+only | единственный | basic cards: 27-just-only | Служебные слова
+only | только, единственный | basic cards: 27-just-only | Описания
+have | есть, пить | basic cards: 30-have-has | Еда
+have | иметь, болеть (чем-то) | basic cards: 30-have-has | Тело и здоровье
+have | иметь (вспом.) | basic cards: 30-have-has | Служебные слова
+have | родить | basic cards: 30-have-has | Тело и здоровье
+have — had — had | иметь | basic cards: 30-have-has | Отношения
+be | быть, находиться | basic cards: 32-be-being-been | Описания
+be | быть (в длит. времени) | basic cards: 32-be-being-been | Служебные слова
+can | мочь, уметь | basic cards: 35-can-must-should | Служебные слова
+can | возможно, может быть | basic cards: 35-can-must-should | Служебные слова
+can | мочь (предложение) | basic cards: 35-can-must-should | Служебные слова
+can | мочь (просьба) | basic cards: 35-can-must-should | Служебные слова
+can | банка (жестяная) | basic cards: 35-can-must-should | Еда
+can | можно (разрешение) | basic cards: 35-can-must-should | Служебные слова
+must | должен (необходимо) | basic cards: 35-can-must-should | Служебные слова
+should | следует, должен (совет) | basic cards: 35-can-must-should | Служебные слова
+will | буду, будет (будущее) | basic cards: 36-will-would-shall | Служебные слова
+will | будете ли, не мог бы | basic cards: 36-will-would-shall | Служебные слова
+May | май | basic cards: 37-may-might-could | Месяцы
+may | мочь, возможно | basic cards: 37-may-might-could | Служебные слова
+might | может быть (слабая вероятность) | basic cards: 37-may-might-could | Служебные слова
+no | нет (отрицательный ответ) | basic cards: 39-no-not-none | Общение
+no | никакой | basic cards: 39-no-not-none | Описания
+no | нет (согласие с отрицанием) | basic cards: 39-no-not-none | Общение
+no | не, нельзя (знаки) | basic cards: 39-no-not-none | Общение
+not | не (после be/can) | basic cards: 39-no-not-none | Служебные слова
+not | не | basic cards: 39-no-not-none | Служебные слова
+not | не (после hope, suspect) | basic cards: 39-no-not-none | Служебные слова
+too | тоже, также | basic cards: 42-to-too-two | Служебные слова
+two | два | basic cards: 42-to-too-two | Числа
+two | два | basic cards: 42-to-too-two | Числа
+its | его, её (предмета) | basic cards: 43-its-its | Местоимения
+never | никогда | basic cards: 47-usually-always-often | Время
+often | часто | basic cards: 47-usually-always-often | Время
+sometimes | иногда | basic cards: 47-usually-always-often | Время
+usually | обычно | basic cards: 47-usually-always-often | Время
+around | где-то, поблизости | basic cards: 48-about-round-around | Описания
+around | около, вокруг, примерно | basic cards: 48-about-round-around | Описания
+round | круглый | basic cards: 48-about-round-around | Описания
+anybody | кто-нибудь, никто | basic cards: 49-everybody-somebody-nobody-anybody | Местоимения
+nobody | никто | basic cards: 49-everybody-somebody-nobody-anybody | Местоимения
+somebody | кто-то | basic cards: 49-everybody-somebody-nobody-anybody | Местоимения
+anyone | кто-нибудь, никто | basic cards: 50-no-one-none-any-one | Местоимения
+no one | никто | basic cards: 50-no-one-none-any-one | Местоимения
+airport | аэропорт | international words (level-1) | Путешествие
+bar | бар | international words (level-1) | Еда
+barbecue | барбекю (вечеринка) | international words (level-1) | Еда
+battery | батарея, аккумулятор | international words (level-1) | Технологии
+biology | биология | international words (level-1) | Учеба
+block | квартал | international words (level-1) | Места
+boss | начальник, босс | international words (level-1) | Профессия
+boyfriend | парень, бойфренд | international words (level-1) | Отношения
+bracelet | браслет | international words (level-1) | Одежда
+businessman | бизнесмен | international words (level-1) | Профессия
+cafeteria | столовая, кафетерий | international words (level-1) | Еда
+calendar | календарь | international words (level-1) | Время
+capital | столица | international words (level-1) | Политика
+card | открытка | international words (level-1) | Общение
+cent | цент | international words (level-1) | Покупки
+champagne | шампанское | international words (level-1) | Еда
+channel | канал (ТВ) | international words (level-1) | Медиа
+cigarette | сигарета | international words (level-1) | Тело и здоровье
+clown | клоун | international words (level-1) | Профессия
+club | клуб, кружок | international words (level-1) | Хобби и спорт
+computer | компьютер | international words (level-1) | Технологии
+geography | география | international words (level-1) | Учеба
+goal | ворота (футбол) | international words (level-1) | Хобби и спорт
+golf | гольф | international words (level-1) | Хобби и спорт
+gram | грамм | international words (level-1) | Описания
+grammar | грамматика | international words (level-1) | Общение
+history | история (предмет) | international words (level-1) | Учеба
+hobby | хобби, увлечение | international words (level-1) | Хобби и спорт
+hockey | хоккей | international words (level-1) | Хобби и спорт
+idea | идея, предложение | international words (level-1) | Общение
+identification | удостоверение | international words (level-1) | Общение
+information | информация | international words (level-1) | Общение
+instrument | музыкальный инструмент | international words (level-1) | Хобби и спорт
+international | международный | international words (level-1) | Описания
+jam | джем, варенье | international words (level-1) | Еда
+jazz | джаз | international words (level-1) | Музыка
+lamp | лампа | international words (level-1) | Дом
+lemon | лимон | international words (level-1) | Еда
+lemonade | лимонад | international words (level-1) | Еда
+machine | машина, аппарат | international words (level-1) | Технологии
+magic | фокусы, магия | international words (level-1) | Медиа
+manager | менеджер, руководитель | international words (level-1) | Профессия
+mango | манго | international words (level-1) | Еда
+mechanic | механик | international words (level-1) | Профессия
+medicine | лекарство | international words (level-1) | Тело и здоровье
+menu | меню | international words (level-1) | Еда
+meter | метр | international words (level-1) | Описания
+million | миллион | international words (level-1) | Числа
+minus | минус | international words (level-1) | Служебные слова
+model | модель (устройство) | international words (level-1) | Технологии
+moment | момент, миг | international words (level-1) | Время
+motorcycle | мотоцикл | international words (level-1) | Транспорт
+musical | музыкальный | international words (level-1) | Хобби и спорт
+national | национальный | international words (level-1) | Политика
+negative | отрицательный (грамм.) | international words (level-1) | Служебные слова
+normal | нормальный, обычный | international words (level-1) | Описания
+office | офис | international words (level-1) | Деньги и работа
+office | справочное бюро | international words (level-1) | Места
+online | онлайн, в сети | international words (level-1) | Технологии
+opera | опера | international words (level-1) | Места
+partner | партнёр | international words (level-1) | Отношения
+passport | паспорт | international words (level-1) | Транспорт
+perfume | духи | international words (level-1) | Люди
+photograph | фотография | international words (level-1) | Хобби и спорт
+photography | фотография (искусство) | international words (level-1) | Хобби и спорт
+physics | физика | international words (level-1) | Учеба
+piano | пианино | international words (level-1) | Хобби и спорт
+pilot | пилот | international words (level-1) | Профессия
+plan | план, замысел | international words (level-1) | Общение
+plastic | пластик / пластиковый | international words (level-1) | Описания
+platform | платформа | international words (level-1) | Транспорт
+plus | плюс | international words (level-1) | Служебные слова
+police | полиция | international words (level-1) | Общение
+pop | поп-музыка | international words (level-1) | Музыка
+popular | популярный | international words (level-1) | Описания
+poster | плакат | international words (level-1) | Дом
+president | президент | international words (level-1) | Политика
+prize | приз, награда | international words (level-1) | Хобби и спорт
+program | программа (ТВ, радио) | international words (level-1) | Медиа
+project | проект (учебный) | international words (level-1) | Учеба
+race | гонка, забег | international words (level-1) | Хобби и спорт
+racket | ракетка | international words (level-1) | Хобби и спорт
+rap | рэп | international words (level-1) | Музыка
+real | настоящий, реальный | international words (level-1) | Описания
+record — recorded | записывать | international words (level-1) | Действия
+salad | салат | international words (level-1) | Еда
+sauce | соус | international words (level-1) | Еда
+secretary | секретарь | international words (level-1) | Профессия
+semester | семестр | international words (level-1) | Учеба
+shampoo | шампунь | international words (level-1) | Покупки
+shorts | шорты | international words (level-1) | Одежда
+sofa | диван | international words (level-1) | Дом
+sort | вид, сорт | international words (level-1) | Описания
+stadium | стадион | international words (level-1) | Места
+steak | стейк | international words (level-1) | Еда
+storm | буря, гроза | international words (level-1) | Природа
+story | история, рассказ | international words (level-1) | Общение
+surf | сёрфить (на волнах) | international words (level-1) | Хобби и спорт
+surprise | сюрприз | international words (level-1) | Эмоции
+sweater | свитер | international words (level-1) | Одежда
+telephone | телефон / звонить | international words (level-1) | Технологии
+temperature | температура | international words (level-1) | Описания
+text | текстовое сообщение | international words (level-1) | Технологии
+text | писать СМС | international words (level-1) | Технологии
+toast | тост | international words (level-1) | Еда
+tour | тур, экскурсия | international words (level-1) | Транспорт
+tourist | турист | international words (level-1) | Транспорт
+traffic | дорожное движение | international words (level-1) | Транспорт
+type | тип, вид | international words (level-1) | Описания
+uniform | форма, униформа | international words (level-1) | Одежда
+video | видеоролик | international words (level-1) | Технологии
+volleyball | волейбол | international words (level-1) | Хобби и спорт
+yard | двор | international words (level-1) | Дом
+yogurt | йогурт | international words (level-1) | Еда

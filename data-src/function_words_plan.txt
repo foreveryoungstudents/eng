@@ -1,0 +1,113 @@
+# План встраивания служебных слов и местоимений в Basic Words (не подключается).
+# Вариант A: дополнить существующие карточки. Вариант B: создать новые карточки. Рекомендация: A + B.
+
+=== A. Дополнить существующие карточки (добавить формы)
+## 16-for-since-during-until (+ till, before, while)
+   till | до (о времени) | Wait till tomorrow.
+   before | до, перед | Call me before dinner.
+   before | раньше, до, перед | Before dinner, we walked.
+   before | перед (место) | The car stopped before the bridge.
+   while | пока, в то время как | While I cook, you rest.
+
+## 17-to-from-with-of (+ from ... to ..., without, per)
+   from ... to ... | от ... до ... | From 9 to 5.
+   without | без | Coffee without sugar, please.
+   without (somebody) | без кого-то | I can't go without you.
+   per | за (период) | Twice per week.
+
+## 15-in-on-at (+ at something)
+   at something | из-за чего-то | Laugh at a joke.
+
+## 20-than-as-like (+ as ... as, as well, including)
+   as ... as | такой же как | He is as tall as me.
+   as well | также, тоже | I want to come as well.
+   as well as | так же как | She sings as well as dances.
+   as well as | так же как, а также | She sings as well as dances.
+   including | включая | All of us, including Tom.
+
+## 23-where-there и 40-it-there (+ There is/are/was/were)
+   There is | там есть (ед.) | There is a book on the table.
+   There are | там есть (мн.) | There are five apples.
+   There was | там был | There was a cat here.
+   There were | там были | There were many people.
+
+## 35-can-must-should (+ cannot)
+   cannot | не мочь | I cannot come today.
+
+## 12-much-many-few-little (+ how many)
+   how many | сколько | How many brothers do you have?
+
+## 49-everybody-somebody-nobody-anybody (+ someone)
+   someone | кто-то, кто-либо | Someone left the door open.
+
+## 50-no-one-none-any-one (+ one)
+   one | один (о предмете) | The big one is better.
+
+## 25-so-such (+ very)
+   very | очень | This is very important.
+
+## 19-if-when-although-unless (+ if not)
+   if not | если нет | If not, we'll call later.
+
+=== B. Новые карточки (для групп, у которых нет дома)
+## NEW «между / за / под / рядом»: предлоги места
+   below | ниже, под | See the note below.
+   inside | внутри | It is warm inside.
+   inside | внутри (контейнера) | Look inside the box.
+   outside | снаружи | Let's go outside.
+   outside | снаружи, за пределами | Outside the city.
+   across | через, напротив | The shop is across the street.
+   behind | за, позади | The garden is behind the house.
+   between | между (время) | Come between five and six.
+   between | между | Sit between us.
+   between | между (участвовать) | The game is between two teams.
+   near | близко, рядом | I live near the park.
+   opposite | напротив | My house is opposite the park.
+   over | больше чем, свыше | Over 100 people came.
+   under | под | The cat is under the table.
+   under | меньше чем | The children are under ten.
+
+## NEW «в / из / через / мимо»: предлоги движения
+   into | в, внутрь | Come into the house.
+   into | в (изменение) | Water turned into ice.
+   out | нет дома, вне | She's out of the office.
+   out of (something) | из (чего-то) | He came out of the house.
+   past | мимо, за (место) | Walk past the bank.
+   past | прошлое, после (время) | It's ten past three.
+   through | сквозь, через | Walk through the park.
+   up | вверх | Look up at the sky.
+   up the road | вверх по дороге | The shop is up the road.
+   up the street | вверх по улице | Walk up the street.
+   by | посредством, при помощи | By doing that, you help.
+
+## NEW «сам / сами / друг друга»: возвратные и взаимные
+   (by) myself | сам, в одиночку (я) | I cooked by myself.
+   (by) yourself | сам, в одиночку (ты) | Do it yourself. / Do it by yourself.
+   (by) himself | сам, в одиночку (он) | He lives by himself.
+   (by) herself | сама, в одиночку (она) | She did it by herself.
+   itself | само себя (о предмете) | The door closed itself.
+   (by) ourselves | сами, в одиночку (мы) | We did it by ourselves.
+   (by) themselves | сами, в одиночку (они) | They went by themselves.
+   each other | друг друга | We help each other.
+
+## NEW «be going to / have to / had better»: полумодальные конструкции
+   be going to do | собираться (делать) | I'm going to call her.
+   be going to do something | собираться что-то делать | I'm going to call her.
+   be able to do something | быть в состоянии | I am able to help you.
+   have (got) to do something | приходится делать | I have to study.
+   he, etc. had better do something | лучше бы сделать | He had better call her.
+   needn't do something | не нужно делать | You needn't do this.
+   don't need to do something | не нужно делать | You don't need to come early.
+   has been to | (бывать где-то) | She has been to Paris.
+
+## NEW «глагол/прилагательное + предлог»
+   be made from | быть сделанным из | Paper is made from wood.
+   belong to somebody | принадлежать кому-то | This book belongs to me.
+   be bad for somebody | быть вредным для кого-то | Smoking is bad for you.
+   be bad for something | быть вредным для чего-то | Rain is bad for the trip.
+   be wrong | быть неправым | Sorry, I was wrong.
+   be something | быть кем-то | Become a doctor.
+
+## NEW «however / instead»: связующие наречия
+   however | однако | However, I'm tired.
+   instead | вместо этого | Let's walk instead.

@@ -1,0 +1,79 @@
+# Служебные слова и местоимения, убранные из Words: их место в карточках Basic Words (не подключается).
+# слово | перевод | пример
+
+how many | сколько | How many brothers do you have?
+cannot | не мочь | I cannot come today.
+as ... as | такой же как | He is as tall as me.
+as well | также, тоже | I want to come as well.
+as well as | так же как | She sings as well as dances.
+as well as | так же как, а также | She sings as well as dances.
+at something | из-за чего-то | Laugh at a joke.
+be able to do something | быть в состоянии | I am able to help you.
+be bad for somebody | быть вредным для кого-то | Smoking is bad for you.
+be bad for something | быть вредным для чего-то | Rain is bad for the trip.
+be going to do | собираться (делать) | I'm going to call her.
+be going to do something | собираться что-то делать | I'm going to call her.
+be made from | быть сделанным из | Paper is made from wood.
+be something | быть кем-то | Become a doctor.
+be wrong | быть неправым | Sorry, I was wrong.
+belong to somebody | принадлежать кому-то | This book belongs to me.
+don't need to do something | не нужно делать | You don't need to come early.
+from ... to ... | от ... до ... | From 9 to 5.
+has been to | (бывать где-то) | She has been to Paris.
+have (got) to do something | приходится делать | I have to study.
+he, etc. had better do something | лучше бы сделать | He had better call her.
+if not | если нет | If not, we'll call later.
+needn't do something | не нужно делать | You needn't do this.
+out of (something) | из (чего-то) | He came out of the house.
+There are | там есть (мн.) | There are five apples.
+There is | там есть (ед.) | There is a book on the table.
+There was | там был | There was a cat here.
+There were | там были | There were many people.
+up the road | вверх по дороге | The shop is up the road.
+up the street | вверх по улице | Walk up the street.
+including | включая | All of us, including Tom.
+(by) herself | сама, в одиночку (она) | She did it by herself.
+(by) himself | сам, в одиночку (он) | He lives by himself.
+(by) myself | сам, в одиночку (я) | I cooked by myself.
+(by) ourselves | сами, в одиночку (мы) | We did it by ourselves.
+(by) themselves | сами, в одиночку (они) | They went by themselves.
+(by) yourself | сам, в одиночку (ты) | Do it yourself. / Do it by yourself.
+each other | друг друга | We help each other.
+itself | само себя (о предмете) | The door closed itself.
+one | один (о предмете) | The big one is better.
+someone | кто-то, кто-либо | Someone left the door open.
+below | ниже, под | See the note below.
+however | однако | However, I'm tired.
+inside | внутри | It is warm inside.
+instead | вместо этого | Let's walk instead.
+outside | снаружи | Let's go outside.
+very | очень | This is very important.
+across | через, напротив | The shop is across the street.
+before | до, перед | Call me before dinner.
+before | раньше, до, перед | Before dinner, we walked.
+before | перед (место) | The car stopped before the bridge.
+behind | за, позади | The garden is behind the house.
+between | между (время) | Come between five and six.
+between | между | Sit between us.
+between | между (участвовать) | The game is between two teams.
+between | между (количество) | The price is between $10 and $20.
+by | посредством, при помощи | By doing that, you help.
+inside | внутри (контейнера) | Look inside the box.
+into | в, внутрь | Come into the house.
+into | в (изменение) | Water turned into ice.
+near | близко, рядом | I live near the park.
+opposite | напротив | My house is opposite the park.
+out | нет дома, вне | She's out of the office.
+outside | снаружи, за пределами | Outside the city.
+over | больше чем, свыше | Over 100 people came.
+past | мимо, за (место) | Walk past the bank.
+per | за (период) | Twice per week.
+through | сквозь, через | Walk through the park.
+under | под | The cat is under the table.
+under | меньше чем | The children are under ten.
+up | вверх | Look up at the sky.
+without | без | Coffee without sugar, please.
+without (somebody) | без кого-то | I can't go without you.
+past | прошлое, после (время) | It's ten past three.
+till | до (о времени) | Wait till tomorrow.
+while | пока, в то время как | While I cook, you rest.

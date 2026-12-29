@@ -1,0 +1,27 @@
+# Слова, исключённые из базы Words как чувствительные (не подключается к приложению).
+# Формат: слово | перевод | категория | тема | уровень
+# Чтобы вернуть слово — добавьте его строку в A1-A2 и пересоберите базу.
+
+## alcohol
+beer | пиво | alcohol | Еда | A1
+wine | вино | alcohol | Еда | A1
+red | красное (вино) | alcohol | Еда | A2
+white | белое (вино) | alcohol | Еда | A2
+
+## crime
+steal — stole — stolen | красть, воровать | crime | Действия | A2
+
+## religion
+church | церковь | religion | Места | A2
+God | Бог | religion | Общение | A2
+pray | молиться | religion | Общение | A2
+
+## tobacco
+smoke — smoked | курить | tobacco | Действия | A1
+smoking | курение | tobacco | Здоровье | A1
+
+## violence/war
+kill — killed | убивать | violence/war | Действия | A2
+war | война | violence/war | Политика | A2
+will kill | кто-то убьёт кого-то (разг. переносн.) | violence/war | Эмоции | A2
+

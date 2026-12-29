@@ -1,0 +1,184 @@
+# Фразы, выражения, приветствия и обороты, убранные из Words (в Words остаются только слова). Задел для раздела Phrases & Dialogues (не подключается).
+# слово/фраза | перевод | пример
+
+(the) most attractive | самый привлекательный | She's the most attractive.
+(the) most important | самый важный | This is the most important.
+(the) most popular | самый популярный | He is the most popular here.
+(with) love | с любовью | Yours with love, Anna.
+a bit | немного | I'm a bit tired.
+a broken leg | сломанная нога | She has a broken leg.
+a change of clothes | смена одежды | Bring a change of clothes.
+a good time | хорошо провести время | Did you have a good time?
+a little bit | немножко, чуть-чуть | I'm a little bit hungry.
+a lot | много | I like coffee a lot.
+a sheet of glass | лист стекла | A sheet of glass broke.
+a sheet of paper | лист бумаги | Give me a sheet of paper.
+a variety of (somebody) | разнообразие кого-то | A variety of people came.
+a variety of (something) | разнообразие чего-то | A variety of fruits.
+all kinds of (something) | все виды чего-то | All kinds of fruit.
+all my love | со всей любовью | All my love, Mom.
+all sorts of (something) | всевозможные | All sorts of problems.
+all the best | всего наилучшего | Good luck, all the best!
+all the time | всё время | He talks all the time.
+and so on | и так далее | Apples, oranges and so on.
+any more | больше не | I don't want any more.
+as much | столько же, так же много | I eat as much as you.
+as soon as possible | как можно скорее | Call me as soon as possible.
+as usual | как обычно | She was late, as usual.
+at least | по крайней мере | At least ten students came.
+at the moment | в данный момент | At the moment, I'm busy.
+bath | ванна, купаться | I take a bath every evening.
+be ... years old | быть ... лет | I am twenty years old.
+be called something | зваться | I prefer to be called Alex.
+become available | стать доступным | New books become available.
+best wishes | наилучшие пожелания | Best wishes on your birthday!
+born | родиться | I was born in Moscow.
+break your arm | сломать руку | Don't break your arm!
+break your leg | сломать ногу | She might break her leg.
+by the way | кстати | By the way, where is John?
+call back somebody or call somebody back | перезвонить | Call me back later.
+can't wait | не могу дождаться | I can't wait to see you!
+do (something) | сделать что-то | I have to do my homework.
+Do you mind ...? | Вы не против? | Do you mind if I sit here?
+Don't worry about something | не беспокойся о чём-то | Don't worry about the test.
+for sale | на продажу, продаётся | This house is for sale.
+get a bus | сесть на автобус | I get a bus at eight.
+get a cab | взять такси | Get a cab, it's late.
+get a taxi | взять такси | I will get a taxi home.
+get a train | сесть на поезд | Let's get a train to London.
+get along | ладить | They get along well.
+get back | возвращаться | When will you get back?
+get here | добираться сюда | How do I get here?
+get home | добираться домой | I get home at seven.
+get married | пожениться | They will get married in June.
+get off something | сходить с (транспорта) | Get off something here.
+get on something | садиться в (транспорт) | Get on the next bus.
+get there | добираться туда | How long does it take to get there?
+get to work | добираться до работы | I get to work by bus.
+give somebody a call | позвонить кому-то | Give me a call tomorrow.
+give somebody a ring | позвонить кому-то | I'll give you a ring later.
+go running | бегать трусцой | I go running every morning.
+go shopping | ходить по магазинам | Let's go shopping today.
+go swimming | ходить плавать | We go swimming on weekends.
+Good afternoon! | добрый день | Good afternoon, class.
+Good evening! | добрый вечер | Good evening, friends.
+good for you | полезно для тебя | Vegetables are good for you.
+Good morning! | доброе утро | Good morning, everyone!
+Good night! | спокойной ночи | Good night, sleep well.
+Goodbye! | до свидания | Goodbye, have a nice day.
+grow up | взрослеть | Kids grow up so fast!
+Guess what? | Угадай что? | Guess what? I got the job!
+Happy birthday! | с днём рождения | Happy birthday to you!
+Happy New Year! | с Новым годом | Happy New Year to all!
+happy to do something | рад что-то сделать | I'm happy to help.
+have a meeting | провести встречу | We have a meeting today.
+have a talk | провести разговор | Let's have a talk.
+have an appointment | иметь назначенную встречу | I have an appointment at 3.
+have fun | хорошо провести время | Have fun at the party!
+Hello! | привет, здравствуйте | Hello, nice to meet you.
+Help! | Помогите! | Help! I can't swim!
+here it is | вот оно | Here it is, your book.
+here you are | вот, пожалуйста | Here you are, your coffee.
+Hi! | привет | Hi, how are you?
+How about...? | Как насчёт...? | How about a coffee?
+How are you? | как дела? | How are you today?
+How do you do? | Здравствуйте (при знакомстве) | How do you do? Nice to meet you.
+I am a student | я студент | I am a student at university.
+I am Russian | я русский | I am Russian, from Moscow.
+I don't mind | Я не против | I don't mind waiting.
+I mean | я имею в виду | I mean, it's a good idea.
+I suppose | я полагаю | I suppose you are right.
+if you like | если хотите | We can go now, if you like.
+in the morning | утром | I wake up early in the morning.
+it is raining | сейчас идёт дождь | Look, it is raining outside.
+it rains | обычно идёт дождь | It rains a lot in spring.
+just now | только что | He left just now.
+keep (something) in | хранить в | Keep the milk in the fridge.
+keep (something) on | хранить на | Keep your glasses on the table.
+last Monday | в прошлый понедельник | I called her last Monday.
+last night | вчера вечером | I slept well last night.
+last week | на прошлой неделе | I was sick last week.
+last year | в прошлом году | We visited Italy last year.
+let somebody know (something) | сообщить кому-то что-то | Let me know when you arrive.
+let's | давай(те) | Let's go to the park!
+live at | жить на | I live at five Main Street.
+live in | жить в | I live in a small town.
+look nice | выглядеть хорошо | You look nice today.
+look strange | выглядеть странно | This looks strange.
+lots of love | с любовью | Lots of love, Kate.
+more beautiful | более красивый | She is more beautiful than her sister.
+more difficult | более трудный | This test is more difficult.
+more easily | легче, проще | I can do it more easily now.
+need to do something | нужно сделать что-то | I need to go home.
+never mind | не важно, ничего | Never mind, it's fine.
+next Monday | в следующий понедельник | The class is next Monday.
+next month | в следующем месяце | My birthday is next month.
+next time | в следующий раз | See you next time.
+next to | рядом с | Sit next to me.
+next week | на следующей неделе | I have a test next week.
+next year | в следующем году | I will be ten next year.
+No problem. | Без проблем. | No problem, I can do it.
+no thanks | нет, спасибо | Tea? No thanks.
+not (too) bad | не так уж плохо | The food is not too bad.
+not bad | неплохо | The test was not bad.
+not too | не слишком | Not too hot, please.
+not very good | не очень хороший | This soup is not very good.
+not very happy | не очень счастливый | He is not very happy today.
+not very tall | не очень высокий | She is not very tall.
+of course | конечно | Of course I will help you.
+of course not | конечно, нет | Of course not, it's fine.
+Oh no! | О, нет! | Oh no, I forgot my keys!
+old friend | старый друг | He's an old friend of mine.
+on foot | пешком | I go to school on foot.
+on sale | в продаже, на распродаже | These shoes are on sale.
+one day | однажды, как-нибудь | One day, we'll meet again.
+one o'clock | час дня/ночи | See you at one o'clock.
+or not | или нет | Are you coming or not?
+or something (like that) | или что-то такое | Coffee or something like that?
+out of | из (движение наружу) | He came out of the house.
+pale blue | бледно-голубой | She has pale blue eyes.
+pale green | бледно-зелёный | The walls are pale green.
+pale yellow | бледно-жёлтый | A pale yellow dress.
+part of something | часть чего-то | A part of the story.
+plan to do something | планировать сделать | I plan to visit Moscow.
+pleased to meet you | приятно познакомиться | Pleased to meet you, John.
+quite a few | довольно много | Quite a few people came.
+Really? | Правда? Неужели? | Really? I didn't know that.
+remember to do something | не забыть сделать | Remember to call her.
+right now | прямо сейчас, немедленно | Do it right now!
+same | тот же, такой же | We have the same name.
+See you later! | до встречи, увидимся позже | See you later, alligator. / See you later this evening.
+See you soon! | увидимся скоро, до скорой встречи | See you soon, take care. / See you soon at the party.
+See you tomorrow! | увидимся завтра | See you tomorrow at school.
+See you! | увидимся | See you, I have to go.
+so much | так много | Thank you so much!
+sound good | звучать хорошо | That sounds good!
+sound interesting | звучать интересно | It sounds interesting.
+sound strange | звучать странно | It sounds strange to me.
+such as | такой как, например | Fruits such as apples.
+take a photo / take a picture | сфотографировать | Let's take a photo together. / Can you take a picture of us?
+take a shower | душ (мыться) | I take a shower in the morning.
+take an exam | сдавать экзамен | I take the exam today.
+Take care! | Береги себя! | Take care, see you soon!
+take off | взлетать (о самолёте) | The plane takes off at 10.
+tell somebody to do something | сказать кому-то сделать | Tell him to come here.
+thank you | спасибо | Thank you for your help.
+thank you | да/нет, спасибо | Tea? Thank you, yes.
+these days | в наши дни | These days, it rains often.
+too hard | слишком трудный | This test is too hard.
+too much | слишком много | Don't eat too much!
+too small | слишком маленький | This shirt is too small.
+try on something or try something on | примерять | Try on this dress.
+two o'clock | два часа | The meeting is at two o'clock.
+very much | очень | Thank you very much.
+What about ...? | А как насчёт...? | What about pizza?
+why don't you? | Почему бы тебе не...? | Why don't you call her?
+why not do (something)? | Почему бы не...? | Why not try again?
+would like something | хотел бы что-то | I would like some water.
+Would like to do something | хотел бы сделать что-то | I would like to travel.
+would love something | очень хотел бы что-то | I would love a cup of tea.
+Would you like? | Не хотите ли...? | Would you like some tea?
+You're welcome | пожалуйста (в ответ) | Thanks! — You're welcome.
+your big brother | твой старший брат | Your big brother will help.
+your big sister | твоя старшая сестра | Your big sister called.
+your world | твой мир | Show me your world.

@@ -1,0 +1,26 @@
+# Фразовые глаголы, убранные из Words до отдельного этапа (не подключается).
+
+get somebody up | поднимать (кого-то) | Get somebody up at seven.
+go out | выходить | Let's go out for dinner.
+look for | искать | I am looking for my keys.
+put something down | положить, поставить | Put the book down.
+put something in | положить внутрь | Put the food in the bag.
+put something on | надевать, включать | Put your shoes on.
+wake somebody up | будить кого-то | Wake me up at seven.
+wash up | мыть посуду, умываться | I need to wash up before dinner.
+bring back something or bring something back | принести обратно | Bring back the book.
+give a party | устроить вечеринку | We're giving a party next week.
+give back something or give something back | возвращать, отдавать | Give back my book.
+go in | входить | Let's go in the house.
+go to the | идти (куда-то) | Can I go to the bathroom?
+lie down | прилечь | I need to lie down for a minute.
+look after somebody | присматривать за | Look after your brother.
+look after something | ухаживать, следить | Look after the plants.
+make sure | удостовериться, убедиться | Make sure the door is closed.
+make sure (that) | удостовериться, убедиться что | Make sure that the door is closed.
+pick up somebody | забрать, поднять кого-то | I'll pick up the kids at 5.
+put on something or put something on | надеть, включить | Put on your shoes.
+sit down | садиться | Sit down, please.
+take off something or take something off | снимать (одежду) | Take off your shoes.
+turn off something or turn something off | выключать | Turn off the light.
+turn on something or turn something on | включать | Turn on the TV.
