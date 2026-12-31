@@ -19,7 +19,7 @@ function route(){
  else if(FY.pages&&FY.pages[h.split('-')[0]]){const q=h.split('-');FY.pages[q[0]](m,q.slice(1).join('-')||null)}
  else if(h!='home'){m.innerHTML='<a class="back" href="#home">'+ic('left')+' Home</a><h2>'+(M.find(x=>x[0]==h)||[0,h])[1]+'</h2><div class="mn"><p class="serif">Coming in the next step.</p></div>'}
  else m.innerHTML='<div class="grid">'+M.map(x=>'<a class="card'+(x[4]?'':' off')+'" href="#'+x[0]+'"><svg viewBox="0 0 48 48">'+I[x[3]]+'</svg><h3>'+x[1]+'</h3><span>'+x[2]+'</span><b class="ar">'+ic('right')+'</b></a>').join('')+'</div>';
- const sn=$('#sn'),sc=h.split('-')[0]=='phrasal'?'grammar':h.split('-')[0];sn.hidden=h=='home';
+ const sn=$('#sn'),sc=['phrasal','pdict'].includes(h.split('-')[0])?'grammar':h.split('-')[0];sn.hidden=h=='home';
  sn.innerHTML=M.map(x=>'<a href="#'+x[0]+'" title="'+x[1]+'" aria-label="'+x[1]+'"'+(x[0]==sc?' aria-current="page"':'')+'><svg viewBox="0 0 48 48">'+I[x[3]]+'</svg></a>').join('');
  $('#nv').innerHTML=T.map(t=>'<a href="#'+t[0]+'" class="'+(t[0]==h?'on':'')+'">'+t[1]+'</a>').join('');scrollTo(0,0)}
 addEventListener('hashchange',route);route();

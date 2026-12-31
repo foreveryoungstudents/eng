@@ -861,7 +861,7 @@
 
   /* ─── Фирменный стиль Forever Young Students ─── */
   body::before { content: ""; display: block; height: 6px; background: var(--stripe); }
-  header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  #m header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
   .header-text { min-width: 0; flex: 1 1 320px; }
 
   .theme-toggle {

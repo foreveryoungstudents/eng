@@ -31,6 +31,8 @@ hs.onchange=()=>{S.set('voice',hs.value);dispatchEvent(new Event('fy-accent'))};
 fillH();sp&&sp.addEventListener&&sp.addEventListener('voiceschanged',fillH);addEventListener('fy-accent',fillH);addEventListener('hashchange',fillH);
 const setT=t=>{target=t;q('.t').textContent=t;q('.o').textContent=''};
 document.addEventListener('click',e=>{const s=e.target.closest('[data-msay]');if(s)setT(s.dataset.msay)});
+/* вход для карточек: addEventListener-событие fy-voice {target, act: play|check|rec} (используется js/pdict.js) */
+addEventListener('fy-voice',e=>{const d=e.detail||{};if(d.target!=null)setT(d.target);if(d.act==='play')q('.h').click();if(d.act==='check')q('.c').click();if(d.act==='rec')q('.r').click()});
 q('.h').onclick=()=>target&&say(target);
 const words=s=>s.toLowerCase().replace(/[’']/g,'').match(/[a-z0-9]+/g)||[];
 function score(){const a=words(target),b=words(heard);let row=Array(b.length+1).fill(0);

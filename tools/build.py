@@ -18,6 +18,19 @@ def check(name, d):
     bad = []
     if name.endswith('vocab') or name == 'level-1':
         bad += [f'запись {i + 1}: нет word или translation' for i, w in enumerate(d) if not (w.get('word') and w.get('translation'))]
+    if name == 'phrasal-dict':
+        ids = [c.get('id') for c in d]
+        for i, c in enumerate(d):
+            w = c.get('verb', f'запись {i + 1}')
+            for f in ('id', 'verb', 'translation', 'ipa', 'example', 'exampleTranslation', 'group'):
+                if not c.get(f):
+                    bad.append(f'«{w}»: нет поля {f}')
+            if c.get('type') not in (0, 1, 2, 3, 4):
+                bad.append(f'«{w}»: type должен быть 0 (идиома) или 1-4')
+            if c.get('kind') not in ('phrasal', 'idiom'):
+                bad.append(f'«{w}»: kind должен быть phrasal или idiom')
+            if ids.count(c.get('id')) > 1:
+                bad.append(f'«{w}»: повторяется id')
     if name in ('grammar', 'phonetics'):
         for n, ch in enumerate(d):
             for i, x in enumerate(ch['x']):

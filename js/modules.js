@@ -21,6 +21,9 @@ if(!FY.store.get('mv4',0)){const M4={"3:0:0":"3:0:0","3:0:1":"3:0:1","3:0:2":"3:
 const MODES=[['r','Живое общение'],['t','Тесты'],['o','Официальный']];
 const gm=()=>{const v=FY.store.get('mode','');return MODES.some(x=>x[0]===v)?v:''},strict=()=>gm()==='o',/* без сокращений */
  vis=it=>!it.m||(it.m==='col'&&gm()==='r')||(it.m==='for'&&gm()!=='r')||(it.m==='nf'&&!strict());
+/* Официальный режим: сокращения раскрываются при показе (can’t→cannot, don’t→do not, it’s→it is); let’s, притяжательное ’s и o’clock не трогаем */
+const EXP=s=>{const C=(a,b)=>/^[A-Z]/.test(a)?b[0].toUpperCase()+b.slice(1):b;return norm(s).replace(/\b(ca|wo|sha|[A-Za-z]+?)n’t (I|you|he|she|it|we|they)\b/gi,(m,a,p)=>C(a,{ca:'can',wo:'will',sha:'shall'}[a.toLowerCase()]||a)+' '+p+' not').replace(/\b(can|won|shan)’t\b/gi,(m,a)=>C(a,{can:'cannot',won:'will not',shan:'shall not'}[a.toLowerCase()])).replace(/\b([A-Za-z]+)n’t\b/g,'$1 not').replace(/\b([A-Za-z]+)’re\b/g,'$1 are').replace(/\b([A-Za-z]+)’m\b/g,'$1 am').replace(/\b([A-Za-z]+)’ll\b/g,'$1 will').replace(/\b([A-Za-z]+)’ve\b/g,'$1 have').replace(/\b([A-Za-z]+)’d (better)\b/g,'$1 had $2').replace(/\b([A-Za-z]+)’d (like|rather|love|prefer|say|be)\b/g,'$1 would $2').replace(/\b(it|that|what|who|there|here|he|she|where|how|when|why)’s(?= (?:been|got|gotten)\b)/gi,'$1 has').replace(/\b(it|that|what|who|there|here|he|she|where|how|when|why)’s\b/gi,'$1 is')},
+X=s=>strict()?EXP(s):s;
 const modeBar=el=>chips(el,MODES,gm(),v=>{FY.store.set('mode',v);FY.pages.basic(el.closest('[data-root]'),el.dataset.id||undefined)});
 const hidden=()=>{const show=new Set(),hide=new Set();L.forEach(l=>l.sections.forEach(c=>c.items.forEach(it=>it.ex.forEach(x=>(vis(it)?show:hide).add(mid(x.s,norm(x.a).split('|')[0]))))));show.forEach(k=>hide.delete(k));return hide};
 const done=()=>FY.store.get('done',{}),mark=k=>{const d=done();d[k]=1;FY.store.set('done',d)};
@@ -76,7 +79,7 @@ FY.pages.basic=(m,id)=>{
  if(l){let round=0,test=false,order=[];const off={},solved=new Set();
   const cur=(si,ci)=>{const n=l.sections[si].items[ci].ex.length;return(round+(off[si+':'+ci]||0))%n};
   const stars=()=>FY.store.get('stars',{}),sk=(si,ci)=>l.key+':'+si+':'+ci;
-  const rowH=(si,ci)=>{const it=l.sections[si].items[ci],e=cur(si,ci),x=it.ex[e],k=l.key+':'+si+':'+ci+':'+e,ok=test?solved.has(k):!!done()[k],a=norm(x.a).split('|')[0],st=!!stars()[sk(si,ci)],p=x.s.split('___');
+  const rowH=(si,ci)=>{const it=l.sections[si].items[ci],e=cur(si,ci),x=it.ex[e],k=l.key+':'+si+':'+ci+':'+e,ok=test?solved.has(k):!!done()[k],a=norm(x.a).split('|')[0],st=!!stars()[sk(si,ci)],p=X(x.s).split('___');
    const field=ok?'<span class="m-fill">'+esc(a)+'</span>':'<input class="m-in" aria-label="Ответ" autocomplete="off" autocapitalize="none" spellcheck="false" size="9">';
    return '<div class="m-row'+(ok?' ok':'')+'" data-si="'+si+'" data-ci="'+ci+'" data-e="'+e+'" data-k="'+k+'">'
     +(test?'':'<div class="m-left"><span>'+esc(it.t)+'</span>'+(it.reg?'<b class="m-reg">'+esc(it.reg)+'</b>':'')+(it.why?'<small class="m-why">'+esc(it.why)+'</small>':'')+'</div>')
@@ -96,7 +99,7 @@ FY.pages.basic=(m,id)=>{
    if(strict()&&norm(x.a).split('|').map(low).includes(v))return'разговорный вариант; здесь нужно: '+accept(x)[0];
    if(!other.includes(v))return'';return conv?'так говорят только формально':'разговорный вариант; здесь нужно: '+accept(x)[0]};
   const check=(i,sound)=>{const r=i.closest('.m-row'),v=r&&!r.dataset.busy&&norm(i.value.trim()).toLowerCase();if(!v)return;const it=l.sections[+r.dataset.si].items[+r.dataset.ci],x=it.ex[+r.dataset.e],ans=accept(x);
-   if(ans.some(a=>a.toLowerCase()==v)){r.dataset.busy=1;solved.add(r.dataset.k);mark(r.dataset.k);if(!r.dataset.err&&FY.log)FY.log('basic',x.s,ans[0],ans[0],1);redraw(r);const t=x.s.replace('___',ans[0]);Array.isArray(sound)?sound.push(t):sound&&say(t)}
+   if(ans.some(a=>a.toLowerCase()==v)){r.dataset.busy=1;solved.add(r.dataset.k);mark(r.dataset.k);if(!r.dataset.err&&FY.log)FY.log('basic',x.s,ans[0],ans[0],1);redraw(r);const t=X(x.s).replace('___',ans[0]);Array.isArray(sound)?sound.push(t):sound&&say(t)}
    else{i.classList.add('bad');const h=hint(it,x,v),box=r.querySelector('.m-right');let n=box.querySelector('.m-hint');if(h){if(!n){n=document.createElement('small');n.className='m-hint';box.appendChild(n)}n.textContent=h}else if(n)n.remove();
     if(!r.dataset.err){r.dataset.err=1;FY.log&&FY.log('basic',x.s,i.value.trim(),ans[0],0)}}};
   const top=()=>$('.m-head').scrollIntoView({block:'start'});
@@ -151,9 +154,13 @@ FY.pages.phonetics=(m,a)=>{
   g.onclick=e=>{const b=e.target.closest('[data-g]');if(!b)return;if(b.dataset.g==='next')next();else if(b.dataset.g==='say')say(w);else out.textContent=b.textContent===w?'Верно! '+w+(PT[w]?' — '+PT[w]:''):'Ещё раз послушайте.'};next();return}};
 
 /* Фразовые глаголы: страница под Grammar Book (данные: data/phrasal.js, наборы бывшего раздела Words) */
+/* сетка групп: сначала группы карточек словаря (js/pdict.js), затем наборы, ещё не перенесённые в карточки */
+FY.phGrid=()=>{const P=FY.data['phrasal-dict']||[],O=FY.data.phrasal||[],G=[...new Set(P.map(c=>c.group))];
+ const tile=g=>{const L=P.filter(c=>c.group===g);return '<a class="m-card" href="#pdict-'+esc(L[0].id)+'"><h3>'+esc(g)+'</h3><span>'+L.length+'</span></a>'},IDI='Идиомы-связки';
+ return '<div class="m-grid">'+G.filter(g=>g!==IDI).map(tile).join('')+O.map((s,k)=>'<a class="m-card" href="#phrasal-'+k+'"><h3>'+esc(s.t)+'</h3><span>'+s.x.length+'</span></a>').join('')+G.filter(g=>g===IDI).map(tile).join('')+'</div>'};
 FY.pages.phrasal=(m,id)=>{
  const D=FY.data.phrasal||[],n=id!=null&&D[+id]?+id:-1,head=back('grammar-'+FY.data.grammar.findIndex(c=>Object.values(c).includes('Phrasal verbs')),'Grammar Book')+'<h2>Фразовые глаголы</h2>';
- if(n<0){m.innerHTML=head+'<div class="sub">'+D.reduce((a,s)=>a+s.x.length,0)+' глаголов · '+D.length+' наборов · по главной частице</div><div class="m-grid">'+D.map((s,i)=>'<a class="m-card" href="#phrasal-'+i+'"><h3>'+esc(s.t)+'</h3><span>'+s.x.length+'</span></a>').join('')+'</div>';return}
+ if(n<0){m.innerHTML=head+'<div class="sub">Выберите группу: откроется первая карточка, дальше кнопка «Далее»</div>'+FY.phGrid();return}
  const s=D[n],nav='<div class="m-flip"><a class="m-btn'+(n?'':' off')+'" href="#phrasal-'+(n-1)+'">'+ic('left')+' Prev</a><a class="m-btn" href="#phrasal">Все наборы</a><a class="m-btn'+(n<D.length-1?'':' off')+'" href="#phrasal-'+(n+1)+'">Next '+ic('right')+'</a></div>';
  m.innerHTML=head+'<div class="sub">'+esc(s.t)+'</div><div class="mn">'+s.x.map(r=>'<div class="ph"><p class="m-say" data-msay="'+esc(r[0])+'"><b>'+esc(r[0])+'</b> '+SPK+' <small>'+esc(r[2])+'</small><br>'+esc(r[1])+'</p><p class="m-say" data-msay="'+esc(r[3])+'">'+esc(r[3])+'<br><i>'+esc(r[4])+'</i></p>'+(r[5]?'<small>'+esc(r[5])+'</small>':'')+'</div>').join('')+'</div><h3 style="margin-top:22px">Тест</h3><div id="phq"></div><p><button type="button" class="m-btn" id="phn">Другие вопросы</button></p>'+nav;
  const run=()=>{const idx=shuffle(s.x.map((_,i)=>i)).slice(0,10);
@@ -205,7 +212,7 @@ FY.pages.grammar=(m,id)=>{
   +'<div class="m-book"><div class="m-pg"><h3>'+esc(c.t)+'</h3><i>'+esc(c.h)+'</i>'+c.p+'<div class="m-pn">— '+(n*2+1)+' —</div></div><div class="m-pg m-pr"><h3>Practice</h3><div id="qz"></div><div class="m-pn">— '+(n*2+2)+' —</div></div></div>'
   +'<div class="m-flip"><a class="m-btn'+(n?'':' off')+'" href="#grammar-'+(n-1)+'">'+ic('left')+' Prev</a><span class="m-pages">'+T.map((x,k)=>'<a class="'+(k==n?'on':'')+'" href="#grammar-'+k+'">'+(k+1)+'</a>').join('')+'</span><a class="m-btn'+(n<T.length-1?'':' off')+'" href="#grammar-'+(n+1)+'">Next '+ic('right')+'</a></div>'
   +(rel.length?'<h3 style="margin-top:22px">Word cards for this topic</h3><div class="m-grid">'+rel.map(x=>'<a class="m-card" href="#basic-'+x.key+'"><h3>'+esc(x.f.join(' · '))+'</h3><span>'+esc(x.n)+'</span></a>').join('')+'</div>':'')
-  +(Object.values(T[n]).includes('Phrasal verbs')?'<h3 style="margin-top:22px">Фразовые глаголы</h3><div class="m-grid"><a class="m-card" href="#phrasal"><h3>Phrasal verbs</h3><span>Фразовые глаголы · '+(FY.data.phrasal||[]).reduce((a,s)=>a+s.x.length,0)+'</span></a></div>':'');
+  +(Object.values(T[n]).includes('Phrasal verbs')?'<h3 style="margin-top:22px">Фразовые глаголы</h3>'+FY.phGrid():'');
  chips($('#ch'),T.map((x,k)=>[k,esc(x.t)]),n,v=>{location.hash='#grammar-'+v});
  rules(c,n)};
 })();
